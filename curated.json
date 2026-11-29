@@ -1,29 +1,29 @@
 {
-  "date": "2026-11-28",
-  "updatedAt": "2026-11-28T12:10:57.247Z",
+  "date": "2026-11-29",
+  "updatedAt": "2026-11-29T12:24:21.833Z",
   "frontPage": [
     {
-      "headline": "President Grants Approval for Tabling Revised Delimitation Bill in Parliament Amid Political Debate",
+      "headline": "Parliamentary Debate Intensifies Ahead of Proposed Delimitation Constitutional Amendment Bill",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-india-bloc-meeting-opposition-bjp-live-updates-november-28-2026/article71753535.ece"
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/president-murmu-clears-key-procedural-step-for-tabling-of-revised-delimitation-bill-in-parliament/articleshow/136245031.cms"
+          "url": "https://timesofindia.indiatimes.com/india/delimitation-bill-government-claims-support-of-371-mps-sc-st-seats-to-rise-50-with-womens-quota/articleshow/136266082.cms"
         }
       ],
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Elections & Representation of People",
-      "summary": "President Droupadi Murmu has cleared the procedural recommendation for the Lok Sabha to consider the new Delimitation Bill. The legislation seeks to address parliamentary seat adjustments and federal representation post-census, sparking intense political debates regarding regional seat allocation and federal balance.",
-      "whyItMatters": "Delimitation directly impacts the principles of federalism, equitable representation, and democratic balance between high-population and demographic-stabilized southern states."
+      "topic": "Federalism & Electoral Reforms",
+      "summary": "Political momentum gathers in New Delhi ahead of the special parliamentary session called to consider the Delimitation Bill and related Constitutional amendments. Southern states and regional parties have raised concerns regarding representation based on historical demographic data, while discussions also address seat reservations for SC/ST categories alongside women's representation.",
+      "whyItMatters": "Delimitation touches upon key constitutional principles including equal representation, federal balance between high-growth and population-controlled states, Article 82, Article 170, and the history of constitutional freezes on seat allocation."
     },
     {
-      "headline": "RBI Reduces Daily Cash Reserve Ratio Maintenance Threshold to 90% to Ease System Liquidity",
+      "headline": "RBI Relaxes Daily CRR Maintenance Threshold to 90% to Ease Banking Liquidity",
       "sources": [
         {
           "name": "The Hindu",
@@ -31,16 +31,48 @@
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-lowers-minimum-daily-crr-maintenance-requirement-from-99-to-90/articleshow/136222881.cms"
+          "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-eases-crr-stance-amid-liquidity-squeeze/articleshow/136236314.cms"
         }
       ],
-      "date": "2026-11-27",
+      "date": "2026-11-29",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
       "topic": "Monetary Policy & Banking",
-      "summary": "The Reserve Bank of India has reduced the minimum daily Cash Reserve Ratio (CRR) maintenance requirement for commercial banks from 99% to 90%. This regulatory adjustment aims to unlock over ₹40,000 crore in liquidity, helping banks manage seasonal tight liquidity and enhance credit availability.",
-      "whyItMatters": "This is a key monetary policy tool shift directly relevant to RBI operational frameworks, banking system liquidity, and economic growth."
+      "summary": "The Reserve Bank of India reduced the minimum daily Cash Reserve Ratio (CRR) maintenance requirement for commercial banks from 95% to 90% of the required reserves. The operational flexibility aims to unlock over ₹40,000 crore in liquidity, helping banks handle short-term cash flow pressures and manage credit deployment more smoothly.",
+      "whyItMatters": "Understanding quantitative monetary policy tools like CRR, SLR, and daily maintenance thresholds is essential for GS III Macroeconomics and monetary policy transmission mechanisms."
+    },
+    {
+      "headline": "ISRO Invites Private Industry to Build Human Spaceflight Analog Simulation Facility",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece"
+        }
+      ],
+      "date": "2026-11-29",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Space Technology",
+      "summary": "The Human Space Flight Centre (HSFC) of ISRO has issued an Expression of Interest (EoI) seeking Indian industry partners to design and build an analog simulation facility. Earth-based analog missions replicate extraterrestrial isolation, physiological stress, and operational conditions to prepare astronauts and equipment for long-duration space missions like Gaganyaan.",
+      "whyItMatters": "This highlights the growing role of private industry in India's space ecosystem under IN-SPACe guidelines and advances domestic capabilities in human spaceflight training and life-support systems."
+    },
+    {
+      "headline": "CAG Reports ₹4,251 Crore Recoveries in 2025-26 via Data-Led and Hybrid Audits",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/cag-signs-249-audit-reports-in-2025-26-recoveries-at-4251-crore/article71757110.ece"
+        }
+      ],
+      "date": "2026-11-29",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "Medium",
+      "topic": "Constitutional Bodies & Accountability",
+      "summary": "The Comptroller and Auditor General of India (CAG) announced the completion of 249 audit reports during 2025–26, which led to direct financial recoveries of ₹4,251.34 crore. The supreme audit institution emphasized that data analytics, remote sensing, and hybrid audit models are now standard operating procedures across audit domains.",
+      "whyItMatters": "Demonstrates the role of CAG as the guardian of the public purse (Article 148–151) and highlights how technology integration improves public financial management and administrative transparency."
     },
     {
       "headline": "Supreme Court Directs FSSAI to Implement Mandatory Front-of-Pack Nutrition Labelling",
@@ -55,175 +87,114 @@
       "relevance": "Both",
       "importance": "High",
       "topic": "Public Health & Governance",
-      "summary": "The Supreme Court of India has ordered the Food Safety and Standards Authority of India (FSSAI) to mandate a single-phase Front-of-Pack Nutrition Labelling (FoPNL) regime within four months. The order focuses on prominent red warning labels on packaged foods exceeding safe thresholds of sugar, salt, and saturated fats to curb non-communicable diseases.",
-      "whyItMatters": "Highlights judicial intervention in public health governance, consumer protection rights, and regulatory frameworks targeting non-communicable lifestyle diseases."
+      "summary": "The Supreme Court directed the Food Safety and Standards Authority of India (FSSAI) to finalize regulations requiring red front-of-pack warning labels on ultra-processed foods rich in sugar, salt, and saturated fats. The directive aims to combat India's non-communicable disease burden by providing clear consumer warnings.",
+      "whyItMatters": "Connects Right to Health under Article 21 with regulatory governance, regulatory enforcement by FSSAI, and policy measures to address lifestyle diseases like diabetes and cardiovascular ailments."
     },
     {
-      "headline": "ISRO Invites Private Industry Partnerships to Build Human Spaceflight Analog Simulation Facility",
+      "headline": "Indraprastha Communique Adopted at SCO Civilizational Forum in New Delhi",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece"
+          "url": "https://www.thehindu.com/news/national/what-is-the-indraprastha-communique-issued-after-sco-civilizational-forum-in-new-delhi-explained/article71753482.ece"
         }
       ],
-      "date": "2026-11-28",
-      "gsPaper": "GS III",
+      "date": "2026-11-29",
+      "gsPaper": "GS II",
       "relevance": "Both",
-      "importance": "High",
-      "topic": "Space Technology",
-      "summary": "ISRO's Human Space Flight Centre (HSFC) has issued an Expression of Interest inviting Indian private sector industries to design and construct an analog simulation facility. The facility will replicate isolated, high-stress environments to prepare astronauts and technology for future space missions like Gaganyaan.",
-      "whyItMatters": "Reflects India's expanding space ecosystem and private sector participation in high-technology human spaceflight infrastructure."
-    },
-    {
-      "headline": "COP31 Concludes with $50 Million Adaptation Pledge Amid Criticism Over Structural Underfunding",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/cop31-india-welcomes-50-million-climate-fund-pledge-says-adaptation-needs-far-greater/article71750462.ece"
-        }
-      ],
-      "date": "2026-11-27",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Environmental Conservation & Climate Change",
-      "summary": "At the COP31 climate conference, India acknowledged a new $50 million pledge for the Adaptation Fund but stressed that financial commitments remain vastly inadequate relative to actual developing world adaptation requirements. Developing nations called for greater funding transparency and predictable delivery mechanisms under Article 6.4 of the Paris Agreement.",
-      "whyItMatters": "Critical for understanding global climate negotiations, equity, Common But Differentiated Responsibilities (CBDR), and climate finance deficits."
-    },
-    {
-      "headline": "Transboundary Air Pollution via Northeast Monsoon Impacts Regional Air Quality",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/is-stubble-burning-in-punjab-affecting-sri-lankas-air-quality/article71750848.ece"
-        }
-      ],
-      "date": "2026-11-28",
-      "gsPaper": "GS III",
-      "relevance": "Prelims",
       "importance": "Medium",
-      "topic": "Environmental Pollution & Physical Geography",
-      "summary": "Scientific analyses demonstrate how agricultural fires and industrial emissions from northern India travel southwards across the Bay of Bengal during the northeast monsoon, deteriorating ambient air quality as far as Sri Lanka.",
-      "whyItMatters": "Demonstrates the transboundary nature of atmospheric pollution driven by seasonal monsoon wind patterns, relevant to South Asian environmental geography."
+      "topic": "International Organisations & Soft Power",
+      "summary": "Organized jointly by the Ministry of Culture and the Ministry of External Affairs, the SCO Civilizational Forum concluded in New Delhi with the release of the Indraprastha Communique. The initiative focuses on leveraging shared cultural heritage, inter-civilizational dialogue, and historical trade route connectivity among Shanghai Cooperation Organisation member states.",
+      "whyItMatters": "Reflects India's soft power diplomacy and proactive leadership within regional multilateral platforms like the SCO beyond security and economic domains."
     }
   ],
-  "gs1": [
+  "gs1": [],
+  "gs2": [
     {
-      "headline": "New Bronzeback Tree Snake Species Endemic to Western Ghats Identified",
+      "headline": "Constituent Assembly Debates on Lok Sabha Seat Limits Offer Context to Delimitation Discussions",
       "sources": [
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/science/discovery/new-beddomes-bronzeback-tree-snake-species-discovered-in-western-ghats-scientists-uncover-long-standing-confusion-with-a-related-species/articleshow/136187696.cms"
+          "url": "https://timesofindia.indiatimes.com/india/lok-sabhas-500-seat-cap-was-debated-in-1949-why-constituent-assembly-rejected-change/articleshow/136264650.cms"
         }
       ],
-      "date": "2026-11-27",
-      "gsPaper": "GS I",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "Biogeography & Biodiversity Hotspots",
-      "summary": "Taxonomists have formally described a distinct new species of bronzeback tree snake, *Dendrelaphis beddomei*, endemic to the Western Ghats. The identification resolves long-standing taxonomic ambiguity with closely related reptilian species in the region.",
-      "whyItMatters": "Highlights the rich biological endemism of the Western Ghats biodiversity hotspot, a frequent focus of UPSC geography and ecology questions."
-    }
-  ],
-  "gs2": [
-    {
-      "headline": "Delimitation Challenges in Strategic Border Belts Flagged as Governance and Security Concern",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-in-indias-strategic-periphery-a-national-security-blind-spot/article71754170.ece"
-        }
-      ],
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "gsPaper": "GS II",
       "relevance": "Mains",
       "importance": "Medium",
-      "topic": "Federalism & Security Governance",
-      "summary": "Experts flag that conducting parliamentary and assembly delimitation strictly on population metrics in border states like Jammu & Kashmir can disproportionately alter political representation, potentially creating security blind spots in strategic peripheral regions.",
-      "whyItMatters": "Combines federal governance, border area management, and democratic equity into a comprehensive Mains analytical topic."
-    },
-    {
-      "headline": "Study Highlights Structural Deficits in ASHA Scheme, Recommends Uniform National Framework",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/karnataka/study-calls-for-uniform-national-framework-to-regulate-ashas-pay-roles/article71750895.ece"
-        }
-      ],
-      "date": "2026-11-28",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Health Governance & Social Justice",
-      "summary": "A comprehensive study on Accredited Social Health Activists (ASHAs) emphasizes an expanding gap between their nominal status as honorary volunteers and their increasing public health workloads. It recommends establishing a standardized national regulatory framework for honorariums, defined working hours, and institutional grievance redressal.",
-      "whyItMatters": "Directly impacts public health delivery, gendered informal work, and primary healthcare administration under the National Health Mission."
+      "topic": "Constitution of India & Representation",
+      "summary": "Historical reviews of the 1949 Constituent Assembly debates highlight why framers initially capped Lok Sabha membership to maintain manageable assembly sizes while ensuring democratic representation per voter. These debates provide foundational arguments currently cited in discussions around seat expansion and regional demographic parity.",
+      "whyItMatters": "Useful historical context for Mains answers on electoral reforms, Parliamentary dynamics, and constitutional history under GS II."
     }
   ],
   "gs3": [
     {
-      "headline": "Road Transport Ministry Introduces Enhanced Penalties for Electronic Toll Evasion",
+      "headline": "Taiwan Referendum Overturns 'Nuclear-Free Homeland' Policy in Favor of Energy Security",
       "sources": [
         {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/taiwan-votes-to-end-nuclear-free-homeland-policy-reopen-door-to-nuclear-power-use/article71756990.ece"
+        },
+        {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/nitin-gadkari-led-road-transport-ministry-announces-five-times-penalty-for-drivers-who-deliberately-mask-number-plates-or-skip-fastag-to-evade-charges-at-barrier-free-toll-plazas-over-and-above-the-original-user-fee/articleshow/136241718.cms"
+          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/taiwan-referendum-backs-return-to-nuclear-power-overturns-decades-old-energy-policy/articleshow/136261614.cms"
         }
       ],
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "gsPaper": "GS III",
-      "relevance": "Prelims",
+      "relevance": "Both",
       "importance": "Medium",
-      "topic": "Infrastructure & Transportation",
-      "summary": "The Ministry of Road Transport and Highways announced a five-fold penalty over standard user fees for drivers intentionally obscuring registration plates or evading Multi-Lane Free Flow (MLFF) electronic tolling points using automatic number plate recognition systems.",
-      "whyItMatters": "Relates to transport infrastructure modernization, intelligent transport systems (ITS), and regulatory enforcement mechanisms."
+      "topic": "Energy Security & Clean Energy Transition",
+      "summary": "Voters in Taiwan passed a referendum ending the island's long-standing 'nuclear-free homeland' policy, paving the way to refurbish and restart decommissioned nuclear reactors. The pivot reflects growing concerns over grid reliability, soaring energy demands from semiconductor manufacturing, and carbon reduction goals.",
+      "whyItMatters": "Illustrates the global debate balancing energy security, baseline zero-carbon power generation (nuclear energy), and environmental safety concerns in tech-heavy economies."
     },
     {
-      "headline": "World Remained on Target for Ozone Layer Recovery Despite Seasonal Hole Expansion",
+      "headline": "Ozone Hole Reaches Decade High Area yet Remains on Long-Term Recovery Track",
       "sources": [
         {
           "name": "The Hindu",
           "url": "https://www.thehindu.com/sci-tech/science/ozone-hole-largest-in-a-decade-yet-world-remains-on-track-to-shrinking-it/article71753776.ece"
         }
       ],
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "gsPaper": "GS III",
-      "relevance": "Both",
+      "relevance": "Prelims",
       "importance": "Medium",
-      "topic": "Environmental Pollution & Treaties",
-      "summary": "Although atmospheric observations recorded the Antarctic ozone hole reaching 27.3 million sq. km in late 2026 due to atmospheric temperature fluctuations, global atmospheric models confirm that overall concentrations of Ozone Depleting Substances (ODS) continue to decline under the Montreal Protocol framework.",
-      "whyItMatters": "Illustrates the effectiveness of international environmental treaties (Montreal Protocol and Kigali Amendment) despite natural meteorological variability."
+      "topic": "Environmental Conservation & Global Treaties",
+      "summary": "Atmospheric data indicates that the Antarctic ozone hole reached 27.3 million sq. km during peak seasonal depletion, making it the largest observed in ten years due to temporary meteorological anomalies. However, scientific models confirm that overall concentrations of ozone-depleting substances (ODSs) continue to decline globally.",
+      "whyItMatters": "Demonstrates the effectiveness of the 1987 Montreal Protocol and Kigali Amendment in regulating CFCs and HCFCs despite short-term annual climate variability."
     }
   ],
   "gs4": [],
   "prelimsRadar": [
     {
-      "fact": "Dendrelaphis beddomei",
+      "fact": "Siphamia bengalensis",
       "category": "Species",
-      "detail": "A newly described endemic species of bronzeback tree snake discovered in the Western Ghats of India."
+      "detail": "A newly identified cardinalfish species discovered from trawl bycatch off the Kasimedu landing centre in Chennai, named after the Bay of Bengal."
     },
     {
-      "fact": "Multi-Lane Free Flow (MLFF) Tolling",
+      "fact": "Analog Space Simulation Facility",
       "category": "Terminology",
-      "detail": "A barrier-free electronic toll collection method using high-overhead gantries with RFID readers and Automatic Number Plate Recognition (ANPR) cameras."
+      "detail": "Ground-based habitats replicating extreme space environments (isolation, confinement, altered gravity) used by space agencies like ISRO to test human endurance and equipment performance."
     },
     {
       "fact": "Front-of-Pack Nutrition Labelling (FoPNL)",
-      "category": "Terminology",
-      "detail": "A simplified nutritional information system displayed on the front of pre-packaged food packages to clearly warn consumers of high levels of sugar, salt, or saturated fats."
+      "category": "Schemes",
+      "detail": "Regulatory labelling system mandated on pre-packaged foods to clearly highlight high levels of sugar, salt, and fats using high-visibility warning symbols."
     },
     {
-      "fact": "Leukocyte Telomere Length",
-      "category": "Terminology",
-      "detail": "Protective DNA caps at the ends of white blood cell chromosomes; shorter telomere lengths are biomarker indicators of accelerated cellular aging and chronic disease risk."
+      "fact": "Indraprastha Communique",
+      "category": "Organizations",
+      "detail": "A joint declaration adopted at the SCO Civilizational Forum in New Delhi focusing on soft diplomacy, cultural heritage preservation, and historic trade routes."
     },
     {
-      "fact": "Shahdag National Park",
-      "category": "Places",
-      "detail": "A major protected area located in the Greater Caucasus region of Azerbaijan, currently hosting reintroduction projects for European Bison."
+      "fact": "Grahampearsonite",
+      "category": "Terminology",
+      "detail": "A newly recognized natural mineral inclusion discovered inside a 500-million-year-old diamond, named after Canadian geologist Graham Pearson."
     }
   ],
   "quiz": [
     {
-      "question": "Regarding the Cash Reserve Ratio (CRR) regulations in India, consider the following statements:\n1. CRR represents the fraction of total Net Demand and Time Liabilities (NDTL) that commercial banks must maintain as cash reserves with the Reserve Bank of India.\n2. RBI pays a fixed interest rate matching the Repo rate on the funds maintained by banks under the CRR mandate.\nWhich of the statements given above is/are correct?",
+      "question": "Regarding the Cash Reserve Ratio (CRR) in India, consider the following statements:\n1. CRR represents the fraction of Net Demand and Time Liabilities (NDTL) that commercial banks must maintain as liquid cash with the Reserve Bank of India.\n2. Banks earn a fixed interest rate on the CRR balances deposited with the RBI.\nWhich of the statements given above is/are correct?",
       "options": [
         "1 only",
         "2 only",
@@ -231,65 +202,65 @@
         "Neither 1 nor 2"
       ],
       "correctIndex": 0,
-      "explanation": "Statement 1 is correct. CRR is a mandatory cash reserve held with the RBI based on NDTL. Statement 2 is incorrect because the RBI does not pay any interest to commercial banks on the reserves maintained under the CRR requirement."
+      "explanation": "Statement 1 is correct. Statement 2 is incorrect because the RBI does not pay any interest to commercial banks on the funds held under CRR."
     },
     {
-      "question": "Which international environmental treaty is directly responsible for phasing out substances that cause depletion of the Earth's stratospheric ozone layer?",
+      "question": "With reference to global environmental agreements, the Montreal Protocol is primarily responsible for:",
       "options": [
-        "Basel Convention",
-        "Montreal Protocol",
-        "Rotterdam Convention",
-        "Minamata Convention"
+        "Phase-out of ozone-depleting chemical substances",
+        "Regulation of international transboundary movement of hazardous wastes",
+        "Protection of wetlands of international importance",
+        "Conservation of migratory species of wild animals"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Montreal Protocol (1987) focuses on protecting the stratospheric ozone layer by phasing out the production and consumption of ozone-depleting substances."
+    },
+    {
+      "question": "The 'Indraprastha Communique', recently seen in the news, is associated with which international grouping?",
+      "options": [
+        "ASEAN",
+        "Shanghai Cooperation Organisation (SCO)",
+        "BIMSTEC",
+        "G20"
       ],
       "correctIndex": 1,
-      "explanation": "The Montreal Protocol on Substances that Deplete the Ozone Layer is the global treaty designed to phase out the production and consumption of ozone-depleting substances."
-    },
-    {
-      "question": "Consider the following statements regarding the Accredited Social Health Activist (ASHA) scheme in India:\n1. ASHAs are instituted as community-level health volunteers under the National Health Mission.\n2. The ASHA worker model was first introduced in India through the Ayushman Bharat Scheme in 2018.\nWhich of the statements given above is/are correct?",
-      "options": [
-        "1 only",
-        "2 only",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
-      ],
-      "correctIndex": 0,
-      "explanation": "Statement 1 is correct. Statement 2 is incorrect because the ASHA worker scheme was launched in 2005 under the National Rural Health Mission (NRHM), not Ayushman Bharat."
+      "explanation": "The Indraprastha Communique was issued following the SCO Civilizational Forum hosted by India in New Delhi to promote cultural and civilizational exchange among SCO countries."
     }
   ],
   "schemes": [
     {
-      "name": "Accredited Social Health Activist (ASHA) Program",
-      "ministry": "Ministry of Health and Family Welfare",
-      "beneficiaries": "Rural and urban community members, particularly women and children",
-      "objective": "To act as an interface between the community and the public health system, facilitating access to primary healthcare services.",
+      "name": "Front-of-Pack Nutrition Labelling (FoPNL) Norms",
+      "ministry": "Ministry of Health and Family Welfare / FSSAI",
+      "beneficiaries": "General Consumers",
+      "objective": "To inform consumers about high content of sugar, salt, and saturated fats in processed food through front-facing visual indicators.",
       "keyFeatures": [
-        "Employs trained female community health activists selected from the local village itself.",
-        "Performance-based incentive model for mobilizing immunizations, institutional deliveries, and sanitation awareness."
+        "Mandatory red color warning symbols on pre-packaged foods exceeding nutritional thresholds.",
+        "Single-phase roll-out framework enforced by FSSAI."
       ],
-      "funding": "Centrally Sponsored Scheme under the National Health Mission (NHM)",
-      "upscRelevance": "GS II: Issues relating to development and management of Social Sector/Services relating to Health."
+      "funding": "Not specified in source coverage",
+      "upscRelevance": "GS II (Public Health & Regulatory Governance) & GS III (Food Processing Standards)."
     }
   ],
   "mainsEnrichment": [
     {
-      "topic": "Public Health & Policy Interventions",
+      "topic": "Public Financial Accountability & Governance",
       "points": [
-        "Judicial directive on FoPNL: Supreme Court mandated FSSAI to enforce front-of-pack warning labels, highlighting judicial enforcement of fundamental rights to health (Article 21) against non-communicable lifestyle diseases.",
-        "ASHA Cadre Reforms: Institutionalizing formal work norms and uniform honorariums for over 1 million ASHAs is crucial for strengthening India's primary health pillar."
+        "Data-Led Auditing: CAG's implementation of hybrid and remote data-led audit frameworks yielded ₹4,251.34 crore in financial recoveries across 249 reports in 2025–26, demonstrating how digital tools enhance fiscal oversight."
       ]
     },
     {
-      "topic": "Fiscal & Monetary Policy Coordination",
+      "topic": "Regulatory Interventions in Public Health",
       "points": [
-        "Monetary Flexibility: RBI's reduction of daily CRR maintenance from 99% to 90% releases approximately ₹40,000 crore, showing how operational adjustments support systemic liquidity during period constraints."
+        "Preventive Health Governance: Supreme Court intervention requiring FSSAI to mandate Front-of-Pack Nutrition Labelling (FoPNL) illustrates judicial enforcement of Article 21 (Right to Health) against non-communicable lifestyle diseases."
       ]
     }
   ],
   "whatToRemember": [
-    "RBI reduced the minimum daily CRR maintenance limit for commercial banks from 99% to 90%, releasing ~₹40,000 crore into the banking system.",
-    "Supreme Court ordered FSSAI to implement mandatory Front-of-Pack Nutrition Labelling (FoPNL) with clear red warnings within four months.",
-    "ISRO invited private industry participation to build an astronaut analog simulation facility for future space missions.",
-    "India highlighted at COP31 that the $50 million Adaptation Fund pledge remains vastly inadequate for developing world climate risks.",
-    "Northeast monsoon wind patterns cause transboundary movement of atmospheric pollutants from North India across the Bay of Bengal to Sri Lanka."
+    "RBI reduced the minimum daily CRR maintenance requirement for commercial banks from 95% to 90%, releasing over ₹40,000 crore into the banking system.",
+    "ISRO's Human Space Flight Centre issued an EoI to build an Earth-based Analog Space Simulation Facility for astronaut training.",
+    "Supreme Court ordered FSSAI to enforce mandatory red warning labels on unhealthy processed foods under Front-of-Pack Nutrition Labelling rules.",
+    "CAG recovered ₹4,251 crore through data-led audit practices across 249 signed audit reports in 2025–26.",
+    "Taiwan voted to overturn its long-standing 'nuclear-free homeland' policy via a public referendum to safeguard energy security.",
+    "Siphamia bengalensis is a newly discovered species of cardinalfish named after the Bay of Bengal off the Chennai coast."
   ]
 }
