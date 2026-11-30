@@ -1,167 +1,164 @@
 {
-  "date": "2026-11-29",
-  "updatedAt": "2026-11-29T12:24:21.833Z",
+  "date": "2026-11-30",
+  "updatedAt": "2026-11-30T14:14:53.956Z",
   "frontPage": [
     {
-      "headline": "Parliamentary Debate Intensifies Ahead of Proposed Delimitation Constitutional Amendment Bill",
+      "headline": "Special Parliamentary Session Introduced Bills for Delimitation and Constitutional Reorganisation",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece"
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/delimitation-bill-government-claims-support-of-371-mps-sc-st-seats-to-rise-50-with-womens-quota/articleshow/136266082.cms"
+          "url": "https://timesofindia.indiatimes.com/india/special-parliament-session-stormy-scenes-in-lok-sabha-over-delimitation-bill-amit-shah-akhilesh-yadav-gaurav-gogoi-priyanka-gandhi/articleshow/136288865.cms"
         }
       ],
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Federalism & Electoral Reforms",
-      "summary": "Political momentum gathers in New Delhi ahead of the special parliamentary session called to consider the Delimitation Bill and related Constitutional amendments. Southern states and regional parties have raised concerns regarding representation based on historical demographic data, while discussions also address seat reservations for SC/ST categories alongside women's representation.",
-      "whyItMatters": "Delimitation touches upon key constitutional principles including equal representation, federal balance between high-growth and population-controlled states, Article 82, Article 170, and the history of constitutional freezes on seat allocation."
+      "topic": "Electoral Reforms & Federalism",
+      "summary": "Parliament witnessed debates following the introduction of the Delimitation Bill and related Constitutional Amendment Bills in the Lok Sabha. The legislation lays the groundwork for readjusting parliamentary and assembly constituency boundaries across states following upcoming census data.",
+      "whyItMatters": "Delimitation directly impacts federal representation, inter-state equity between high-population northern states and demographic-transitioning southern states, and constitutional provisions under Article 82 and Article 170."
     },
     {
-      "headline": "RBI Relaxes Daily CRR Maintenance Threshold to 90% to Ease Banking Liquidity",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/rbi-cuts-daily-crr-maintenance-to-90-to-unlock-over-40000-crore/article71751043.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-eases-crr-stance-amid-liquidity-squeeze/articleshow/136236314.cms"
-        }
-      ],
-      "date": "2026-11-29",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Monetary Policy & Banking",
-      "summary": "The Reserve Bank of India reduced the minimum daily Cash Reserve Ratio (CRR) maintenance requirement for commercial banks from 95% to 90% of the required reserves. The operational flexibility aims to unlock over ₹40,000 crore in liquidity, helping banks handle short-term cash flow pressures and manage credit deployment more smoothly.",
-      "whyItMatters": "Understanding quantitative monetary policy tools like CRR, SLR, and daily maintenance thresholds is essential for GS III Macroeconomics and monetary policy transmission mechanisms."
-    },
-    {
-      "headline": "ISRO Invites Private Industry to Build Human Spaceflight Analog Simulation Facility",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece"
-        }
-      ],
-      "date": "2026-11-29",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Space Technology",
-      "summary": "The Human Space Flight Centre (HSFC) of ISRO has issued an Expression of Interest (EoI) seeking Indian industry partners to design and build an analog simulation facility. Earth-based analog missions replicate extraterrestrial isolation, physiological stress, and operational conditions to prepare astronauts and equipment for long-duration space missions like Gaganyaan.",
-      "whyItMatters": "This highlights the growing role of private industry in India's space ecosystem under IN-SPACe guidelines and advances domestic capabilities in human spaceflight training and life-support systems."
-    },
-    {
-      "headline": "CAG Reports ₹4,251 Crore Recoveries in 2025-26 via Data-Led and Hybrid Audits",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/cag-signs-249-audit-reports-in-2025-26-recoveries-at-4251-crore/article71757110.ece"
-        }
-      ],
-      "date": "2026-11-29",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "Medium",
-      "topic": "Constitutional Bodies & Accountability",
-      "summary": "The Comptroller and Auditor General of India (CAG) announced the completion of 249 audit reports during 2025–26, which led to direct financial recoveries of ₹4,251.34 crore. The supreme audit institution emphasized that data analytics, remote sensing, and hybrid audit models are now standard operating procedures across audit domains.",
-      "whyItMatters": "Demonstrates the role of CAG as the guardian of the public purse (Article 148–151) and highlights how technology integration improves public financial management and administrative transparency."
-    },
-    {
-      "headline": "Supreme Court Directs FSSAI to Implement Mandatory Front-of-Pack Nutrition Labelling",
+      "headline": "Supreme Court Directs FSSAI to Mandate Clear Front-of-Pack Warning Labels on Unhealthy Foods",
       "sources": [
         {
           "name": "The Hindu",
           "url": "https://www.thehindu.com/sci-tech/health/why-the-supreme-court-wants-red-warning-labels-on-unhealthy-packaged-foods-explained/article71753487.ece"
         }
       ],
-      "date": "2026-11-28",
-      "gsPaper": "GS II & III",
+      "date": "2026-11-30",
+      "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
       "topic": "Public Health & Governance",
-      "summary": "The Supreme Court directed the Food Safety and Standards Authority of India (FSSAI) to finalize regulations requiring red front-of-pack warning labels on ultra-processed foods rich in sugar, salt, and saturated fats. The directive aims to combat India's non-communicable disease burden by providing clear consumer warnings.",
-      "whyItMatters": "Connects Right to Health under Article 21 with regulatory governance, regulatory enforcement by FSSAI, and policy measures to address lifestyle diseases like diabetes and cardiovascular ailments."
+      "summary": "The Supreme Court directed the Food Safety and Standards Authority of India (FSSAI) to enforce a single-phase front-of-pack nutrition labelling (FoPNL) regime. The court emphasised that clear red warnings for high sugar, salt, and saturated fat content are essential to safeguard public health and combat non-communicable diseases.",
+      "whyItMatters": "FoPNL regulations touch upon the fundamental Right to Health under Article 21, consumer protection, statutory duties of food safety regulators, and structural measures against rising lifestyle diseases in India."
     },
     {
-      "headline": "Indraprastha Communique Adopted at SCO Civilizational Forum in New Delhi",
+      "headline": "India's Q2 GDP Growth Surges to 7.9% Driven by Manufacturing and Investment Revival",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/what-is-the-indraprastha-communique-issued-after-sco-civilizational-forum-in-new-delhi-explained/article71753482.ece"
-        }
-      ],
-      "date": "2026-11-29",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "Medium",
-      "topic": "International Organisations & Soft Power",
-      "summary": "Organized jointly by the Ministry of Culture and the Ministry of External Affairs, the SCO Civilizational Forum concluded in New Delhi with the release of the Indraprastha Communique. The initiative focuses on leveraging shared cultural heritage, inter-civilizational dialogue, and historical trade route connectivity among Shanghai Cooperation Organisation member states.",
-      "whyItMatters": "Reflects India's soft power diplomacy and proactive leadership within regional multilateral platforms like the SCO beyond security and economic domains."
-    }
-  ],
-  "gs1": [],
-  "gs2": [
-    {
-      "headline": "Constituent Assembly Debates on Lok Sabha Seat Limits Offer Context to Delimitation Discussions",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/lok-sabhas-500-seat-cap-was-debated-in-1949-why-constituent-assembly-rejected-change/articleshow/136264650.cms"
-        }
-      ],
-      "date": "2026-11-29",
-      "gsPaper": "GS II",
-      "relevance": "Mains",
-      "importance": "Medium",
-      "topic": "Constitution of India & Representation",
-      "summary": "Historical reviews of the 1949 Constituent Assembly debates highlight why framers initially capped Lok Sabha membership to maintain manageable assembly sizes while ensuring democratic representation per voter. These debates provide foundational arguments currently cited in discussions around seat expansion and regional demographic parity.",
-      "whyItMatters": "Useful historical context for Mains answers on electoral reforms, Parliamentary dynamics, and constitutional history under GS II."
-    }
-  ],
-  "gs3": [
-    {
-      "headline": "Taiwan Referendum Overturns 'Nuclear-Free Homeland' Policy in Favor of Energy Security",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/taiwan-votes-to-end-nuclear-free-homeland-policy-reopen-door-to-nuclear-power-use/article71756990.ece"
+          "url": "https://www.thehindu.com/business/Economy/indias-gdp-grows-79-in-july-september-2026-quarter-fy/article71760815.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/taiwan-referendum-backs-return-to-nuclear-power-overturns-decades-old-energy-policy/articleshow/136261614.cms"
+          "url": "https://timesofindia.indiatimes.com/business/india-business/indias-fiscal-deficit-touches-56-3-of-fy27-target-at-rs-9-5-lakh-crore-in-april-october/articleshow/136294351.cms"
         }
       ],
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "gsPaper": "GS III",
       "relevance": "Both",
-      "importance": "Medium",
-      "topic": "Energy Security & Clean Energy Transition",
-      "summary": "Voters in Taiwan passed a referendum ending the island's long-standing 'nuclear-free homeland' policy, paving the way to refurbish and restart decommissioned nuclear reactors. The pivot reflects growing concerns over grid reliability, soaring energy demands from semiconductor manufacturing, and carbon reduction goals.",
-      "whyItMatters": "Illustrates the global debate balancing energy security, baseline zero-carbon power generation (nuclear energy), and environmental safety concerns in tech-heavy economies."
+      "importance": "High",
+      "topic": "Indian Economy & Growth",
+      "summary": "India's Gross Domestic Product recorded a strong growth of 7.9% for the July-September quarter (Q2), outperforming analytical forecasts. Meanwhile, official fiscal data revealed that net tax collections grew steadily, with the fiscal deficit reaching 56.3% of the annual budget target by October.",
+      "whyItMatters": "Robust GDP figures combined with fiscal deficit trajectories reflect macroeconomic stability, national income trends, and monetary policy considerations for the Reserve Bank of India regarding interest rate adjustments."
     },
     {
-      "headline": "Ozone Hole Reaches Decade High Area yet Remains on Long-Term Recovery Track",
+      "headline": "Semicon India Mission Expands with 12 Fabrication and Packaging Units Approved",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/science/late-to-silicon-age-india-faces-long-climb-to-chip-independenc/article71757881.ece"
+        }
+      ],
+      "date": "2026-11-30",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Indigenisation of Technology & Industrial Policy",
+      "summary": "Under the India Semiconductor Mission (ISM), the government has approved 12 semiconductor manufacturing and assembly units representing an aggregate investment exceeding ₹1.64 lakh crore. The initiative aims to reduce import dependencies in critical electronics and establish domestic supply chain resilience.",
+      "whyItMatters": "Semiconductors are critical hardware components for modern electronics, defence systems, automotive industries, and AI. Establishing domestic fabs addresses key economic security and strategic technology objectives under GS III."
+    },
+    {
+      "headline": "Montreal Protocol Continues Long-Term Ozone Healing Despite Seasonal Fluctuations",
       "sources": [
         {
           "name": "The Hindu",
           "url": "https://www.thehindu.com/sci-tech/science/ozone-hole-largest-in-a-decade-yet-world-remains-on-track-to-shrinking-it/article71753776.ece"
         }
       ],
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "gsPaper": "GS III",
       "relevance": "Prelims",
       "importance": "Medium",
-      "topic": "Environmental Conservation & Global Treaties",
-      "summary": "Atmospheric data indicates that the Antarctic ozone hole reached 27.3 million sq. km during peak seasonal depletion, making it the largest observed in ten years due to temporary meteorological anomalies. However, scientific models confirm that overall concentrations of ozone-depleting substances (ODSs) continue to decline globally.",
-      "whyItMatters": "Demonstrates the effectiveness of the 1987 Montreal Protocol and Kigali Amendment in regulating CFCs and HCFCs despite short-term annual climate variability."
+      "topic": "Environmental Conservation & International Treaties",
+      "summary": "Despite temporary atmospheric variations expanding the Antarctic ozone hole to 27.3 million square kilometres in late September, global scientific monitoring confirms overall atmospheric recovery. Phasing out ozone-depleting substances (ODS) under the Montreal Protocol keeps the ozone layer on course for complete restoration by mid-century.",
+      "whyItMatters": "Illustrates the tangible impact of international environmental governance (Montreal Protocol, Kigali Amendment) and provides clear data on atmospheric chemistry relevant to UPSC Prelims and Mains environment sections."
+    }
+  ],
+  "gs1": [
+    {
+      "headline": "Arunachal Pradesh Inaugurates Northeast India's First Astro-Tourism Observatory at Anini",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece"
+        }
+      ],
+      "date": "2026-11-30",
+      "gsPaper": "GS I",
+      "relevance": "Prelims",
+      "importance": "Medium",
+      "topic": "Physical Geography & Tourism Potential",
+      "summary": "Northeast India's inaugural dark-sky astro-tourism observatory was opened at Anini in the Dibang Valley of Arunachal Pradesh. Situated near the Matu Waterfall, the facility leverages low light pollution in the Eastern Himalayas to promote scientific tourism and local sustainable livelihoods.",
+      "whyItMatters": "Highlights geographic advantages of high-altitude, low-light-pollution zones in India suitable for dark-sky reserves and sustainable eco-tourism initiatives."
+    }
+  ],
+  "gs2": [
+    {
+      "headline": "DMK Delimitation Stance Advocates Centenary Freeze on Inter-State Lok Sabha Seat Allocations",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-delimitation-stand-how-it-departs-from-the-justice-kurian-joseph-committee-recommendations/article71761447.ece"
+        }
+      ],
+      "date": "2026-11-30",
+      "gsPaper": "GS II",
+      "relevance": "Mains",
+      "importance": "High",
+      "topic": "Federalism & Constitutional Provisions",
+      "summary": "Discussions surrounding parliamentary constituency reallocation have highlighted differing institutional proposals, including recommendations from the Justice Kurian Joseph Committee. Southern political entities suggest extending the freeze on inter-state seat allocation until 2126 to prevent penalising states that successfully implemented national population control policies.",
+      "whyItMatters": "Examines core tensions in Indian federalism between proportional democratic representation (population-based) and asymmetric federal safeguards for socio-economically performing states."
+    },
+    {
+      "headline": "ICMR Survey Highlights Micronutrient Deficiencies Among Urban Women and Adolescents",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/urban-women-children-more-prone-to-iron-deficiency-b12-deficiency-high-among-adolescents-icmr-survey/articleshow/136293831.cms"
+        }
+      ],
+      "date": "2026-11-30",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Health, Nutrition & Social Justice",
+      "summary": "A comprehensive survey by the Indian Council of Medical Research (ICMR) indicates high prevalence rates of iron deficiency among urban women and young children, alongside widespread Vitamin B12 deficiencies among adolescents. The findings underscore the need to redesign urban nutritional interventions and fortification programs.",
+      "whyItMatters": "Provides vital empirical data for Mains answer writing on hidden hunger, malnutrition, POSHAN Abhiyaan implementation gaps, and public health policy interventions."
+    }
+  ],
+  "gs3": [
+    {
+      "headline": "Commerce Ministry Reports Advanced Stage in India-Canada CEPA Negotiations",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Economy/trade-pact-talks-with-canada-at-advanced-stage-commerce-secretary/article71760036.ece"
+        }
+      ],
+      "date": "2026-11-30",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "Medium",
+      "topic": "Bilateral Trade & Comprehensive Economic Agreements",
+      "summary": "India and Canada have concluded the sixth round of negotiations for the proposed Comprehensive Economic Partnership Agreement (CEPA). Discussions cover market access for goods, services, investment protection, and resilient supply chains.",
+      "whyItMatters": "Crucial for understanding India's evolving foreign trade policy, bilateral trade diversification, and economic diplomacy in North America."
     }
   ],
   "gs4": [],
@@ -169,98 +166,100 @@
     {
       "fact": "Siphamia bengalensis",
       "category": "Species",
-      "detail": "A newly identified cardinalfish species discovered from trawl bycatch off the Kasimedu landing centre in Chennai, named after the Bay of Bengal."
+      "detail": "A newly identified species of cardinal fish discovered off the Chennai coast in the Bay of Bengal from trawl bycatch."
     },
     {
-      "fact": "Analog Space Simulation Facility",
+      "fact": "Gerrymandering",
       "category": "Terminology",
-      "detail": "Ground-based habitats replicating extreme space environments (isolation, confinement, altered gravity) used by space agencies like ISRO to test human endurance and equipment performance."
+      "detail": "The political manipulation of electoral constituency boundaries with the intent to create an unfair advantage for a specific party or group."
     },
     {
-      "fact": "Front-of-Pack Nutrition Labelling (FoPNL)",
+      "fact": "Anini",
+      "category": "Places",
+      "detail": "Headquarters of the Dibang Valley district in Arunachal Pradesh; site of Northeast India's first dedicated astro-tourism dark-sky observatory."
+    },
+    {
+      "fact": "PUSHTI and MITRA",
       "category": "Schemes",
-      "detail": "Regulatory labelling system mandated on pre-packaged foods to clearly highlight high levels of sugar, salt, and fats using high-visibility warning symbols."
+      "detail": "Digital platforms launched by the National Council for Teacher Education (NCTE) under the National Education Policy (NEP) 2020 to standardise teacher education and quality."
     },
     {
-      "fact": "Indraprastha Communique",
+      "fact": "Montreal Protocol (1987)",
       "category": "Organizations",
-      "detail": "A joint declaration adopted at the SCO Civilizational Forum in New Delhi focusing on soft diplomacy, cultural heritage preservation, and historic trade routes."
-    },
-    {
-      "fact": "Grahampearsonite",
-      "category": "Terminology",
-      "detail": "A newly recognized natural mineral inclusion discovered inside a 500-million-year-old diamond, named after Canadian geologist Graham Pearson."
+      "detail": "An international treaty designed to protect the ozone layer by phasing out the production of numerous substances responsible for ozone depletion."
     }
   ],
   "quiz": [
     {
-      "question": "Regarding the Cash Reserve Ratio (CRR) in India, consider the following statements:\n1. CRR represents the fraction of Net Demand and Time Liabilities (NDTL) that commercial banks must maintain as liquid cash with the Reserve Bank of India.\n2. Banks earn a fixed interest rate on the CRR balances deposited with the RBI.\nWhich of the statements given above is/are correct?",
+      "question": "Regarding the Front-of-Pack Nutrition Labelling (FoPNL) in India, consider the following statements:\n1. FSSAI is the statutory body responsible for framing food safety standards under the Food Safety and Standards Act, 2006.\n2. The Supreme Court recently directed FSSAI to implement clear front-of-pack warning labels for products high in sugar, salt, and fats.\nWhich of the statements given above is/are correct?",
       "options": [
         "1 only",
         "2 only",
         "Both 1 and 2",
         "Neither 1 nor 2"
       ],
-      "correctIndex": 0,
-      "explanation": "Statement 1 is correct. Statement 2 is incorrect because the RBI does not pay any interest to commercial banks on the funds held under CRR."
+      "correctIndex": 2,
+      "explanation": "Both statements are correct. FSSAI operates under the Ministry of Health and Family Welfare pursuant to the FSS Act 2006, and the apex court has mandated FoPNL regulations to address non-communicable health risks."
     },
     {
-      "question": "With reference to global environmental agreements, the Montreal Protocol is primarily responsible for:",
+      "question": "Which one of the following places in Northeast India was recently in the news for setting up its first dark-sky astro-tourism observatory?",
       "options": [
-        "Phase-out of ozone-depleting chemical substances",
-        "Regulation of international transboundary movement of hazardous wastes",
-        "Protection of wetlands of international importance",
-        "Conservation of migratory species of wild animals"
-      ],
-      "correctIndex": 0,
-      "explanation": "The Montreal Protocol (1987) focuses on protecting the stratospheric ozone layer by phasing out the production and consumption of ozone-depleting substances."
-    },
-    {
-      "question": "The 'Indraprastha Communique', recently seen in the news, is associated with which international grouping?",
-      "options": [
-        "ASEAN",
-        "Shanghai Cooperation Organisation (SCO)",
-        "BIMSTEC",
-        "G20"
+        "Mawlynnong, Meghalaya",
+        "Anini, Arunachal Pradesh",
+        "Ukhrul, Manipur",
+        "Dzükou Valley, Nagaland"
       ],
       "correctIndex": 1,
-      "explanation": "The Indraprastha Communique was issued following the SCO Civilizational Forum hosted by India in New Delhi to promote cultural and civilizational exchange among SCO countries."
+      "explanation": "Anini, located in the Dibang Valley of Arunachal Pradesh, inaugurated Northeast India's first astro-tourism observatory."
+    },
+    {
+      "question": "With reference to Constitutional provisions regarding Delimitation in India, consider the following:\n1. Article 82 of the Constitution mandates the readjustment of Lok Sabha seats after every census by a Delimitation Commission.\n2. Delimitation Commission orders have the force of law and cannot be called into question before any court of law.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both statements are correct. Under Article 82, Parliament enacts a Delimitation Act after every Census. Once published by the Delimitation Commission, its orders carry statutory force and enjoy immunity from judicial scrutiny regarding boundary readjustments."
     }
   ],
   "schemes": [
     {
-      "name": "Front-of-Pack Nutrition Labelling (FoPNL) Norms",
-      "ministry": "Ministry of Health and Family Welfare / FSSAI",
-      "beneficiaries": "General Consumers",
-      "objective": "To inform consumers about high content of sugar, salt, and saturated fats in processed food through front-facing visual indicators.",
+      "name": "India Semiconductor Mission (ISM)",
+      "ministry": "Ministry of Electronics and Information Technology (MeitY)",
+      "beneficiaries": "Electronics manufacturing ecosystem, domestic semiconductor foundries, design startups",
+      "objective": "Build a vibrant, sustainable semiconductor and display ecosystem to enable India’s emergence as a global hub for electronics manufacturing.",
       "keyFeatures": [
-        "Mandatory red color warning symbols on pre-packaged foods exceeding nutritional thresholds.",
-        "Single-phase roll-out framework enforced by FSSAI."
+        "Financial support of up to 50% of project cost for setting up Semiconductor Fabs and Display Fabs.",
+        "Fiscal support for Assembly, Testing, Marking, and Packaging (ATMP) and OSAT facilities.",
+        "Design Linked Incentive (DLI) scheme offering financial incentives for semiconductor design."
       ],
-      "funding": "Not specified in source coverage",
-      "upscRelevance": "GS II (Public Health & Regulatory Governance) & GS III (Food Processing Standards)."
+      "funding": "Outlay of ₹76,000 crore under the Semicon India Programme.",
+      "upscRelevance": "Highly relevant for GS III topics on industrial growth, technological self-reliance (Atmanirbhar Bharat), and critical infrastructure."
     }
   ],
   "mainsEnrichment": [
     {
-      "topic": "Public Financial Accountability & Governance",
+      "topic": "Public Health & Urban Nutrition (GS II)",
       "points": [
-        "Data-Led Auditing: CAG's implementation of hybrid and remote data-led audit frameworks yielded ₹4,251.34 crore in financial recoveries across 249 reports in 2025–26, demonstrating how digital tools enhance fiscal oversight."
+        "ICMR Survey Finding: Urban women and children show heightened susceptibility to iron deficiency, while adolescents face acute Vitamin B12 deficiencies, demonstrating that urbanisation does not automatically eliminate hidden hunger.",
+        "Judicial Precedent on Article 21: Supreme Court explicitly linked clear nutritional warning labels (FoPNL) on ultra-processed foods directly to the fundamental Right to Health under Article 21."
       ]
     },
     {
-      "topic": "Regulatory Interventions in Public Health",
+      "topic": "Rehabilitation of Vulnerable Groups (GS II)",
       "points": [
-        "Preventive Health Governance: Supreme Court intervention requiring FSSAI to mandate Front-of-Pack Nutrition Labelling (FoPNL) illustrates judicial enforcement of Article 21 (Right to Health) against non-communicable lifestyle diseases."
+        "Karnataka's 'Nanna Guruthu' Campaign: Demonstrates a model for post-rescue rehabilitation of freed bonded labourers by moving beyond initial financial assistance toward formal socio-economic identity creation and structural welfare integration."
       ]
     }
   ],
   "whatToRemember": [
-    "RBI reduced the minimum daily CRR maintenance requirement for commercial banks from 95% to 90%, releasing over ₹40,000 crore into the banking system.",
-    "ISRO's Human Space Flight Centre issued an EoI to build an Earth-based Analog Space Simulation Facility for astronaut training.",
-    "Supreme Court ordered FSSAI to enforce mandatory red warning labels on unhealthy processed foods under Front-of-Pack Nutrition Labelling rules.",
-    "CAG recovered ₹4,251 crore through data-led audit practices across 249 signed audit reports in 2025–26.",
-    "Taiwan voted to overturn its long-standing 'nuclear-free homeland' policy via a public referendum to safeguard energy security.",
-    "Siphamia bengalensis is a newly discovered species of cardinalfish named after the Bay of Bengal off the Chennai coast."
+    "India registered a strong Q2 GDP growth of 7.9%, showcasing economic resilience despite global macroeconomic headwinds.",
+    "Supreme Court ordered FSSAI to mandate front-of-pack red warning labels on packaged foods high in salt, sugar, and saturated fats within four months.",
+    "Parliament introduced the Delimitation Bill, sparking debate over demographic representation versus federal fairness between northern and southern states.",
+    "Semicon India programme has sanctioned 12 semiconductor manufacturing and packaging units involving over ₹1.64 lakh crore in investments.",
+    "Arunachal Pradesh established Northeast India's first astro-tourism observatory at Anini in Dibang Valley.",
+    "The 1987 Montreal Protocol remains effective as global long-term ozone recovery stays on track despite annual seasonal variations."
   ]
 }
