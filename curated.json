@@ -1,197 +1,270 @@
 {
-  "date": "2026-11-30",
-  "updatedAt": "2026-11-30T14:14:53.956Z",
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T21:51:06.120Z",
   "frontPage": [
     {
-      "headline": "Special Parliamentary Session Introduced Bills for Delimitation and Constitutional Reorganisation",
+      "headline": "Lok Sabha passes Constitutional Amendment Bills for nationwide delimitation and women's reservation",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece"
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-vote-margin/article71766537.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/special-parliament-session-stormy-scenes-in-lok-sabha-over-delimitation-bill-amit-shah-akhilesh-yadav-gaurav-gogoi-priyanka-gandhi/articleshow/136288865.cms"
+          "url": "https://timesofindia.indiatimes.com/india/nda-secures-passage-of-quota-delimit-bill-with-over-2/3rds-majority/articleshow/136348367.cms"
         }
       ],
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Electoral Reforms & Federalism",
-      "summary": "Parliament witnessed debates following the introduction of the Delimitation Bill and related Constitutional Amendment Bills in the Lok Sabha. The legislation lays the groundwork for readjusting parliamentary and assembly constituency boundaries across states following upcoming census data.",
-      "whyItMatters": "Delimitation directly impacts federal representation, inter-state equity between high-population northern states and demographic-transitioning southern states, and constitutional provisions under Article 82 and Article 170."
+      "topic": "Parliament & State Legislatures",
+      "summary": "The Lok Sabha passed constitutional amendment bills expanding the total seats from 543 to 850 and enabling nationwide delimitation alongside political reservation for women in legislative bodies. The measure secured the requisite two-thirds majority amidst cross-voting and opposition walkouts.",
+      "whyItMatters": "This reform significantly reshapes electoral geography and parliamentary representation in India, impacting federal seat allocation across states and legislative gender parity."
     },
     {
-      "headline": "Supreme Court Directs FSSAI to Mandate Clear Front-of-Pack Warning Labels on Unhealthy Foods",
+      "headline": "India and Netherlands upgrade bilateral relations to Strategic Partnership with 17 MoUs",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/health/why-the-supreme-court-wants-red-warning-labels-on-unhealthy-packaged-foods-explained/article71753487.ece"
+          "url": "https://www.thehindu.com/news/national/india-netherlands-elevating-ties-to-strategic-partnership-says-pm-modi/article70988590.ece"
         }
       ],
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Public Health & Governance",
-      "summary": "The Supreme Court directed the Food Safety and Standards Authority of India (FSSAI) to enforce a single-phase front-of-pack nutrition labelling (FoPNL) regime. The court emphasised that clear red warnings for high sugar, salt, and saturated fat content are essential to safeguard public health and combat non-communicable diseases.",
-      "whyItMatters": "FoPNL regulations touch upon the fundamental Right to Health under Article 21, consumer protection, statutory duties of food safety regulators, and structural measures against rising lifestyle diseases in India."
+      "topic": "Bilateral Relations",
+      "summary": "India and the Netherlands elevated their diplomatic ties to a Strategic Partnership, signing 17 Agreements across key sectors including water management, renewable energy, and semiconductor fabrication involving Tata Electronics and ASML.",
+      "whyItMatters": "Strengthens technology transfer and supply chain resilience in critical sectors like semiconductors and green transition between India and Europe."
     },
     {
-      "headline": "India's Q2 GDP Growth Surges to 7.9% Driven by Manufacturing and Investment Revival",
+      "headline": "India's Current Account Deficit narrows to 2% of GDP in Q2 FY27",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/indias-current-account-deficit-narrows-to-2-of-gdp-in-q2-fy27-despite-higher-outflows/articleshow/136338118.cms"
+        }
+      ],
+      "date": "2026-12-01",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Indian Economy",
+      "summary": "India's Current Account Deficit (CAD) narrowed to 2% of GDP for the second quarter, aided by a reduction in the merchandise trade deficit to $88.6 billion and an increase in net services exports to $53.9 billion.",
+      "whyItMatters": "Reflects external sector macroeconomic stability, robust services export performance, and lower import bill pressures."
+    },
+    {
+      "headline": "IMD projects warmer winter across India driven by active El Niño conditions",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/indias-gdp-grows-79-in-july-september-2026-quarter-fy/article71760815.ece"
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/warmer-winter-in-the-offing-on-the-back-of-el-nino-imd/article71761515.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/indias-fiscal-deficit-touches-56-3-of-fy27-target-at-rs-9-5-lakh-crore-in-april-october/articleshow/136294351.cms"
+          "url": "https://timesofindia.indiatimes.com/india/winter-likely-to-be-warmer-in-most-parts-of-the-country-imd/articleshow/136303035.cms"
         }
       ],
       "date": "2026-11-30",
-      "gsPaper": "GS III",
+      "gsPaper": "GS I & III",
       "relevance": "Both",
-      "importance": "High",
-      "topic": "Indian Economy & Growth",
-      "summary": "India's Gross Domestic Product recorded a strong growth of 7.9% for the July-September quarter (Q2), outperforming analytical forecasts. Meanwhile, official fiscal data revealed that net tax collections grew steadily, with the fiscal deficit reaching 56.3% of the annual budget target by October.",
-      "whyItMatters": "Robust GDP figures combined with fiscal deficit trajectories reflect macroeconomic stability, national income trends, and monetary policy considerations for the Reserve Bank of India regarding interest rate adjustments."
+      "importance": "Medium",
+      "topic": "Climatology & Agriculture",
+      "summary": "The India Meteorological Department (IMD) forecast warmer-than-normal minimum temperatures across most of India from December through February, linked to prevailing strong El Niño conditions in the Equatorial Pacific.",
+      "whyItMatters": "Warmer winter temperatures can directly impact Rabi crop yields (especially wheat), regional hydrology, and energy demand dynamics."
     },
     {
-      "headline": "Semicon India Mission Expands with 12 Fabrication and Packaging Units Approved",
+      "headline": "Highways and habitat fragmentation endanger the critically endangered Rameshwaram Ornamental Tarantula",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/late-to-silicon-age-india-faces-long-climb-to-chip-independenc/article71757881.ece"
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/a-highway-road-endangers-ornamental-tarantula-already-on-the-verge-of-extinction-in-rameswaram/article71715662.ece"
         }
       ],
-      "date": "2026-11-30",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Indigenisation of Technology & Industrial Policy",
-      "summary": "Under the India Semiconductor Mission (ISM), the government has approved 12 semiconductor manufacturing and assembly units representing an aggregate investment exceeding ₹1.64 lakh crore. The initiative aims to reduce import dependencies in critical electronics and establish domestic supply chain resilience.",
-      "whyItMatters": "Semiconductors are critical hardware components for modern electronics, defence systems, automotive industries, and AI. Establishing domestic fabs addresses key economic security and strategic technology objectives under GS III."
-    },
-    {
-      "headline": "Montreal Protocol Continues Long-Term Ozone Healing Despite Seasonal Fluctuations",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/ozone-hole-largest-in-a-decade-yet-world-remains-on-track-to-shrinking-it/article71753776.ece"
-        }
-      ],
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "gsPaper": "GS III",
       "relevance": "Prelims",
       "importance": "Medium",
-      "topic": "Environmental Conservation & International Treaties",
-      "summary": "Despite temporary atmospheric variations expanding the Antarctic ozone hole to 27.3 million square kilometres in late September, global scientific monitoring confirms overall atmospheric recovery. Phasing out ozone-depleting substances (ODS) under the Montreal Protocol keeps the ozone layer on course for complete restoration by mid-century.",
-      "whyItMatters": "Illustrates the tangible impact of international environmental governance (Montreal Protocol, Kigali Amendment) and provides clear data on atmospheric chemistry relevant to UPSC Prelims and Mains environment sections."
+      "topic": "Biodiversity & Conservation",
+      "summary": "Infrastructure development and highway expansion on Rameswaram Island threaten the micro-habitat of the Rameshwaram Ornamental Tarantula (Poecilotheria hanumavilasumica), an endemic species classified as Critically Endangered on the IUCN Red List.",
+      "whyItMatters": "Highlights the environmental trade-offs of linear infrastructure projects in ecologically fragile island ecosystems."
+    },
+    {
+      "headline": "Oxford and Serum Institute initiate trials for new Bundibugyo Ebola virus vaccine in Congo",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/testing-of-ebola-vaccine-begins-in-congo-where-more-than-6000-people-have-died/article71766613.ece"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/science/first-vaccine-targeting-rare-ebola-virus-begins-human-testing-in-congo-after-outbreak-kills-over-6000/articleshow/136342543.cms"
+        }
+      ],
+      "date": "2026-12-01",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Biotechnology & Health",
+      "summary": "Human trials have commenced in the Democratic Republic of Congo for the ChAdOx1 BDBV vaccine candidate, developed jointly by the University of Oxford and the Serum Institute of India, targeting the rare Bundibugyo Ebola virus strain.",
+      "whyItMatters": "Demonstrates India's growing role in global biopharmaceutical development for neglected emerging infectious diseases."
     }
   ],
   "gs1": [
     {
-      "headline": "Arunachal Pradesh Inaugurates Northeast India's First Astro-Tourism Observatory at Anini",
+      "headline": "IMD issues winter forecast predicting above-normal temperatures due to El Niño",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece"
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/warmer-winter-in-the-offing-on-the-back-of-el-nino-imd/article71761515.ece"
         }
       ],
       "date": "2026-11-30",
       "gsPaper": "GS I",
-      "relevance": "Prelims",
+      "relevance": "Both",
       "importance": "Medium",
-      "topic": "Physical Geography & Tourism Potential",
-      "summary": "Northeast India's inaugural dark-sky astro-tourism observatory was opened at Anini in the Dibang Valley of Arunachal Pradesh. Situated near the Matu Waterfall, the facility leverages low light pollution in the Eastern Himalayas to promote scientific tourism and local sustainable livelihoods.",
-      "whyItMatters": "Highlights geographic advantages of high-altitude, low-light-pollution zones in India suitable for dark-sky reserves and sustainable eco-tourism initiatives."
+      "topic": "Important Geophysical Phenomena",
+      "summary": "El Niño driven global atmospheric shifts are expected to alter regional atmospheric circulation over South Asia, reducing cold wave days and keeping winter temperatures warmer than baseline averages.",
+      "whyItMatters": "Directly links teleconnections (El Niño/ENSO) with seasonal climate variability in the Indian subcontinent."
     }
   ],
   "gs2": [
     {
-      "headline": "DMK Delimitation Stance Advocates Centenary Freeze on Inter-State Lok Sabha Seat Allocations",
+      "headline": "Lok Sabha passes legislative expansion and Delimitation Constitutional Bills",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-delimitation-stand-how-it-departs-from-the-justice-kurian-joseph-committee-recommendations/article71761447.ece"
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-vote-margin/article71766537.ece"
         }
       ],
-      "date": "2026-11-30",
-      "gsPaper": "GS II",
-      "relevance": "Mains",
-      "importance": "High",
-      "topic": "Federalism & Constitutional Provisions",
-      "summary": "Discussions surrounding parliamentary constituency reallocation have highlighted differing institutional proposals, including recommendations from the Justice Kurian Joseph Committee. Southern political entities suggest extending the freeze on inter-state seat allocation until 2126 to prevent penalising states that successfully implemented national population control policies.",
-      "whyItMatters": "Examines core tensions in Indian federalism between proportional democratic representation (population-based) and asymmetric federal safeguards for socio-economically performing states."
-    },
-    {
-      "headline": "ICMR Survey Highlights Micronutrient Deficiencies Among Urban Women and Adolescents",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/urban-women-children-more-prone-to-iron-deficiency-b12-deficiency-high-among-adolescents-icmr-survey/articleshow/136293831.cms"
-        }
-      ],
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Health, Nutrition & Social Justice",
-      "summary": "A comprehensive survey by the Indian Council of Medical Research (ICMR) indicates high prevalence rates of iron deficiency among urban women and young children, alongside widespread Vitamin B12 deficiencies among adolescents. The findings underscore the need to redesign urban nutritional interventions and fortification programs.",
-      "whyItMatters": "Provides vital empirical data for Mains answer writing on hidden hunger, malnutrition, POSHAN Abhiyaan implementation gaps, and public health policy interventions."
+      "topic": "Structure, Organization and Functioning of the Legislature",
+      "summary": "The Lower House approved the Constitution Amendment Bills to increase Lok Sabha strength to 850 seats and initiate delimitation, fulfilling prerequisites for enacting women's legislative quotas.",
+      "whyItMatters": "Delimitation poses core questions regarding population-based federal representation versus state-level population control performance."
+    },
+    {
+      "headline": "India-Netherlands elevate relations to Strategic Partnership across 17 domains",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/india-netherlands-elevating-ties-to-strategic-partnership-says-pm-modi/article70988590.ece"
+        }
+      ],
+      "date": "2026-12-01",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Bilateral Agreements involving India",
+      "summary": "India and the Netherlands entered a Strategic Partnership with 17 MoUs signed across water management, green technology, maritime trade, and semiconductor manufacturing collaboration.",
+      "whyItMatters": "Enhances India-EU diplomatic engagement and secures high-tech manufacturing partnerships with global leaders like ASML."
+    },
+    {
+      "headline": "Supreme Court clarifies procedure for appointing State Directors General of Police",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/cant-mix-seniors-juniors-in-list-to-pick-dgp-from-supreme-court/articleshow/136347055.cms"
+        }
+      ],
+      "date": "2026-12-02",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "Medium",
+      "topic": "Police Reforms & Executive Oversight",
+      "summary": "The Supreme Court reiterated that State governments cannot mix senior and junior IPS officers in the panel sent to the UPSC for choosing a Director General of Police (DGP), upholding strict seniority standards under Prakash Singh guidelines.",
+      "whyItMatters": "Reinforces judicial guidelines on civil service reforms and curbs arbitrary executive discretion in top police appointments."
     }
   ],
   "gs3": [
     {
-      "headline": "Commerce Ministry Reports Advanced Stage in India-Canada CEPA Negotiations",
+      "headline": "Bureau of Indian Standards flags Rhenium metal risk in gold jewellery purity testing",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/your-gold-jewellery-may-contain-less-gold-than-its-hallmark-suggests-bis-flags-rhenium-adulteration-risk-a-high-melting-point-metal-that-may-evade-xrf-purity-tests-and-asks-dgft-to-examine-import-controls/articleshow/136314933.cms"
+        }
+      ],
+      "date": "2026-12-01",
+      "gsPaper": "GS III",
+      "relevance": "Prelims",
+      "importance": "Medium",
+      "topic": "Consumer Protection & Standards",
+      "summary": "The BIS alerted authorities regarding adulteration of gold bullion with Rhenium, a high-density, high-melting-point industrial metal that can evade standard X-ray Fluorescence (XRF) purity testing techniques.",
+      "whyItMatters": "Raises questions on regulatory oversight, standardisation compliance, and import restrictions managed by DGFT."
+    },
+    {
+      "headline": "Congo trials Oxford-Serum Institute vaccine against Bundibugyo Ebola virus strain",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/trade-pact-talks-with-canada-at-advanced-stage-commerce-secretary/article71760036.ece"
+          "url": "https://www.thehindu.com/news/international/testing-of-ebola-vaccine-begins-in-congo-where-more-than-6000-people-have-died/article71766613.ece"
         }
       ],
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "gsPaper": "GS III",
       "relevance": "Both",
+      "importance": "High",
+      "topic": "Biotechnology",
+      "summary": "Trials for the ChAdOx1 BDBV vaccine candidate began in DRC to combat the Bundibugyo Ebola strain, which currently lacks approved preventative treatments.",
+      "whyItMatters": "Illustrates vector-based vaccine platform utility for emerging tropical pathogens."
+    },
+    {
+      "headline": "Undersea geothermal plant in Pacific achieves net-positive power generation breakthrough",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/science/discovery/seattle-engineers-produce-the-worlds-first-net-positive-underwater-geothermal-electricity-they-remotely-operated-a-3-tonne-geothermal-power-plant-installed-a-mile-beneath-the-pacific-ocean-at-an-active-volcano/articleshow/136289729.cms"
+        }
+      ],
+      "date": "2026-12-01",
+      "gsPaper": "GS III",
+      "relevance": "Prelims",
       "importance": "Medium",
-      "topic": "Bilateral Trade & Comprehensive Economic Agreements",
-      "summary": "India and Canada have concluded the sixth round of negotiations for the proposed Comprehensive Economic Partnership Agreement (CEPA). Discussions cover market access for goods, services, investment protection, and resilient supply chains.",
-      "whyItMatters": "Crucial for understanding India's evolving foreign trade policy, bilateral trade diversification, and economic diplomacy in North America."
+      "topic": "Energy & Technology",
+      "summary": "Engineers successfully generated net-positive electricity using a remotely operated underwater geothermal power plant anchored near the active Axial Seamount volcano beneath the Pacific Ocean.",
+      "whyItMatters": "Opens new frontiers for offshore renewable energy harvesting from deep-sea hydrothermal and volcanic activity."
     }
   ],
   "gs4": [],
   "prelimsRadar": [
     {
-      "fact": "Siphamia bengalensis",
+      "fact": "Poecilotheria hanumavilasumica (Rameshwaram Ornamental Tarantula)",
       "category": "Species",
-      "detail": "A newly identified species of cardinal fish discovered off the Chennai coast in the Bay of Bengal from trawl bycatch."
+      "detail": "A Critically Endangered spider species endemic to Rameswaram Island in Tamil Nadu, facing severe habitat loss due to coastal infrastructure projects."
     },
     {
-      "fact": "Gerrymandering",
+      "fact": "Jagannath Nayak",
+      "category": "Personalities",
+      "detail": "Appointed as the new Chairman of the Defence Research and Development Organisation (DRDO)."
+    },
+    {
+      "fact": "ChAdOx1 BDBV",
       "category": "Terminology",
-      "detail": "The political manipulation of electoral constituency boundaries with the intent to create an unfair advantage for a specific party or group."
+      "detail": "A monovalent adenoviral vector vaccine candidate developed to target the Bundibugyo strain of the Ebola virus."
     },
     {
-      "fact": "Anini",
+      "fact": "Rhenium",
+      "category": "Terminology",
+      "detail": "A rare, dense, high-melting-point transition metal flagged by BIS for its misuse as an adulterant in gold bullion that evades conventional XRF purity tests."
+    },
+    {
+      "fact": "Anini Astro-Tourism Observatory",
       "category": "Places",
-      "detail": "Headquarters of the Dibang Valley district in Arunachal Pradesh; site of Northeast India's first dedicated astro-tourism dark-sky observatory."
+      "detail": "Northeast India's first dedicated astro-tourism dark-sky facility launched in Dibang Valley, Arunachal Pradesh."
     },
     {
-      "fact": "PUSHTI and MITRA",
-      "category": "Schemes",
-      "detail": "Digital platforms launched by the National Council for Teacher Education (NCTE) under the National Education Policy (NEP) 2020 to standardise teacher education and quality."
-    },
-    {
-      "fact": "Montreal Protocol (1987)",
-      "category": "Organizations",
-      "detail": "An international treaty designed to protect the ozone layer by phasing out the production of numerous substances responsible for ozone depletion."
+      "fact": "Axial Seamount",
+      "category": "Places",
+      "detail": "An active underwater volcano in the Pacific Ocean where the first successful net-positive subsea geothermal power generation test was conducted."
     }
   ],
   "quiz": [
     {
-      "question": "Regarding the Front-of-Pack Nutrition Labelling (FoPNL) in India, consider the following statements:\n1. FSSAI is the statutory body responsible for framing food safety standards under the Food Safety and Standards Act, 2006.\n2. The Supreme Court recently directed FSSAI to implement clear front-of-pack warning labels for products high in sugar, salt, and fats.\nWhich of the statements given above is/are correct?",
+      "question": "With reference to the Rameshwaram Ornamental Tarantula (Poecilotheria hanumavilasumica), consider the following statements:\n1. It is endemic to the coastal regions of Tamil Nadu.\n2. It is classified as 'Critically Endangered' on the IUCN Red List.\nWhich of the statements given above is/are correct?",
       "options": [
         "1 only",
         "2 only",
@@ -199,67 +272,52 @@
         "Neither 1 nor 2"
       ],
       "correctIndex": 2,
-      "explanation": "Both statements are correct. FSSAI operates under the Ministry of Health and Family Welfare pursuant to the FSS Act 2006, and the apex court has mandated FoPNL regulations to address non-communicable health risks."
+      "explanation": "Both statements are correct. Poecilotheria hanumavilasumica is endemic to Rameswaram Island, Tamil Nadu, and is listed as Critically Endangered due to extreme habitat loss."
     },
     {
-      "question": "Which one of the following places in Northeast India was recently in the news for setting up its first dark-sky astro-tourism observatory?",
+      "question": "The transition metal 'Rhenium' was recently in news in the context of:",
       "options": [
-        "Mawlynnong, Meghalaya",
-        "Anini, Arunachal Pradesh",
-        "Ukhrul, Manipur",
-        "Dzükou Valley, Nagaland"
+        "Semiconductors fabrication in ISRO satellites",
+        "Adulteration of gold jewellery evading standard XRF testing",
+        "Deep-sea mining in the Central Indian Ocean Basin",
+        "Alternative cathode material in Solid-State Batteries"
       ],
       "correctIndex": 1,
-      "explanation": "Anini, located in the Dibang Valley of Arunachal Pradesh, inaugurated Northeast India's first astro-tourism observatory."
+      "explanation": "The Bureau of Indian Standards (BIS) flagged Rhenium due to its use as an adulterant in gold jewellery, as its density allows it to bypass standard X-ray Fluorescence (XRF) purity checks."
     },
     {
-      "question": "With reference to Constitutional provisions regarding Delimitation in India, consider the following:\n1. Article 82 of the Constitution mandates the readjustment of Lok Sabha seats after every census by a Delimitation Commission.\n2. Delimitation Commission orders have the force of law and cannot be called into question before any court of law.\nWhich of the statements given above is/are correct?",
+      "question": "Which among the following correctly describes 'ChAdOx1 BDBV'?",
       "options": [
-        "1 only",
-        "2 only",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
+        "A viral vector vaccine candidate targeting the Bundibugyo Ebola virus",
+        "A high-altitude surveillance drone developed by DRDO",
+        "A newly discovered exoplanet in the habitable zone",
+        "An AI system used for cybersecurity threat intelligence"
       ],
-      "correctIndex": 2,
-      "explanation": "Both statements are correct. Under Article 82, Parliament enacts a Delimitation Act after every Census. Once published by the Delimitation Commission, its orders carry statutory force and enjoy immunity from judicial scrutiny regarding boundary readjustments."
+      "correctIndex": 0,
+      "explanation": "ChAdOx1 BDBV is an experimental vaccine developed by the University of Oxford and Serum Institute of India to protect against the Bundibugyo Ebola virus."
     }
   ],
-  "schemes": [
-    {
-      "name": "India Semiconductor Mission (ISM)",
-      "ministry": "Ministry of Electronics and Information Technology (MeitY)",
-      "beneficiaries": "Electronics manufacturing ecosystem, domestic semiconductor foundries, design startups",
-      "objective": "Build a vibrant, sustainable semiconductor and display ecosystem to enable India’s emergence as a global hub for electronics manufacturing.",
-      "keyFeatures": [
-        "Financial support of up to 50% of project cost for setting up Semiconductor Fabs and Display Fabs.",
-        "Fiscal support for Assembly, Testing, Marking, and Packaging (ATMP) and OSAT facilities.",
-        "Design Linked Incentive (DLI) scheme offering financial incentives for semiconductor design."
-      ],
-      "funding": "Outlay of ₹76,000 crore under the Semicon India Programme.",
-      "upscRelevance": "Highly relevant for GS III topics on industrial growth, technological self-reliance (Atmanirbhar Bharat), and critical infrastructure."
-    }
-  ],
+  "schemes": [],
   "mainsEnrichment": [
     {
-      "topic": "Public Health & Urban Nutrition (GS II)",
+      "topic": "Police Reforms & Governance",
       "points": [
-        "ICMR Survey Finding: Urban women and children show heightened susceptibility to iron deficiency, while adolescents face acute Vitamin B12 deficiencies, demonstrating that urbanisation does not automatically eliminate hidden hunger.",
-        "Judicial Precedent on Article 21: Supreme Court explicitly linked clear nutritional warning labels (FoPNL) on ultra-processed foods directly to the fundamental Right to Health under Article 21."
+        "Supreme Court Ruling on DGP Selection: Emphasised that state governments cannot dilute merit or seniority by mixing junior officers into the empanelment list submitted to UPSC for appointing a State Police Chief."
       ]
     },
     {
-      "topic": "Rehabilitation of Vulnerable Groups (GS II)",
+      "topic": "Macroeconomic Indicators",
       "points": [
-        "Karnataka's 'Nanna Guruthu' Campaign: Demonstrates a model for post-rescue rehabilitation of freed bonded labourers by moving beyond initial financial assistance toward formal socio-economic identity creation and structural welfare integration."
+        "Q2 Current Account Deficit (CAD): India's CAD narrowed to 2.0% of GDP in Q2 FY27, driven by a resilient services trade surplus of $53.9 billion offsetting merchandise trade gaps."
       ]
     }
   ],
   "whatToRemember": [
-    "India registered a strong Q2 GDP growth of 7.9%, showcasing economic resilience despite global macroeconomic headwinds.",
-    "Supreme Court ordered FSSAI to mandate front-of-pack red warning labels on packaged foods high in salt, sugar, and saturated fats within four months.",
-    "Parliament introduced the Delimitation Bill, sparking debate over demographic representation versus federal fairness between northern and southern states.",
-    "Semicon India programme has sanctioned 12 semiconductor manufacturing and packaging units involving over ₹1.64 lakh crore in investments.",
-    "Arunachal Pradesh established Northeast India's first astro-tourism observatory at Anini in Dibang Valley.",
-    "The 1987 Montreal Protocol remains effective as global long-term ozone recovery stays on track despite annual seasonal variations."
+    "Lok Sabha approves Delimitation and Legislative Seat Expansion Bills with a 363-166 margin.",
+    "India-Netherlands upgrade ties to a Strategic Partnership, executing 17 MoUs including semiconductor manufacturing.",
+    "India's Q2 Current Account Deficit narrows to 2% of GDP due to strong net service exports.",
+    "Serum Institute and Oxford begin trials for the ChAdOx1 Ebola vaccine candidate in DRC.",
+    "BIS flags Rhenium adulteration in gold bullion that evades conventional XRF purity testing.",
+    "Endemic Rameshwaram Ornamental Tarantula faces extinction risk due to island road expansion."
   ]
 }
