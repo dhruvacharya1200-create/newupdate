@@ -1,270 +1,262 @@
 {
-  "date": "2026-12-01",
-  "updatedAt": "2026-12-01T21:51:06.120Z",
+  "date": "2026-12-04",
+  "updatedAt": "2026-12-04T04:43:02.307Z",
   "frontPage": [
     {
-      "headline": "Lok Sabha passes Constitutional Amendment Bills for nationwide delimitation and women's reservation",
+      "headline": "Rajya Sabha Passes Delimitation and Women's Reservation Implementation Bills",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-vote-margin/article71766537.ece"
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-parliament-session-day-4-key-developments-congress-bjp-ncp-dmk-sp-ysrcp-tdp-aiadmk-brs/article71773448.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/nda-secures-passage-of-quota-delimit-bill-with-over-2/3rds-majority/articleshow/136348367.cms"
+          "url": "https://timesofindia.indiatimes.com/india/rajya-sabha-okays-bigger-lok-sabha-by-73-majority/articleshow/136436469.cms"
         }
       ],
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Parliament & State Legislatures",
-      "summary": "The Lok Sabha passed constitutional amendment bills expanding the total seats from 543 to 850 and enabling nationwide delimitation alongside political reservation for women in legislative bodies. The measure secured the requisite two-thirds majority amidst cross-voting and opposition walkouts.",
-      "whyItMatters": "This reform significantly reshapes electoral geography and parliamentary representation in India, impacting federal seat allocation across states and legislative gender parity."
+      "topic": "Elections & Delimitation",
+      "summary": "Parliament cleared the Delimitation Bills with a two-thirds majority in the Rajya Sabha, paving the way for the reallocation of parliamentary seats and operationalisation of 33% women's reservation in the Lok Sabha and State Legislative Assemblies.",
+      "whyItMatters": "This landmark constitutional development alters India's electoral map, affects federal representation balances between Northern and Southern states, and executes the Nari Shakti Vandan Adhiniyam mandate."
     },
     {
-      "headline": "India and Netherlands upgrade bilateral relations to Strategic Partnership with 17 MoUs",
+      "headline": "UNDP Human Development Report 2026: India Enters 'High Human Development' Tier",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/india-netherlands-elevating-ties-to-strategic-partnership-says-pm-modi/article70988590.ece"
-        }
-      ],
-      "date": "2026-12-01",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Bilateral Relations",
-      "summary": "India and the Netherlands elevated their diplomatic ties to a Strategic Partnership, signing 17 Agreements across key sectors including water management, renewable energy, and semiconductor fabrication involving Tata Electronics and ASML.",
-      "whyItMatters": "Strengthens technology transfer and supply chain resilience in critical sectors like semiconductors and green transition between India and Europe."
-    },
-    {
-      "headline": "India's Current Account Deficit narrows to 2% of GDP in Q2 FY27",
-      "sources": [
+          "url": "https://www.thehindu.com/news/national/india-becomes-high-human-development-nation-for-first-time-after-two-decades-in-medium-category-undp/article71769100.ece"
+        },
         {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/indias-current-account-deficit-narrows-to-2-of-gdp-in-q2-fy27-despite-higher-outflows/articleshow/136338118.cms"
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/opinion/editorial/unequal-progress-on-india-and-the-undp-2026-human-development-report/article71773377.ece"
         }
       ],
-      "date": "2026-12-01",
-      "gsPaper": "GS III",
+      "date": "2026-12-04",
+      "gsPaper": "GS II & III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Indian Economy",
-      "summary": "India's Current Account Deficit (CAD) narrowed to 2% of GDP for the second quarter, aided by a reduction in the merchandise trade deficit to $88.6 billion and an increase in net services exports to $53.9 billion.",
-      "whyItMatters": "Reflects external sector macroeconomic stability, robust services export performance, and lower import bill pressures."
+      "topic": "Human Development & Poverty",
+      "summary": "India has moved into the 'High Human Development' category for the first time in UNDP's Human Development Index, ranking 127 out of 193 countries. However, the report highlights that India still loses nearly 30% of its HDI value due to persistent socio-economic inequalities.",
+      "whyItMatters": "Vital data for GS-II (Social Justice) and GS-III (Inclusive Growth). It highlights long-term improvements in life expectancy and education while underscoring inequality as a critical structural bottleneck."
     },
     {
-      "headline": "IMD projects warmer winter across India driven by active El Niño conditions",
+      "headline": "WMO Warns of Record 2026 El Niño Impact Extending into 2027",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/warmer-winter-in-the-offing-on-the-back-of-el-nino-imd/article71761515.ece"
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo/article71774650.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/winter-likely-to-be-warmer-in-most-parts-of-the-country-imd/articleshow/136303035.cms"
+          "url": "https://timesofindia.indiatimes.com/india/2026-reports-strongest-el-nio-on-record-its-impacts-will-be-felt-long-after-it-peaks-wmo/articleshow/136439886.cms"
         }
       ],
-      "date": "2026-11-30",
+      "date": "2026-12-04",
       "gsPaper": "GS I & III",
       "relevance": "Both",
-      "importance": "Medium",
-      "topic": "Climatology & Agriculture",
-      "summary": "The India Meteorological Department (IMD) forecast warmer-than-normal minimum temperatures across most of India from December through February, linked to prevailing strong El Niño conditions in the Equatorial Pacific.",
-      "whyItMatters": "Warmer winter temperatures can directly impact Rabi crop yields (especially wheat), regional hydrology, and energy demand dynamics."
+      "importance": "High",
+      "topic": "Climatology & Disaster Management",
+      "summary": "The World Meteorological Organization (WMO) reported that the 2026 El Niño event is the strongest on record. It warned that altered global weather patterns and extreme temperature risks will persist well into 2027, exposing millions to heightened food insecurity.",
+      "whyItMatters": "Crucial for physical geography concepts (ENSO cycle) and GS-III climate adaptation, agricultural planning, and disaster preparedness."
     },
     {
-      "headline": "Highways and habitat fragmentation endanger the critically endangered Rameshwaram Ornamental Tarantula",
+      "headline": "RBI MPC Increases Repo Rate by 50 Bps Amid Inflation Concerns",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/a-highway-road-endangers-ornamental-tarantula-already-on-the-verge-of-extinction-in-rameswaram/article71715662.ece"
+          "url": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece"
         }
       ],
-      "date": "2026-12-01",
-      "gsPaper": "GS III",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "Biodiversity & Conservation",
-      "summary": "Infrastructure development and highway expansion on Rameswaram Island threaten the micro-habitat of the Rameshwaram Ornamental Tarantula (Poecilotheria hanumavilasumica), an endemic species classified as Critically Endangered on the IUCN Red List.",
-      "whyItMatters": "Highlights the environmental trade-offs of linear infrastructure projects in ecologically fragile island ecosystems."
-    },
-    {
-      "headline": "Oxford and Serum Institute initiate trials for new Bundibugyo Ebola virus vaccine in Congo",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/testing-of-ebola-vaccine-begins-in-congo-where-more-than-6000-people-have-died/article71766613.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/science/first-vaccine-targeting-rare-ebola-virus-begins-human-testing-in-congo-after-outbreak-kills-over-6000/articleshow/136342543.cms"
-        }
-      ],
-      "date": "2026-12-01",
+      "date": "2026-12-04",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Biotechnology & Health",
-      "summary": "Human trials have commenced in the Democratic Republic of Congo for the ChAdOx1 BDBV vaccine candidate, developed jointly by the University of Oxford and the Serum Institute of India, targeting the rare Bundibugyo Ebola virus strain.",
-      "whyItMatters": "Demonstrates India's growing role in global biopharmaceutical development for neglected emerging infectious diseases."
+      "topic": "Monetary Policy & Inflation",
+      "summary": "The Reserve Bank of India’s Monetary Policy Committee announced a 50 basis points hike in the repo rate as retail inflation breached the central bank's upper tolerance limit of 6%, despite strong overall GDP growth.",
+      "whyItMatters": "Directly links to GS-III monetary policy transmission, inflation management vs. growth trade-offs, and central banking mechanisms."
+    },
+    {
+      "headline": "UN Climate Chief Proposes 5-Point Structural Reform for COP Negotiations",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/climate-conferences-must-be-outcome-oriented-un-climate-chief-simon-steill/article71773321.ece"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/failure-of-cop31-prompts-un-climate-chief-to-propose-five-point-reforms-to-the-negotiating-system-advocating-a-shift-away-from-the-cop-centric-process/articleshow/136427110.cms"
+        }
+      ],
+      "date": "2026-12-04",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "International Environmental Governance",
+      "summary": "Following the deadlock at COP31, UN Climate Chief Simon Stiell proposed a five-point reform agenda to move away from COP-centric annual spectacles toward continuous, outcome-driven implementation frameworks.",
+      "whyItMatters": "Highlights institutional shortcomings in global climate governance (UNFCCC framework) and offers policy recommendations for Mains answers on international environmental negotiations."
+    },
+    {
+      "headline": "US NSA and Tech Giants Issue Warnings on Quantum Computing Risks to Encryption",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/technology/big-tech-races-to-protect-encryption-from-ai-and-quantum-computers/article71775703.ece"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/international-business/bitcoin-falls-over-5-as-tech-giants-warning-on-quantum-computers-sparks-crypto-fears/articleshow/136410059.cms"
+        }
+      ],
+      "date": "2026-12-04",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "Medium",
+      "topic": "Cybersecurity & Emerging Technologies",
+      "summary": "Security agencies and leading technology firms have accelerated the transition toward Post-Quantum Cryptography (PQC), warning that emerging quantum capabilities and AI algorithms pose imminent threats to current public-key encryption standards.",
+      "whyItMatters": "Essential for GS-III Science & Tech (Quantum Computing applications, Post-Quantum Cryptography, National Cybersecurity)."
     }
   ],
   "gs1": [
     {
-      "headline": "IMD issues winter forecast predicting above-normal temperatures due to El Niño",
+      "headline": "3.86-Billion-Year-Old Rocks in Bastar Craton Offer Insights into Early Earth Crust Formation",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/warmer-winter-in-the-offing-on-the-back-of-el-nino-imd/article71761515.ece"
+          "url": "https://www.thehindu.com/sci-tech/science/bastar-rocks-suggest-earth-earliest-crust-survived-melting-anew/article71772927.ece"
         }
       ],
-      "date": "2026-11-30",
+      "date": "2026-12-04",
       "gsPaper": "GS I",
-      "relevance": "Both",
+      "relevance": "Prelims",
       "importance": "Medium",
-      "topic": "Important Geophysical Phenomena",
-      "summary": "El Niño driven global atmospheric shifts are expected to alter regional atmospheric circulation over South Asia, reducing cold wave days and keeping winter temperatures warmer than baseline averages.",
-      "whyItMatters": "Directly links teleconnections (El Niño/ENSO) with seasonal climate variability in the Indian subcontinent."
+      "topic": "Geology & Earth Systems",
+      "summary": "Geological analysis of rocks from the Bastar Craton in Chhattisgarh revealed 3.86-billion-year-old mineral grains preserved alongside younger granites, supporting the theory that Earth's early continental crust survived through repeated remelting rather than total destruction.",
+      "whyItMatters": "Adds to knowledge of Indian geology, cratons, and early Earth lithospheric evolution."
     }
   ],
   "gs2": [
     {
-      "headline": "Lok Sabha passes legislative expansion and Delimitation Constitutional Bills",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-vote-margin/article71766537.ece"
-        }
-      ],
-      "date": "2026-12-02",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Structure, Organization and Functioning of the Legislature",
-      "summary": "The Lower House approved the Constitution Amendment Bills to increase Lok Sabha strength to 850 seats and initiate delimitation, fulfilling prerequisites for enacting women's legislative quotas.",
-      "whyItMatters": "Delimitation poses core questions regarding population-based federal representation versus state-level population control performance."
-    },
-    {
-      "headline": "India-Netherlands elevate relations to Strategic Partnership across 17 domains",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/india-netherlands-elevating-ties-to-strategic-partnership-says-pm-modi/article70988590.ece"
-        }
-      ],
-      "date": "2026-12-01",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Bilateral Agreements involving India",
-      "summary": "India and the Netherlands entered a Strategic Partnership with 17 MoUs signed across water management, green technology, maritime trade, and semiconductor manufacturing collaboration.",
-      "whyItMatters": "Enhances India-EU diplomatic engagement and secures high-tech manufacturing partnerships with global leaders like ASML."
-    },
-    {
-      "headline": "Supreme Court clarifies procedure for appointing State Directors General of Police",
+      "headline": "Supreme Court Judges Highlight Challenges to Judicial Independence Under Single-Party Majorities",
       "sources": [
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/cant-mix-seniors-juniors-in-list-to-pick-dgp-from-supreme-court/articleshow/136347055.cms"
+          "url": "https://timesofindia.indiatimes.com/india/judiciarys-job-tough-under-majority-govts-supreme-court-judges/articleshow/136433857.cms"
         }
       ],
-      "date": "2026-12-02",
+      "date": "2026-12-04",
+      "gsPaper": "GS II",
+      "relevance": "Mains",
+      "importance": "High",
+      "topic": "Judiciary & Separation of Powers",
+      "summary": "Sitting Supreme Court judges remarked on the complex institutional dynamics facing the judiciary during periods of strong political majorities, emphasizing the critical role of judicial review in safeguarding constitutional norms.",
+      "whyItMatters": "Useful for Mains questions on checks and balances, judicial independence, and executive-judiciary relationships."
+    },
+    {
+      "headline": "Bangladesh Requests Formal Talks with India on Ganga Water Sharing Treaty Renewal",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/bangladesh-urges-india-to-begin-talks-on-ganga-water-treaty/article71774783.ece"
+        }
+      ],
+      "date": "2026-12-04",
       "gsPaper": "GS II",
       "relevance": "Both",
-      "importance": "Medium",
-      "topic": "Police Reforms & Executive Oversight",
-      "summary": "The Supreme Court reiterated that State governments cannot mix senior and junior IPS officers in the panel sent to the UPSC for choosing a Director General of Police (DGP), upholding strict seniority standards under Prakash Singh guidelines.",
-      "whyItMatters": "Reinforces judicial guidelines on civil service reforms and curbs arbitrary executive discretion in top police appointments."
+      "importance": "High",
+      "topic": "India & Its Neighbourhood",
+      "summary": "Bangladesh has officially requested India to initiate bilateral talks regarding the renewal of the 1996 Ganga Water Sharing Treaty, which is approaching its 30-year expiration mark.",
+      "whyItMatters": "Directly impacts India-Bangladesh transboundary water governance, neighborhood policy, and hydro-diplomacy."
     }
   ],
   "gs3": [
     {
-      "headline": "Bureau of Indian Standards flags Rhenium metal risk in gold jewellery purity testing",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/your-gold-jewellery-may-contain-less-gold-than-its-hallmark-suggests-bis-flags-rhenium-adulteration-risk-a-high-melting-point-metal-that-may-evade-xrf-purity-tests-and-asks-dgft-to-examine-import-controls/articleshow/136314933.cms"
-        }
-      ],
-      "date": "2026-12-01",
-      "gsPaper": "GS III",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "Consumer Protection & Standards",
-      "summary": "The BIS alerted authorities regarding adulteration of gold bullion with Rhenium, a high-density, high-melting-point industrial metal that can evade standard X-ray Fluorescence (XRF) purity testing techniques.",
-      "whyItMatters": "Raises questions on regulatory oversight, standardisation compliance, and import restrictions managed by DGFT."
-    },
-    {
-      "headline": "Congo trials Oxford-Serum Institute vaccine against Bundibugyo Ebola virus strain",
+      "headline": "National Critical Mineral Mission: Land Acquisition Nears Completion in Andhra Pradesh and Odisha",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/testing-of-ebola-vaccine-begins-in-congo-where-more-than-6000-people-have-died/article71766613.ece"
+          "url": "https://www.thehindu.com/business/Industry/500-crore-critical-mineral-parks-andhra-pradesh-land-acquisition-nears-completion-odisha-next/article71770302.ece"
         }
       ],
-      "date": "2026-12-01",
+      "date": "2026-12-04",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Biotechnology",
-      "summary": "Trials for the ChAdOx1 BDBV vaccine candidate began in DRC to combat the Bundibugyo Ebola strain, which currently lacks approved preventative treatments.",
-      "whyItMatters": "Illustrates vector-based vaccine platform utility for emerging tropical pathogens."
+      "topic": "Industrial Policy & Resource Security",
+      "summary": "Under the National Critical Mineral Mission, land acquisition for dedicated critical mineral processing parks in Andhra Pradesh and Odisha is nearing completion. These processing hubs aim to secure domestic supply chains for clean energy and high-tech sectors.",
+      "whyItMatters": "Crucial for GS-III energy security, industrial development, and reducing import reliance on rare earth and critical elements."
     },
     {
-      "headline": "Undersea geothermal plant in Pacific achieves net-positive power generation breakthrough",
+      "headline": "Karnataka FDA Exposes Extreme Profit Margins in Medical Devices and Essential Drugs",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/cities/bangalore/hundreds-of-medicines-medical-devices-sold-at-up-to-72-times-their-landing-cost-karnataka-fda-finds/article71774383.ece"
+        }
+      ],
+      "date": "2026-12-04",
+      "gsPaper": "GS III",
+      "relevance": "Mains",
+      "importance": "Medium",
+      "topic": "Health Economics & Regulatory Frameworks",
+      "summary": "A price verification drive by Karnataka's Drugs Control Department revealed that certain medical devices and medicines were being retailed at markups up to 72 times their landing cost. The state regulator has urged the National Pharmaceutical Pricing Authority (NPPA) to intervene.",
+      "whyItMatters": "Highlights gaps in pharmaceutical price caps, trade margin rationalization, and out-of-pocket health expenditure in India."
+    },
+    {
+      "headline": "Finance Ministry Advances 'One Nation, One KYC' Framework to Streamline Financial Compliance",
       "sources": [
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/science/discovery/seattle-engineers-produce-the-worlds-first-net-positive-underwater-geothermal-electricity-they-remotely-operated-a-3-tonne-geothermal-power-plant-installed-a-mile-beneath-the-pacific-ocean-at-an-active-volcano/articleshow/136289729.cms"
+          "url": "https://timesofindia.indiatimes.com/business/india-business/one-nation-one-kyc-you-may-no-longer-need-to-submit-kyc-documents-every-time-you-open-an-account-with-a-bank-or-financial-institution-as-finance-ministry-discusses-a-common-kyc-system-to-simplify-the-process/articleshow/136408231.cms"
         }
       ],
-      "date": "2026-12-01",
+      "date": "2026-12-04",
       "gsPaper": "GS III",
-      "relevance": "Prelims",
+      "relevance": "Both",
       "importance": "Medium",
-      "topic": "Energy & Technology",
-      "summary": "Engineers successfully generated net-positive electricity using a remotely operated underwater geothermal power plant anchored near the active Axial Seamount volcano beneath the Pacific Ocean.",
-      "whyItMatters": "Opens new frontiers for offshore renewable energy harvesting from deep-sea hydrothermal and volcanic activity."
+      "topic": "Banking & Financial Technology",
+      "summary": "The Ministry of Finance held discussions with financial regulators to institute a unified 'One Nation, One KYC' architecture, enabling a centralized digital repository for customer verification across banks, brokerages, and insurance firms.",
+      "whyItMatters": "Reduces compliance friction, boosts ease of doing business, and improves digital financial infrastructure."
     }
   ],
   "gs4": [],
   "prelimsRadar": [
     {
-      "fact": "Poecilotheria hanumavilasumica (Rameshwaram Ornamental Tarantula)",
+      "fact": "Bastar Craton",
+      "category": "Places",
+      "detail": "Geological region in Chhattisgarh containing ~3.86-billion-year-old crustal rocks, aiding studies on early continental crust formation."
+    },
+    {
+      "fact": "Asteroid 2026 QQ8",
+      "category": "Terminology",
+      "detail": "A 2-meter-wide asteroid acting as Earth's temporary 'mini-moon' for over 200 days, validating 19th-century orbital mechanics models."
+    },
+    {
+      "fact": "Pirarucu (Arapaima gigas)",
       "category": "Species",
-      "detail": "A Critically Endangered spider species endemic to Rameswaram Island in Tamil Nadu, facing severe habitat loss due to coastal infrastructure projects."
+      "detail": "One of the world's largest freshwater fish, native to the Amazon basin, whose populations rebounded by 425% through community-led lake management."
     },
     {
-      "fact": "Jagannath Nayak",
-      "category": "Personalities",
-      "detail": "Appointed as the new Chairman of the Defence Research and Development Organisation (DRDO)."
+      "fact": "Chaetoderma shenloong",
+      "category": "Species",
+      "detail": "A deep-sea aplacophoran mollusc discovered in oxygen-depleted cold seeps, containing specialized oxygen-storing internal microstructures called 'dracosphera'."
     },
     {
-      "fact": "ChAdOx1 BDBV",
+      "fact": "Barrens Topminnow",
+      "category": "Species",
+      "detail": "An endangered freshwater fish native to Tennessee stream ecosystems, restored after the localized eradication of invasive mosquitofish."
+    },
+    {
+      "fact": "Post-Quantum Cryptography (PQC)",
       "category": "Terminology",
-      "detail": "A monovalent adenoviral vector vaccine candidate developed to target the Bundibugyo strain of the Ebola virus."
-    },
-    {
-      "fact": "Rhenium",
-      "category": "Terminology",
-      "detail": "A rare, dense, high-melting-point transition metal flagged by BIS for its misuse as an adulterant in gold bullion that evades conventional XRF purity tests."
-    },
-    {
-      "fact": "Anini Astro-Tourism Observatory",
-      "category": "Places",
-      "detail": "Northeast India's first dedicated astro-tourism dark-sky facility launched in Dibang Valley, Arunachal Pradesh."
-    },
-    {
-      "fact": "Axial Seamount",
-      "category": "Places",
-      "detail": "An active underwater volcano in the Pacific Ocean where the first successful net-positive subsea geothermal power generation test was conducted."
+      "detail": "Cryptographic algorithms designed to be secure against decryption attacks by both classical and future quantum computers."
     }
   ],
   "quiz": [
     {
-      "question": "With reference to the Rameshwaram Ornamental Tarantula (Poecilotheria hanumavilasumica), consider the following statements:\n1. It is endemic to the coastal regions of Tamil Nadu.\n2. It is classified as 'Critically Endangered' on the IUCN Red List.\nWhich of the statements given above is/are correct?",
+      "question": "Regarding the Human Development Index (HDI) calculated by the UNDP, consider the following statements:\n1. HDI is a composite index measuring average achievement in three basic dimensions: long and healthy life, knowledge, and a decent standard of living.\n2. Inequality-adjusted HDI (IHDI) accounts for inequalities in all three basic dimensions by discounting each dimension's average value according to its level of inequality.\nWhich of the statements given above is/are correct?",
       "options": [
         "1 only",
         "2 only",
@@ -272,52 +264,78 @@
         "Neither 1 nor 2"
       ],
       "correctIndex": 2,
-      "explanation": "Both statements are correct. Poecilotheria hanumavilasumica is endemic to Rameswaram Island, Tamil Nadu, and is listed as Critically Endangered due to extreme habitat loss."
+      "explanation": "Both statements are correct. HDI measures overall achievement across health, education, and income, while IHDI discounts these values based on prevailing inequalities within a nation."
     },
     {
-      "question": "The transition metal 'Rhenium' was recently in news in the context of:",
+      "question": "Which of the following bodies in India is responsible for fixing and revising the prices of controlled bulk drugs and formulations under the Essential Commodities Act?",
       "options": [
-        "Semiconductors fabrication in ISRO satellites",
-        "Adulteration of gold jewellery evading standard XRF testing",
-        "Deep-sea mining in the Central Indian Ocean Basin",
-        "Alternative cathode material in Solid-State Batteries"
+        "Central Drugs Standard Control Organisation (CDSCO)",
+        "Food Safety and Standards Authority of India (FSSAI)",
+        "National Pharmaceutical Pricing Authority (NPPA)",
+        "Indian Council of Medical Research (ICMR)"
+      ],
+      "correctIndex": 2,
+      "explanation": "The National Pharmaceutical Pricing Authority (NPPA), an attached office of the Department of Pharmaceuticals, enforces drug price controls in India."
+    },
+    {
+      "question": "The 'Bastar Craton', recently featured in geological studies regarding early Earth crustal evolution, is primarily located in which Indian state?",
+      "options": [
+        "Odisha",
+        "Chhattisgarh",
+        "Jharkhand",
+        "Karnataka"
       ],
       "correctIndex": 1,
-      "explanation": "The Bureau of Indian Standards (BIS) flagged Rhenium due to its use as an adulterant in gold jewellery, as its density allows it to bypass standard X-ray Fluorescence (XRF) purity checks."
+      "explanation": "The Bastar Craton (also known as the Bhandara Craton) is situated primarily in Chhattisgarh and parts of Maharashtra."
     },
     {
-      "question": "Which among the following correctly describes 'ChAdOx1 BDBV'?",
+      "question": "With reference to the El Niño-Southern Oscillation (ENSO), which of the following statements is correct?",
       "options": [
-        "A viral vector vaccine candidate targeting the Bundibugyo Ebola virus",
-        "A high-altitude surveillance drone developed by DRDO",
-        "A newly discovered exoplanet in the habitable zone",
-        "An AI system used for cybersecurity threat intelligence"
+        "El Niño is characterized by anomalously cold sea surface temperatures in the central and eastern tropical Pacific Ocean.",
+        "During an El Niño year, trade winds weaken or reverse direction, leading to suppressed upwelling along the South American coast.",
+        "El Niño generally strengthens the Indian Summer Monsoon, leading to above-average rainfall across South Asia.",
+        "La Niña events typically cause severe droughts along the eastern coast of Australia."
       ],
-      "correctIndex": 0,
-      "explanation": "ChAdOx1 BDBV is an experimental vaccine developed by the University of Oxford and Serum Institute of India to protect against the Bundibugyo Ebola virus."
+      "correctIndex": 1,
+      "explanation": "During El Niño, weakened trade winds suppress cold-water upwelling along the South American coast, elevating sea surface temperatures and often disrupting the Indian monsoon."
     }
   ],
-  "schemes": [],
+  "schemes": [
+    {
+      "name": "National Critical Mineral Mission",
+      "ministry": "Ministry of Mines",
+      "beneficiaries": "Domestic manufacturing, clean energy sector, EV ecosystem, electronics industry",
+      "objective": "To secure domestic supply chains, enhance exploration, processing, recycling, and international acquisition of critical and strategic minerals.",
+      "keyFeatures": [
+        "Setting up dedicated critical mineral processing parks across states like Andhra Pradesh, Odisha, Gujarat, and Maharashtra.",
+        "Incentivizing private sector participation in exploration and processing.",
+        "Fostering R&D in mineral extraction technologies and battery recycling."
+      ],
+      "funding": "Centrally supported infrastructure and public-private partnerships",
+      "upscRelevance": "High relevance for GS-III topics on Industrial Growth, Mineral Resources, and Clean Energy Transition."
+    }
+  ],
   "mainsEnrichment": [
     {
-      "topic": "Police Reforms & Governance",
+      "topic": "Human Development & Inequality",
       "points": [
-        "Supreme Court Ruling on DGP Selection: Emphasised that state governments cannot dilute merit or seniority by mixing junior officers into the empanelment list submitted to UPSC for appointing a State Police Chief."
+        "According to the UNDP 2026 Human Development Report, India lost nearly 30% of its HDI value when adjusted for inequality, demonstrating that social and economic disparities remain key barriers to human potential.",
+        "Public health financing insight: Private hospitals deliver a large share of inpatient care in India, yet out-of-pocket expenditure remains high due to lack of pooled risk purchasing systems (Source: National Health Accounts analysis)."
       ]
     },
     {
-      "topic": "Macroeconomic Indicators",
+      "topic": "Judicial Independence & Governance",
       "points": [
-        "Q2 Current Account Deficit (CAD): India's CAD narrowed to 2.0% of GDP in Q2 FY27, driven by a resilient services trade surplus of $53.9 billion offsetting merchandise trade gaps."
+        "Judicial reflection: 'The oversight role of the judiciary becomes elevated and complex during periods of single-party parliamentary majorities to protect fundamental constitutional rights.' (Supreme Court observations)."
       ]
     }
   ],
   "whatToRemember": [
-    "Lok Sabha approves Delimitation and Legislative Seat Expansion Bills with a 363-166 margin.",
-    "India-Netherlands upgrade ties to a Strategic Partnership, executing 17 MoUs including semiconductor manufacturing.",
-    "India's Q2 Current Account Deficit narrows to 2% of GDP due to strong net service exports.",
-    "Serum Institute and Oxford begin trials for the ChAdOx1 Ebola vaccine candidate in DRC.",
-    "BIS flags Rhenium adulteration in gold bullion that evades conventional XRF purity testing.",
-    "Endemic Rameshwaram Ornamental Tarantula faces extinction risk due to island road expansion."
+    "India entered the 'High Human Development' tier in the 2026 UNDP report, but loses ~30% HDI due to inequality.",
+    "Parliament passed Delimitation Bills in Rajya Sabha to operationalize 33% women's reservation.",
+    "WMO reported the 2026 El Niño as the strongest on record, warning of prolonged impacts into 2027.",
+    "RBI MPC hiked the repo rate by 50 bps as inflation breached the 6% upper target limit.",
+    "Land acquisition for dedicated Critical Mineral Parks under the National Critical Mineral Mission is progressing in AP and Odisha.",
+    "UN Climate Chief proposed a 5-point reform to shift climate negotiations from annual COP spectacles to continuous execution."
   ]
 }
