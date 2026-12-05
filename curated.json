@@ -1,262 +1,254 @@
 {
-  "date": "2026-12-04",
-  "updatedAt": "2026-12-04T04:43:02.307Z",
+  "date": "2026-12-05",
+  "updatedAt": "2026-12-05T12:28:25.452Z",
   "frontPage": [
     {
-      "headline": "Rajya Sabha Passes Delimitation and Women's Reservation Implementation Bills",
+      "headline": "Monetary Policy Committee Hikes Repo Rate by 50 bps to 6.00% to Tame Persistent Inflation",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/delimitation-bill-parliament-session-day-4-key-developments-congress-bjp-ncp-dmk-sp-ysrcp-tdp-aiadmk-brs/article71773448.ece"
+          "url": "https://www.thehindu.com/business/Economy/loans-to-turn-costlier-as-rbi-raises-repo-rate-to-6/article71775878.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/rajya-sabha-okays-bigger-lok-sabha-by-73-majority/articleshow/136436469.cms"
+          "url": "https://timesofindia.indiatimes.com/business/india-business/emis-to-rise-as-rbi-ups-repo-rate-50-bps-biggest-increase-in-4-years/articleshow/136465716.cms"
         }
       ],
-      "date": "2026-12-04",
-      "gsPaper": "GS II",
+      "date": "2026-12-05",
+      "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Elections & Delimitation",
-      "summary": "Parliament cleared the Delimitation Bills with a two-thirds majority in the Rajya Sabha, paving the way for the reallocation of parliamentary seats and operationalisation of 33% women's reservation in the Lok Sabha and State Legislative Assemblies.",
-      "whyItMatters": "This landmark constitutional development alters India's electoral map, affects federal representation balances between Northern and Southern states, and executes the Nari Shakti Vandan Adhiniyam mandate."
+      "topic": "Indian Economy and Monetary Policy",
+      "summary": "The Reserve Bank of India's Monetary Policy Committee has raised the key policy repo rate by 50 basis points to 6.00% to curb sticky retail inflation. Simultaneously, the RBI upgraded India's GDP growth projection for FY27 to 7.5%, citing resilient private consumption and recovering corporate capital expenditure.",
+      "whyItMatters": "Monetary policy decisions directly connect to GS-III economic topics including inflation management, liquidity control, interest rate transmission, and national income growth dynamics."
     },
     {
-      "headline": "UNDP Human Development Report 2026: India Enters 'High Human Development' Tier",
+      "headline": "ISRO Operationalises NVS-03 Satellite to Restore NavIC Constellation Functionality",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/india-becomes-high-human-development-nation-for-first-time-after-two-decades-in-medium-category-undp/article71769100.ece"
-        },
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/opinion/editorial/unequal-progress-on-india-and-the-undp-2026-human-development-report/article71773377.ece"
+          "url": "https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
         }
       ],
-      "date": "2026-12-04",
-      "gsPaper": "GS II & III",
+      "date": "2026-12-05",
+      "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Human Development & Poverty",
-      "summary": "India has moved into the 'High Human Development' category for the first time in UNDP's Human Development Index, ranking 127 out of 193 countries. However, the report highlights that India still loses nearly 30% of its HDI value due to persistent socio-economic inequalities.",
-      "whyItMatters": "Vital data for GS-II (Social Justice) and GS-III (Inclusive Growth). It highlights long-term improvements in life expectancy and education while underscoring inequality as a critical structural bottleneck."
+      "topic": "Space Technology",
+      "summary": "ISRO has officially operationalised the NVS-03 satellite, restoring vital Position, Navigation, and Timing (PNT) services under India's native navigation system, NavIC. The deployment addresses operational gaps caused by previous atomic clock failures and orbit placement issues in earlier second-generation satellites.",
+      "whyItMatters": "NavIC is critical for India's strategic autonomy in satellite navigation, indigenous technology development, and disaster management applications under GS-III Science & Tech."
     },
     {
-      "headline": "WMO Warns of Record 2026 El Niño Impact Extending into 2027",
+      "headline": "World Meteorological Organization Warns of Record-Breaking El Niño Extending into 2027",
       "sources": [
         {
           "name": "The Hindu",
           "url": "https://www.thehindu.com/sci-tech/energy-and-environment/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo/article71774650.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/2026-reports-strongest-el-nio-on-record-its-impacts-will-be-felt-long-after-it-peaks-wmo/articleshow/136439886.cms"
         }
       ],
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "gsPaper": "GS I & III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Climatology & Disaster Management",
-      "summary": "The World Meteorological Organization (WMO) reported that the 2026 El Niño event is the strongest on record. It warned that altered global weather patterns and extreme temperature risks will persist well into 2027, exposing millions to heightened food insecurity.",
-      "whyItMatters": "Crucial for physical geography concepts (ENSO cycle) and GS-III climate adaptation, agricultural planning, and disaster preparedness."
+      "topic": "Geophysical Phenomena & Climate Change",
+      "summary": "The World Meteorological Organization (WMO) has cautioned that an exceptionally strong El Niño event will persist into 2027, threatening prolonged global extreme weather patterns. The agency warned of severe risks to agricultural yields, marine ecosystems, and food security across vulnerable regions.",
+      "whyItMatters": "El Niño directly impacts the Indian Summer Monsoon, agricultural output, inflation trajectories, and climate resilience, making it vital for GS-I Geography and GS-III Environment/Agriculture."
     },
     {
-      "headline": "RBI MPC Increases Repo Rate by 50 Bps Amid Inflation Concerns",
+      "headline": "Supreme Court Constitution Bench to Examine Exclusion of CJI from Election Commission Selection Panel",
       "sources": [
         {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece"
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/scs-constitutional-bench-to-hear-pleas-challenging-law-excluding-cji-from-ec-selection-panel/articleshow/136476128.cms"
         }
       ],
-      "date": "2026-12-04",
-      "gsPaper": "GS III",
+      "date": "2026-12-05",
+      "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Monetary Policy & Inflation",
-      "summary": "The Reserve Bank of India’s Monetary Policy Committee announced a 50 basis points hike in the repo rate as retail inflation breached the central bank's upper tolerance limit of 6%, despite strong overall GDP growth.",
-      "whyItMatters": "Directly links to GS-III monetary policy transmission, inflation management vs. growth trade-offs, and central banking mechanisms."
+      "topic": "Constitutional Bodies & Judicial Review",
+      "summary": "A Constitution Bench of the Supreme Court is set to hear legal challenges regarding the new legislative framework governing the appointment of the Chief Election Commissioner and Election Commissioners. The petitions contest the removal of the Chief Justice of India from the three-member executive selection committee.",
+      "whyItMatters": "Touches upon essential constitutional principles including institutional independence, executive dominance, separation of powers, and free and fair elections."
     },
     {
-      "headline": "UN Climate Chief Proposes 5-Point Structural Reform for COP Negotiations",
+      "headline": "UN Climate Secretariat Proposes Structural Reforms Following COP31 Stalemate",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/climate-conferences-must-be-outcome-oriented-un-climate-chief-simon-steill/article71773321.ece"
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/un-climate-body-sets-out-reforms-after-collapse-of-cop31-talks/article71777407.ece"
         },
         {
           "name": "Times of India",
           "url": "https://timesofindia.indiatimes.com/world/rest-of-world/failure-of-cop31-prompts-un-climate-chief-to-propose-five-point-reforms-to-the-negotiating-system-advocating-a-shift-away-from-the-cop-centric-process/articleshow/136427110.cms"
         }
       ],
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
       "topic": "International Environmental Governance",
-      "summary": "Following the deadlock at COP31, UN Climate Chief Simon Stiell proposed a five-point reform agenda to move away from COP-centric annual spectacles toward continuous, outcome-driven implementation frameworks.",
-      "whyItMatters": "Highlights institutional shortcomings in global climate governance (UNFCCC framework) and offers policy recommendations for Mains answers on international environmental negotiations."
+      "summary": "Following the collapse of consensus at COP31, UN Climate Change has outlined a reform agenda to restructure global negotiations. The proposed framework aims to move away from isolated annual COP summits toward strategic, continuous negotiation tracks to ensure accountable climate action.",
+      "whyItMatters": "Evaluates the efficacy of multilateral climate architecture under UNFCCC, offering critical insights for Mains answers on international climate diplomacy and global governance reform."
     },
     {
-      "headline": "US NSA and Tech Giants Issue Warnings on Quantum Computing Risks to Encryption",
+      "headline": "RBI Unveils Prudential Reforms: General Purpose Bonds, Upper-Layer NBFC Listing, and Debt Liberalisation",
       "sources": [
         {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/technology/big-tech-races-to-protect-encryption-from-ai-and-quantum-computers/article71775703.ece"
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/in-relief-to-banks-general-purpose-bonds-proposed/articleshow/136468674.cms"
         },
         {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/international-business/bitcoin-falls-over-5-as-tech-giants-warning-on-quantum-computers-sparks-crypto-fears/articleshow/136410059.cms"
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece"
         }
       ],
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "gsPaper": "GS III",
       "relevance": "Both",
-      "importance": "Medium",
-      "topic": "Cybersecurity & Emerging Technologies",
-      "summary": "Security agencies and leading technology firms have accelerated the transition toward Post-Quantum Cryptography (PQC), warning that emerging quantum capabilities and AI algorithms pose imminent threats to current public-key encryption standards.",
-      "whyItMatters": "Essential for GS-III Science & Tech (Quantum Computing applications, Post-Quantum Cryptography, National Cybersecurity)."
+      "importance": "High",
+      "topic": "Financial Sector Reforms & NBFC Regulation",
+      "summary": "The RBI has proposed allowing commercial banks to issue general-purpose bonds to relieve deposit mobilization pressures. Additionally, the central bank reaffirmed compulsory stock market listing for Upper-Layer NBFCs to enhance corporate governance and removed investment ceilings for NRIs/OCIs in corporate bonds.",
+      "whyItMatters": "Demonstrates structural regulatory shifts in banking, capital market deepening, and financial stability frameworks managed by India's central bank."
     }
   ],
   "gs1": [
     {
-      "headline": "3.86-Billion-Year-Old Rocks in Bastar Craton Offer Insights into Early Earth Crust Formation",
+      "headline": "Human Evolution Driven by Evolutionary Drift and Stasis Rather Than Linear Selection, Study Finds",
       "sources": [
         {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/bastar-rocks-suggest-earth-earliest-crust-survived-melting-anew/article71772927.ece"
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/science/archaeology/researchers-measured-87-human-fossil-skulls-spanning-two-million-years-and-tested-six-evolution-models-and-found-our-big-brains-and-flat-faces-may-owe-more-to-chance-and-long-pauses-than-to-steady-selection/articleshow/136414577.cms"
         }
       ],
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "gsPaper": "GS I",
       "relevance": "Prelims",
       "importance": "Medium",
-      "topic": "Geology & Earth Systems",
-      "summary": "Geological analysis of rocks from the Bastar Craton in Chhattisgarh revealed 3.86-billion-year-old mineral grains preserved alongside younger granites, supporting the theory that Earth's early continental crust survived through repeated remelting rather than total destruction.",
-      "whyItMatters": "Adds to knowledge of Indian geology, cratons, and early Earth lithospheric evolution."
+      "topic": "Human Evolution & Palaeoanthropology",
+      "summary": "An evolutionary study analyzing 87 hominin fossil skulls spanning two million years indicates that major cranial adaptations—such as encephalization and facial flattening—were significantly driven by genetic drift and evolutionary stasis rather than constant, directional natural selection.",
+      "whyItMatters": "Provides scientific updates on human origin models and physical anthropology concepts under GS-I."
     }
   ],
   "gs2": [
     {
-      "headline": "Supreme Court Judges Highlight Challenges to Judicial Independence Under Single-Party Majorities",
+      "headline": "National Human Rights Commission Intervenes on Stranded Indian Migrant Workers in Uzbekistan",
       "sources": [
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/judiciarys-job-tough-under-majority-govts-supreme-court-judges/articleshow/136433857.cms"
+          "url": "https://timesofindia.indiatimes.com/india/71-indian-workers-stranded-in-uzbekistan-nhrc-seeks-mea-report-within-a-week/articleshow/136477443.cms"
         }
       ],
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "gsPaper": "GS II",
       "relevance": "Mains",
-      "importance": "High",
-      "topic": "Judiciary & Separation of Powers",
-      "summary": "Sitting Supreme Court judges remarked on the complex institutional dynamics facing the judiciary during periods of strong political majorities, emphasizing the critical role of judicial review in safeguarding constitutional norms.",
-      "whyItMatters": "Useful for Mains questions on checks and balances, judicial independence, and executive-judiciary relationships."
+      "importance": "Medium",
+      "topic": "Human Rights & Indian Diaspora Protection",
+      "summary": "The National Human Rights Commission (NHRC) has issued a notice to the Ministry of External Affairs regarding 71 Indian migrant workers stranded under distress conditions in Uzbekistan. The Commission requested a detailed report on welfare measures and diplomatic steps initiated for their safe repatriation.",
+      "whyItMatters": "Illustrates the statutory locus and suo motu intervention role of the NHRC alongside India's institutional framework for diaspora protection abroad."
     },
     {
-      "headline": "Bangladesh Requests Formal Talks with India on Ganga Water Sharing Treaty Renewal",
+      "headline": "US State Department Initiates Comprehensive Audit of H-1B and PERM Visa Frameworks",
       "sources": [
         {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/bangladesh-urges-india-to-begin-talks-on-ganga-water-treaty/article71774783.ece"
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/us/us-launches-nationwide-audit-of-h-1b-and-perm-programmes-amid-concerns-over-visa-fraud-hiring-practices/articleshow/136478044.cms"
         }
       ],
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "gsPaper": "GS II",
       "relevance": "Both",
-      "importance": "High",
-      "topic": "India & Its Neighbourhood",
-      "summary": "Bangladesh has officially requested India to initiate bilateral talks regarding the renewal of the 1996 Ganga Water Sharing Treaty, which is approaching its 30-year expiration mark.",
-      "whyItMatters": "Directly impacts India-Bangladesh transboundary water governance, neighborhood policy, and hydro-diplomacy."
+      "importance": "Medium",
+      "topic": "Effect of Policies of Developed Nations on Indian Diaspora",
+      "summary": "The United States government has initiated a nationwide audit targeting the H-1B skilled worker visa program and the PERM labor certification process. The review focuses on tightening recruitment compliance, verifying employer applications, and preventing visa fraud.",
+      "whyItMatters": "Changes in US immigration and employment visa norms directly impact Indian IT professionals, foreign remittances, and bilateral economic relations."
     }
   ],
   "gs3": [
     {
-      "headline": "National Critical Mineral Mission: Land Acquisition Nears Completion in Andhra Pradesh and Odisha",
+      "headline": "ICMR Validates Indigenous Diagnostic Kit for Specific Detection of HIV-2 Infection",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Industry/500-crore-critical-mineral-parks-andhra-pradesh-land-acquisition-nears-completion-odisha-next/article71770302.ece"
+          "url": "https://www.thehindu.com/sci-tech/health/how-icmrs-hiv-2-testing-kit-helps-in-fight-against-infection-explained/article71778023.ece"
         }
       ],
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Industrial Policy & Resource Security",
-      "summary": "Under the National Critical Mineral Mission, land acquisition for dedicated critical mineral processing parks in Andhra Pradesh and Odisha is nearing completion. These processing hubs aim to secure domestic supply chains for clean energy and high-tech sectors.",
-      "whyItMatters": "Crucial for GS-III energy security, industrial development, and reducing import reliance on rare earth and critical elements."
+      "topic": "Indigenisation of Technology & Public Health",
+      "summary": "The Indian Council of Medical Research (ICMR) has successfully developed and validated an indigenous, low-cost diagnostic test kit designed specifically for HIV-2. The kit offers high sensitivity and specificity, reducing dependence on expensive imported molecular diagnostic platforms.",
+      "whyItMatters": "Highlights domestic R&D advancement in medical biotechnology, improving affordable public healthcare diagnostics for infectious diseases."
     },
     {
-      "headline": "Karnataka FDA Exposes Extreme Profit Margins in Medical Devices and Essential Drugs",
+      "headline": "Global Negotiators Defer Binding International Levy on Maritime Shipping Emissions",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/bangalore/hundreds-of-medicines-medical-devices-sold-at-up-to-72-times-their-landing-cost-karnataka-fda-finds/article71774383.ece"
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/countries-again-delay-decision-on-global-fee-for-shipping-emissions/article71780172.ece"
         }
       ],
-      "date": "2026-12-04",
-      "gsPaper": "GS III",
-      "relevance": "Mains",
-      "importance": "Medium",
-      "topic": "Health Economics & Regulatory Frameworks",
-      "summary": "A price verification drive by Karnataka's Drugs Control Department revealed that certain medical devices and medicines were being retailed at markups up to 72 times their landing cost. The state regulator has urged the National Pharmaceutical Pricing Authority (NPPA) to intervene.",
-      "whyItMatters": "Highlights gaps in pharmaceutical price caps, trade margin rationalization, and out-of-pocket health expenditure in India."
-    },
-    {
-      "headline": "Finance Ministry Advances 'One Nation, One KYC' Framework to Streamline Financial Compliance",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/one-nation-one-kyc-you-may-no-longer-need-to-submit-kyc-documents-every-time-you-open-an-account-with-a-bank-or-financial-institution-as-finance-ministry-discusses-a-common-kyc-system-to-simplify-the-process/articleshow/136408231.cms"
-        }
-      ],
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "Medium",
-      "topic": "Banking & Financial Technology",
-      "summary": "The Ministry of Finance held discussions with financial regulators to institute a unified 'One Nation, One KYC' architecture, enabling a centralized digital repository for customer verification across banks, brokerages, and insurance firms.",
-      "whyItMatters": "Reduces compliance friction, boosts ease of doing business, and improves digital financial infrastructure."
+      "topic": "Environmental Pollution & Decarbonisation",
+      "summary": "International negotiations over establishing a mandatory global carbon fee on maritime shipping emissions ended without consensus. Developing states and Pacific island nations advocated for fixed carbon pricing mechanisms to fund climate mitigation, while major trading blocs delayed consensus pending further economic impact assessments.",
+      "whyItMatters": "Decarbonising international transport and shipping emissions forms a key pillar of global net-zero targets and multilateral carbon tax debates."
+    },
+    {
+      "headline": "Risks of Post-Quantum Cryptography Highlight Need for Enhanced Cybersecurity Protocols",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/why-has-the-us-national-security-agency-advised-adoption-of-post-quantum-cryptography/article71780061.ece"
+        }
+      ],
+      "date": "2026-12-05",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Cybersecurity & Emerging Technologies",
+      "summary": "Global tech firms and security agencies are accelerating the transition to Post-Quantum Cryptography (PQC) standards. The effort seeks to replace legacy public-key algorithms with quantum-resistant mathematical architectures before quantum computing rendered current encryption obsolete.",
+      "whyItMatters": "Essential for understanding critical information infrastructure defense, quantum computing threats, and cybersecurity frameworks."
     }
   ],
   "gs4": [],
   "prelimsRadar": [
     {
-      "fact": "Bastar Craton",
-      "category": "Places",
-      "detail": "Geological region in Chhattisgarh containing ~3.86-billion-year-old crustal rocks, aiding studies on early continental crust formation."
-    },
-    {
-      "fact": "Asteroid 2026 QQ8",
+      "fact": "Amoebic Meningoencephalitis",
       "category": "Terminology",
-      "detail": "A 2-meter-wide asteroid acting as Earth's temporary 'mini-moon' for over 200 days, validating 19th-century orbital mechanics models."
+      "detail": "A rare and severe brain infection caused by Naegleria fowleri, a free-living amoeba found in warm freshwater bodies that enters the human body through the nasal passage."
     },
     {
-      "fact": "Pirarucu (Arapaima gigas)",
-      "category": "Species",
-      "detail": "One of the world's largest freshwater fish, native to the Amazon basin, whose populations rebounded by 425% through community-led lake management."
-    },
-    {
-      "fact": "Chaetoderma shenloong",
-      "category": "Species",
-      "detail": "A deep-sea aplacophoran mollusc discovered in oxygen-depleted cold seeps, containing specialized oxygen-storing internal microstructures called 'dracosphera'."
-    },
-    {
-      "fact": "Barrens Topminnow",
-      "category": "Species",
-      "detail": "An endangered freshwater fish native to Tennessee stream ecosystems, restored after the localized eradication of invasive mosquitofish."
+      "fact": "NavIC / NVS-03",
+      "category": "Organizations",
+      "detail": "ISRO's indigenous satellite navigation system operating in L1, L5, and S bands. NVS-03 is part of the second-generation constellation upgrade carrying indigenously developed rubidium atomic clocks."
     },
     {
       "fact": "Post-Quantum Cryptography (PQC)",
       "category": "Terminology",
-      "detail": "Cryptographic algorithms designed to be secure against decryption attacks by both classical and future quantum computers."
+      "detail": "Cryptographic algorithms designed to be secure against decryption capabilities of future fault-tolerant quantum computers."
+    },
+    {
+      "fact": "PJ.2.1 (Perijove) Variant",
+      "category": "Terminology",
+      "detail": "A sub-lineage of SARS-CoV-2 currently designated as a Variant Under Monitoring (VUM) by the World Health Organization."
+    },
+    {
+      "fact": "Bangka Slow Loris",
+      "category": "Species",
+      "detail": "A small nocturnal primate endemic to Bangka Island, Indonesia, recently rediscovered during biodiversity surveys."
+    },
+    {
+      "fact": "Vallarta Mud Turtle",
+      "category": "Species",
+      "detail": "A critically endangered freshwater turtle species endemic to the Pacific coast of Mexico, facing severe threats from illegal wildlife trafficking."
     }
   ],
   "quiz": [
     {
-      "question": "Regarding the Human Development Index (HDI) calculated by the UNDP, consider the following statements:\n1. HDI is a composite index measuring average achievement in three basic dimensions: long and healthy life, knowledge, and a decent standard of living.\n2. Inequality-adjusted HDI (IHDI) accounts for inequalities in all three basic dimensions by discounting each dimension's average value according to its level of inequality.\nWhich of the statements given above is/are correct?",
+      "question": "Regarding the Indian Regional Navigation Satellite System (NavIC), consider the following statements:\n1. NavIC provides positioning coverage over India and a region extending up to 1,500 km from its boundaries.\n2. The NVS series of satellites incorporate indigenously developed Rubidium atomic clocks.\nWhich of the statements given above is/are correct?",
       "options": [
         "1 only",
         "2 only",
@@ -264,78 +256,65 @@
         "Neither 1 nor 2"
       ],
       "correctIndex": 2,
-      "explanation": "Both statements are correct. HDI measures overall achievement across health, education, and income, while IHDI discounts these values based on prevailing inequalities within a nation."
+      "explanation": "Both statements are correct. NavIC covers India and up to 1,500 km beyond its borders. The NVS generation of satellites replaces imported atomic clocks with indigenous Rubidium atomic clocks."
     },
     {
-      "question": "Which of the following bodies in India is responsible for fixing and revising the prices of controlled bulk drugs and formulations under the Essential Commodities Act?",
+      "question": "Primary infection by the free-living amoeba Naegleria fowleri typically occurs through which of the following routes?",
       "options": [
-        "Central Drugs Standard Control Organisation (CDSCO)",
-        "Food Safety and Standards Authority of India (FSSAI)",
-        "National Pharmaceutical Pricing Authority (NPPA)",
-        "Indian Council of Medical Research (ICMR)"
-      ],
-      "correctIndex": 2,
-      "explanation": "The National Pharmaceutical Pricing Authority (NPPA), an attached office of the Department of Pharmaceuticals, enforces drug price controls in India."
-    },
-    {
-      "question": "The 'Bastar Craton', recently featured in geological studies regarding early Earth crustal evolution, is primarily located in which Indian state?",
-      "options": [
-        "Odisha",
-        "Chhattisgarh",
-        "Jharkhand",
-        "Karnataka"
+        "Ingestion of contaminated drinking water",
+        "Nasal passage entry during swimming in warm freshwater",
+        "Direct contact with airborne aerosol droplets",
+        "Vector transmission through mosquitoes"
       ],
       "correctIndex": 1,
-      "explanation": "The Bastar Craton (also known as the Bhandara Craton) is situated primarily in Chhattisgarh and parts of Maharashtra."
+      "explanation": "Naegleria fowleri enters the body when contaminated water travels up the nose, from where it migrates to the brain causing Primary Amoebic Meningoencephalitis (PAM)."
     },
     {
-      "question": "With reference to the El Niño-Southern Oscillation (ENSO), which of the following statements is correct?",
+      "question": "What is the primary rationale behind the adoption of 'Post-Quantum Cryptography' (PQC)?",
       "options": [
-        "El Niño is characterized by anomalously cold sea surface temperatures in the central and eastern tropical Pacific Ocean.",
-        "During an El Niño year, trade winds weaken or reverse direction, leading to suppressed upwelling along the South American coast.",
-        "El Niño generally strengthens the Indian Summer Monsoon, leading to above-average rainfall across South Asia.",
-        "La Niña events typically cause severe droughts along the eastern coast of Australia."
+        "To replace traditional fiber-optic cables with quantum entanglement links",
+        "To protect digital encryption standards against computational attacks by quantum computers",
+        "To reduce energy consumption in large data centers",
+        "To accelerate internet bandwidth speeds using quantum processors"
       ],
       "correctIndex": 1,
-      "explanation": "During El Niño, weakened trade winds suppress cold-water upwelling along the South American coast, elevating sea surface temperatures and often disrupting the Indian monsoon."
-    }
-  ],
-  "schemes": [
+      "explanation": "Post-Quantum Cryptography involves algorithms designed to resist cracking by future quantum computers capable of solving traditional mathematical problems underpinning RSA/ECC encryption."
+    },
     {
-      "name": "National Critical Mineral Mission",
-      "ministry": "Ministry of Mines",
-      "beneficiaries": "Domestic manufacturing, clean energy sector, EV ecosystem, electronics industry",
-      "objective": "To secure domestic supply chains, enhance exploration, processing, recycling, and international acquisition of critical and strategic minerals.",
-      "keyFeatures": [
-        "Setting up dedicated critical mineral processing parks across states like Andhra Pradesh, Odisha, Gujarat, and Maharashtra.",
-        "Incentivizing private sector participation in exploration and processing.",
-        "Fostering R&D in mineral extraction technologies and battery recycling."
+      "question": "In the context of Indian monetary governance, which body determines the policy repo rate?",
+      "options": [
+        "Financial Stability and Development Council",
+        "Monetary Policy Committee",
+        "Department of Economic Affairs",
+        "Indian Banks' Association"
       ],
-      "funding": "Centrally supported infrastructure and public-private partnerships",
-      "upscRelevance": "High relevance for GS-III topics on Industrial Growth, Mineral Resources, and Clean Energy Transition."
+      "correctIndex": 1,
+      "explanation": "Under Section 45ZB of the RBI Act, 1934, the six-member Monetary Policy Committee (MPC) headed by the RBI Governor determines the benchmark policy repo rate."
     }
   ],
+  "schemes": [],
   "mainsEnrichment": [
     {
-      "topic": "Human Development & Inequality",
+      "topic": "Economic Growth vs. Inflation Management",
       "points": [
-        "According to the UNDP 2026 Human Development Report, India lost nearly 30% of its HDI value when adjusted for inequality, demonstrating that social and economic disparities remain key barriers to human potential.",
-        "Public health financing insight: Private hospitals deliver a large share of inpatient care in India, yet out-of-pocket expenditure remains high due to lack of pooled risk purchasing systems (Source: National Health Accounts analysis)."
+        "RBI MPC calibrated policy response: Raised repo rate by 50 bps to 6.00% to anchor elevated inflation expectations, while upgrading FY27 GDP growth forecast to 7.5% due to robust private domestic consumption.",
+        "Regulatory focus on capital market stability: Mandatory stock exchange listing enforced for Upper-Layer Non-Banking Financial Companies (NBFCs) to improve financial transparency and corporate governance."
       ]
     },
     {
-      "topic": "Judicial Independence & Governance",
+      "topic": "Climate Change and Global Governance",
       "points": [
-        "Judicial reflection: 'The oversight role of the judiciary becomes elevated and complex during periods of single-party parliamentary majorities to protect fundamental constitutional rights.' (Supreme Court observations)."
+        "Multilateral Negotiation Deficit: Following the collapse of COP31 consensus, UN Climate Change proposed structural reforms to transition from annual COP events toward continuous accountability frameworks.",
+        "Prolonged Climate Vulnerability: WMO projects an extended El Niño cycle through 2027, highlighting risks to global food security, ocean warming, and agrarian economies."
       ]
     }
   ],
   "whatToRemember": [
-    "India entered the 'High Human Development' tier in the 2026 UNDP report, but loses ~30% HDI due to inequality.",
-    "Parliament passed Delimitation Bills in Rajya Sabha to operationalize 33% women's reservation.",
-    "WMO reported the 2026 El Niño as the strongest on record, warning of prolonged impacts into 2027.",
-    "RBI MPC hiked the repo rate by 50 bps as inflation breached the 6% upper target limit.",
-    "Land acquisition for dedicated Critical Mineral Parks under the National Critical Mineral Mission is progressing in AP and Odisha.",
-    "UN Climate Chief proposed a 5-point reform to shift climate negotiations from annual COP spectacles to continuous execution."
+    "RBI hiked the policy repo rate by 50 bps to 6.00% while upgrading FY27 real GDP growth forecast to 7.5%.",
+    "ISRO operationalised the NVS-03 satellite, restoring core Position, Navigation, and Timing (PNT) services for the NavIC constellation.",
+    "The Supreme Court Constitution Bench will hear pleas challenging the exclusion of the CJI from the Election Commission appointment panel.",
+    "WMO warned that a severe El Niño pattern will persist into 2027, impacting agricultural yields and climate stability globally.",
+    "ICMR successfully developed and validated an indigenous, low-cost diagnostic test kit for specific detection of HIV-2.",
+    "UN Climate Secretariat proposed structural reforms to global climate negotiations following the breakdown of consensus at COP31."
   ]
 }
