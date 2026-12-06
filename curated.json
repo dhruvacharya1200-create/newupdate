@@ -1,254 +1,274 @@
 {
-  "date": "2026-12-05",
-  "updatedAt": "2026-12-05T12:28:25.452Z",
+  "date": "2026-12-06",
+  "updatedAt": "2026-12-06T12:27:49.205Z",
   "frontPage": [
     {
-      "headline": "Monetary Policy Committee Hikes Repo Rate by 50 bps to 6.00% to Tame Persistent Inflation",
+      "headline": "India and Bangladesh to Initiate Negotiations on the Extension of the 1996 Ganges Water Treaty",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/bangladesh-seeks-ganges-water-treaty-talks-with-india-ahead-of-dec-12-expiry/articleshow/136498523.cms"
+        }
+      ],
+      "date": "2026-12-06",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "India and its Neighborhood - Relations",
+      "summary": "Bangladesh has requested formal bilateral talks with India regarding the renewal of the 1996 Ganges Water Sharing Treaty prior to its upcoming expiration. The 30-year treaty governs the sharing of surface waters of the Ganges river at the Farakka Barrage during the lean season.",
+      "whyItMatters": "Transboundary water management is a vital pillar of India's Neighborhood First Policy. Negotiating water allocation balances domestic agricultural demands in West Bengal with regional hydro-diplomacy and strategic stability."
+    },
+    {
+      "headline": "Reserve Bank of India Raises Repo Rate to Tame Inflationary Pressures",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/loans-to-turn-costlier-as-rbi-raises-repo-rate-to-6/article71775878.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/emis-to-rise-as-rbi-ups-repo-rate-50-bps-biggest-increase-in-4-years/articleshow/136465716.cms"
+          "url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece"
         }
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
       "topic": "Indian Economy and Monetary Policy",
-      "summary": "The Reserve Bank of India's Monetary Policy Committee has raised the key policy repo rate by 50 basis points to 6.00% to curb sticky retail inflation. Simultaneously, the RBI upgraded India's GDP growth projection for FY27 to 7.5%, citing resilient private consumption and recovering corporate capital expenditure.",
-      "whyItMatters": "Monetary policy decisions directly connect to GS-III economic topics including inflation management, liquidity control, interest rate transmission, and national income growth dynamics."
+      "summary": "The Monetary Policy Committee of the Reserve Bank of India increased the benchmark repo rate by 50 basis points to 6% to curb inflationary risks. Despite rate adjustments, official macroeconomic forecasts project GDP growth at a steady pace.",
+      "whyItMatters": "Demonstrates the central bank's dual mandate of controlling inflation while supporting economic growth. Crucial for understanding monetary transmission mechanisms, interest rate cycles, and liquidity management."
     },
     {
-      "headline": "ISRO Operationalises NVS-03 Satellite to Restore NavIC Constellation Functionality",
+      "headline": "Indian Oil Approves Major Green Ammonia Project to Support Clean Energy Transition",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
+          "url": "https://www.thehindu.com/business/Industry/indian-oil-approves-projects-worth-16649-crore-for-green-ammonia-petrochemicals/article71783573.ece"
         }
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Space Technology",
-      "summary": "ISRO has officially operationalised the NVS-03 satellite, restoring vital Position, Navigation, and Timing (PNT) services under India's native navigation system, NavIC. The deployment addresses operational gaps caused by previous atomic clock failures and orbit placement issues in earlier second-generation satellites.",
-      "whyItMatters": "NavIC is critical for India's strategic autonomy in satellite navigation, indigenous technology development, and disaster management applications under GS-III Science & Tech."
+      "topic": "Energy and Clean Technology",
+      "summary": "State-run Indian Oil Corporation approved investments worth ₹16,649 crore dedicated to setting up green ammonia and petrochemical infrastructure. This marks the first green ammonia enterprise undertaken directly by a public sector oil marketing company in India.",
+      "whyItMatters": "Aligns with India's National Green Hydrogen Mission, aiming to decarbonize hard-to-abate industrial sectors like fertilizers and petrochemicals while reducing fossil fuel imports."
     },
     {
-      "headline": "World Meteorological Organization Warns of Record-Breaking El Niño Extending into 2027",
+      "headline": "Tamil Nadu Moves to Formally Notify Additional Wildlife Corridors for Elephants",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo/article71774650.ece"
+          "url": "https://www.thehindu.com/news/cities/Coimbatore/tamil-nadu-to-notify-two-more-elephant-corridors/article71783443.ece"
         }
       ],
-      "date": "2026-12-05",
-      "gsPaper": "GS I & III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Geophysical Phenomena & Climate Change",
-      "summary": "The World Meteorological Organization (WMO) has cautioned that an exceptionally strong El Niño event will persist into 2027, threatening prolonged global extreme weather patterns. The agency warned of severe risks to agricultural yields, marine ecosystems, and food security across vulnerable regions.",
-      "whyItMatters": "El Niño directly impacts the Indian Summer Monsoon, agricultural output, inflation trajectories, and climate resilience, making it vital for GS-I Geography and GS-III Environment/Agriculture."
+      "date": "2026-12-06",
+      "gsPaper": "GS III",
+      "relevance": "Prelims",
+      "importance": "Medium",
+      "topic": "Environment and Biodiversity Conservation",
+      "summary": "The Tamil Nadu Forest Department announced plans to notify two additional elephant corridors to secure continuous migratory pathways for Asian Elephants. This comes after the notification of three critical corridors earlier in the year.",
+      "whyItMatters": "Establishing legally protected ecological corridors is vital to reducing human-animal conflict, conserving gene flow, and restoring fragmented forest habitats under Project Elephant."
     },
     {
-      "headline": "Supreme Court Constitution Bench to Examine Exclusion of CJI from Election Commission Selection Panel",
+      "headline": "United States Initiates Comprehensive Audit of H-1B and PERM Employment Visa Programs",
       "sources": [
         {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/scs-constitutional-bench-to-hear-pleas-challenging-law-excluding-cji-from-ec-selection-panel/articleshow/136476128.cms"
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/us-launches-audit-of-h-1b-visa-perm-programmes-to-weed-out-fraud/article71783018.ece"
         }
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Constitutional Bodies & Judicial Review",
-      "summary": "A Constitution Bench of the Supreme Court is set to hear legal challenges regarding the new legislative framework governing the appointment of the Chief Election Commissioner and Election Commissioners. The petitions contest the removal of the Chief Justice of India from the three-member executive selection committee.",
-      "whyItMatters": "Touches upon essential constitutional principles including institutional independence, executive dominance, separation of powers, and free and fair elections."
+      "topic": "Effect of Policies of Developed Countries on India's Interests",
+      "summary": "US authorities have launched a formal audit of the H-1B skilled worker visa and Permanent Labor Certification (PERM) programs aimed at uncovering procedural fraud and ensuring compliance with wage standards. The audit requires employers to strictly verify that no qualified domestic workers were available.",
+      "whyItMatters": "Directly impacts the Indian IT services industry and the Indian skilled diaspora in the US, highlighting economic migration issues and bilateral mobility dynamics."
     },
     {
-      "headline": "UN Climate Secretariat Proposes Structural Reforms Following COP31 Stalemate",
+      "headline": "Environmentalists Urge Reconsideration of Ecologically Fragile Wayanad Tunnel Road Project",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/un-climate-body-sets-out-reforms-after-collapse-of-cop31-talks/article71777407.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/failure-of-cop31-prompts-un-climate-chief-to-propose-five-point-reforms-to-the-negotiating-system-advocating-a-shift-away-from-the-cop-centric-process/articleshow/136427110.cms"
+          "url": "https://www.thehindu.com/news/national/kerala/greens-seek-scrapping-of-kozhikode-wayanad-tunnel-road-project-in-keralam/article71783577.ece"
         }
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "International Environmental Governance",
-      "summary": "Following the collapse of consensus at COP31, UN Climate Change has outlined a reform agenda to restructure global negotiations. The proposed framework aims to move away from isolated annual COP summits toward strategic, continuous negotiation tracks to ensure accountable climate action.",
-      "whyItMatters": "Evaluates the efficacy of multilateral climate architecture under UNFCCC, offering critical insights for Mains answers on international climate diplomacy and global governance reform."
-    },
-    {
-      "headline": "RBI Unveils Prudential Reforms: General Purpose Bonds, Upper-Layer NBFC Listing, and Debt Liberalisation",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/in-relief-to-banks-general-purpose-bonds-proposed/articleshow/136468674.cms"
-        },
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece"
-        }
-      ],
-      "date": "2026-12-05",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Financial Sector Reforms & NBFC Regulation",
-      "summary": "The RBI has proposed allowing commercial banks to issue general-purpose bonds to relieve deposit mobilization pressures. Additionally, the central bank reaffirmed compulsory stock market listing for Upper-Layer NBFCs to enhance corporate governance and removed investment ceilings for NRIs/OCIs in corporate bonds.",
-      "whyItMatters": "Demonstrates structural regulatory shifts in banking, capital market deepening, and financial stability frameworks managed by India's central bank."
+      "relevance": "Mains",
+      "importance": "Medium",
+      "topic": "Environmental Impact Assessment and Infrastructure Development",
+      "summary": "Conservation groups in Kerala have demanded the cancellation of the proposed Kozhikode-Wayanad tunnel road project, citing high vulnerability to landslides and structural disruption in the Camel Hump mountain range of the Western Ghats.",
+      "whyItMatters": "Highlights the ongoing policy conflict between infrastructure expansion and ecological preservation in ecologically sensitive zones (ESZs) post the Madhav Gadgil and Kasturirangan report recommendations."
     }
   ],
   "gs1": [
     {
-      "headline": "Human Evolution Driven by Evolutionary Drift and Stasis Rather Than Linear Selection, Study Finds",
+      "headline": "Archaeological Survey of India Epigraphy Wing Documents Ancient Inscriptions at Tirumala",
       "sources": [
         {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/science/archaeology/researchers-measured-87-human-fossil-skulls-spanning-two-million-years-and-tested-six-evolution-models-and-found-our-big-brains-and-flat-faces-may-owe-more-to-chance-and-long-pauses-than-to-steady-selection/articleshow/136414577.cms"
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/asi-epigraphy-team-copies-50-inscriptions-in-tirumala-in-three-days/article71783357.ece"
         }
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "gsPaper": "GS I",
       "relevance": "Prelims",
       "importance": "Medium",
-      "topic": "Human Evolution & Palaeoanthropology",
-      "summary": "An evolutionary study analyzing 87 hominin fossil skulls spanning two million years indicates that major cranial adaptations—such as encephalization and facial flattening—were significantly driven by genetic drift and evolutionary stasis rather than constant, directional natural selection.",
-      "whyItMatters": "Provides scientific updates on human origin models and physical anthropology concepts under GS-I."
+      "topic": "Indian Art, Architecture and Culture",
+      "summary": "A specialized epigraphy team from the Archaeological Survey of India copied and documented 50 epigraphs at the Sri Venkateswara Temple in Tirumala, including rare Kannada inscriptions located along the temple prakara walls.",
+      "whyItMatters": "Temple epigraphy provides critical historical insights into medieval patronage, land grants, administrative structures, and linguistic development in South India."
+    },
+    {
+      "headline": "Evaluating Dr. B.R. Ambedkar's Academic Legacy in Economics and Financial Architecture",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/beyond-the-constitution-the-ambedkar-we-dont-talk-about-enough/articleshow/136498115.cms"
+        }
+      ],
+      "date": "2026-12-06",
+      "gsPaper": "GS I",
+      "relevance": "Mains",
+      "importance": "Medium",
+      "topic": "Modern Indian History and Important Personalities",
+      "summary": "Analysis highlights Dr. B.R. Ambedkar’s seminal contributions as a formal economist, focusing on his doctoral research on the 'Problem of the Rupee' and provincial finance in British India, which later informed the structural foundations of the Reserve Bank of India and the Finance Commission.",
+      "whyItMatters": "UPSC frequently tests multifaceted aspects of national leaders. Understanding Ambedkar beyond Constitutional drafting enriches GS I historical perspectives and GS III economic architecture context."
     }
   ],
   "gs2": [
     {
-      "headline": "National Human Rights Commission Intervenes on Stranded Indian Migrant Workers in Uzbekistan",
+      "headline": "Debate Intensifies over Dedicated Statutory Framework versus Sectoral Regulations for Artificial Intelligence",
       "sources": [
         {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/71-indian-workers-stranded-in-uzbekistan-nhrc-seeks-mea-report-within-a-week/articleshow/136477443.cms"
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/cities/chennai/experts-call-for-standalone-ai-law-caution-against-over-regulation/article71781287.ece"
         }
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "gsPaper": "GS II",
       "relevance": "Mains",
-      "importance": "Medium",
-      "topic": "Human Rights & Indian Diaspora Protection",
-      "summary": "The National Human Rights Commission (NHRC) has issued a notice to the Ministry of External Affairs regarding 71 Indian migrant workers stranded under distress conditions in Uzbekistan. The Commission requested a detailed report on welfare measures and diplomatic steps initiated for their safe repatriation.",
-      "whyItMatters": "Illustrates the statutory locus and suo motu intervention role of the NHRC alongside India's institutional framework for diaspora protection abroad."
+      "importance": "High",
+      "topic": "Government Policies, Interventions, and Regulatory Governance",
+      "summary": "Policy experts and legal scholars have called for a dedicated standalone legislation for Artificial Intelligence in India while cautioning that over-regulation could stifle technological innovation. The debate comes as the government prepares a public consultation paper on AI regulation.",
+      "whyItMatters": "Balancing tech innovation with risk mitigation (ethics, deepfakes, copyright) is a primary policy dilemma for digital governance and regulatory institutions."
     },
     {
-      "headline": "US State Department Initiates Comprehensive Audit of H-1B and PERM Visa Frameworks",
+      "headline": "Kerala Releases Standardized Clinical Guidelines for Managing Type 1 Diabetes in Youth",
       "sources": [
         {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/world/us/us-launches-nationwide-audit-of-h-1b-and-perm-programmes-amid-concerns-over-visa-fraud-hiring-practices/articleshow/136478044.cms"
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/kerala/keralam-unveils-standardised-guidelines-for-management-of-type-1-diabetes-in-children-and-adolescents/article71780983.ece"
         }
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "Medium",
-      "topic": "Effect of Policies of Developed Nations on Indian Diaspora",
-      "summary": "The United States government has initiated a nationwide audit targeting the H-1B skilled worker visa program and the PERM labor certification process. The review focuses on tightening recruitment compliance, verifying employer applications, and preventing visa fraud.",
-      "whyItMatters": "Changes in US immigration and employment visa norms directly impact Indian IT professionals, foreign remittances, and bilateral economic relations."
+      "topic": "Issues Relating to Development and Management of Social Sector/Health",
+      "summary": "The Kerala State Health Department introduced standardized clinical management protocols specifically tailored for children and adolescents living with Type 1 Diabetes to ensure uniform care and early complication prevention across state healthcare centers.",
+      "whyItMatters": "Provides a replicable model of non-communicable disease (NCD) management at the state level under public health governance."
     }
   ],
   "gs3": [
     {
-      "headline": "ICMR Validates Indigenous Diagnostic Kit for Specific Detection of HIV-2 Infection",
+      "headline": "Air Force Chief Emphasizes Indigenization of Advanced Defence Materials for Strategic Sovereignty",
       "sources": [
         {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/health/how-icmrs-hiv-2-testing-kit-helps-in-fight-against-infection-explained/article71778023.ece"
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/a-nation-that-cannot-secure-its-materials-cannot-secure-its-skies-air-chief-on-defence-self-reliance/articleshow/136496093.cms"
         }
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Indigenisation of Technology & Public Health",
-      "summary": "The Indian Council of Medical Research (ICMR) has successfully developed and validated an indigenous, low-cost diagnostic test kit designed specifically for HIV-2. The kit offers high sensitivity and specificity, reducing dependence on expensive imported molecular diagnostic platforms.",
-      "whyItMatters": "Highlights domestic R&D advancement in medical biotechnology, improving affordable public healthcare diagnostics for infectious diseases."
+      "topic": "Indigenization of Technology and Defence Sector",
+      "summary": "Speaking on defence self-reliance, the Chief of the Air Staff stressed that security of raw supply chains and domestic development of advanced aerospace materials are essential prerequisites for long-term air defence self-reliance.",
+      "whyItMatters": "Emphasizes the transition from mere assembly to core material innovation under the 'Atmanirbhar Bharat' defence roadmap."
     },
     {
-      "headline": "Global Negotiators Defer Binding International Levy on Maritime Shipping Emissions",
+      "headline": "RBI Proposes Permitting Banks to Issue General Purpose Bonds to Support Liquidity",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/in-relief-to-banks-general-purpose-bonds-proposed/articleshow/136468674.cms"
+        }
+      ],
+      "date": "2026-12-06",
+      "gsPaper": "GS III",
+      "relevance": "Prelims",
+      "importance": "Medium",
+      "topic": "Banking Sector and Financial Market Reforms",
+      "summary": "The Reserve Bank of India has floated a proposal enabling commercial banks to issue general-purpose bonds. The measure seeks to diversify long-term funding sources for lenders during periods when credit demand expands faster than traditional retail deposit growth.",
+      "whyItMatters": "Helps solve structural asset-liability mismatches in commercial banking and strengthens overall credit delivery mechanisms."
+    },
+    {
+      "headline": "Climate Change Altering Volatile Organic Compound Profiles in Terrestrial Ecosystems",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/countries-again-delay-decision-on-global-fee-for-shipping-emissions/article71780172.ece"
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece"
         }
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-06",
+      "gsPaper": "GS III",
+      "relevance": "Prelims",
+      "importance": "Low",
+      "topic": "Environmental Pollution and Ecological Impact",
+      "summary": "Scientific evaluations reveal that global warming and fluctuating precipitation patterns are modifying the release and chemical composition of Volatile Organic Compounds (VOCs) emitted by flora, potentially affecting plant-pollinator signaling and atmospheric chemistry.",
+      "whyItMatters": "Demonstrates indirect biological feedback mechanisms triggered by global climate shifts."
+    },
+    {
+      "headline": "Successful Orchid Relocation Project in Kerala Offers Model for Infrastructure Mitigation",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/science/keralams-orchids-endure-from-highway-trees-to-salt-sprayed-shores/article71704813.ece"
+        }
+      ],
+      "date": "2026-12-06",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "Medium",
-      "topic": "Environmental Pollution & Decarbonisation",
-      "summary": "International negotiations over establishing a mandatory global carbon fee on maritime shipping emissions ended without consensus. Developing states and Pacific island nations advocated for fixed carbon pricing mechanisms to fund climate mitigation, while major trading blocs delayed consensus pending further economic impact assessments.",
-      "whyItMatters": "Decarbonising international transport and shipping emissions forms a key pillar of global net-zero targets and multilateral carbon tax debates."
-    },
-    {
-      "headline": "Risks of Post-Quantum Cryptography Highlight Need for Enhanced Cybersecurity Protocols",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/why-has-the-us-national-security-agency-advised-adoption-of-post-quantum-cryptography/article71780061.ece"
-        }
-      ],
-      "date": "2026-12-05",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Cybersecurity & Emerging Technologies",
-      "summary": "Global tech firms and security agencies are accelerating the transition to Post-Quantum Cryptography (PQC) standards. The effort seeks to replace legacy public-key algorithms with quantum-resistant mathematical architectures before quantum computing rendered current encryption obsolete.",
-      "whyItMatters": "Essential for understanding critical information infrastructure defense, quantum computing threats, and cybersecurity frameworks."
+      "topic": "Conservation and Biodiversity Protection",
+      "summary": "A flora rescue initiative in Kerala successfully transplanted over 27,000 native epiphytic orchids felled during highway widening projects. More than 71% of relocated specimens survived, creating a low-cost conservation protocol during infrastructure works.",
+      "whyItMatters": "Serves as an effective case study for eco-friendly infrastructure planning and ex-situ/in-situ biological preservation."
     }
   ],
   "gs4": [],
   "prelimsRadar": [
     {
+      "fact": "Farakka Barrage Water Sharing Agreement",
+      "category": "Terminology",
+      "detail": "A bilateral agreement signed in 1996 between India and Bangladesh for sharing Ganges waters at Farakka during the lean season (January 1 to May 31), valid for a period of 30 years."
+    },
+    {
+      "fact": "Epigraphy Wing of ASI",
+      "category": "Organizations",
+      "detail": "A specialized division of the Archaeological Survey of India responsible for searching, copying, deciphering, and editing ancient and medieval inscriptions across India."
+    },
+    {
+      "fact": "Camel Hump Mountain Range",
+      "category": "Places",
+      "detail": "An ecologically sensitive hill cluster located along the Western Ghats between Wayanad and Kozhikode districts in Kerala, prone to landslips."
+    },
+    {
       "fact": "Amoebic Meningoencephalitis",
       "category": "Terminology",
-      "detail": "A rare and severe brain infection caused by Naegleria fowleri, a free-living amoeba found in warm freshwater bodies that enters the human body through the nasal passage."
+      "detail": "A rare and lethal central nervous system infection caused by free-living amoebae like Naegleria fowleri, usually contracted through contaminated freshwater entering via nasal passages."
     },
     {
-      "fact": "NavIC / NVS-03",
-      "category": "Organizations",
-      "detail": "ISRO's indigenous satellite navigation system operating in L1, L5, and S bands. NVS-03 is part of the second-generation constellation upgrade carrying indigenously developed rubidium atomic clocks."
-    },
-    {
-      "fact": "Post-Quantum Cryptography (PQC)",
+      "fact": "Volatile Organic Compounds (VOCs)",
       "category": "Terminology",
-      "detail": "Cryptographic algorithms designed to be secure against decryption capabilities of future fault-tolerant quantum computers."
-    },
-    {
-      "fact": "PJ.2.1 (Perijove) Variant",
-      "category": "Terminology",
-      "detail": "A sub-lineage of SARS-CoV-2 currently designated as a Variant Under Monitoring (VUM) by the World Health Organization."
-    },
-    {
-      "fact": "Bangka Slow Loris",
-      "category": "Species",
-      "detail": "A small nocturnal primate endemic to Bangka Island, Indonesia, recently rediscovered during biodiversity surveys."
+      "detail": "Organic chemicals that have a high vapor pressure at room temperature, naturally emitted by plants for signaling and defence, but also originating from human industrial activities."
     },
     {
       "fact": "Vallarta Mud Turtle",
       "category": "Species",
-      "detail": "A critically endangered freshwater turtle species endemic to the Pacific coast of Mexico, facing severe threats from illegal wildlife trafficking."
+      "detail": "A critically endangered freshwater turtle species endemic to the Pacific coastal plain of Mexico, facing high risk from illegal wildlife trafficking."
     }
   ],
   "quiz": [
     {
-      "question": "Regarding the Indian Regional Navigation Satellite System (NavIC), consider the following statements:\n1. NavIC provides positioning coverage over India and a region extending up to 1,500 km from its boundaries.\n2. The NVS series of satellites incorporate indigenously developed Rubidium atomic clocks.\nWhich of the statements given above is/are correct?",
+      "question": "With reference to transboundary river management between India and Bangladesh, consider the following statements:\n1. The Ganges Water Sharing Treaty signed in 1996 has a validity period of 30 years.\n2. Water sharing under the treaty is measured at the Farakka Barrage during the lean season.\nWhich of the statements given above is/are correct?",
       "options": [
         "1 only",
         "2 only",
@@ -256,65 +276,77 @@
         "Neither 1 nor 2"
       ],
       "correctIndex": 2,
-      "explanation": "Both statements are correct. NavIC covers India and up to 1,500 km beyond its borders. The NVS generation of satellites replaces imported atomic clocks with indigenous Rubidium atomic clocks."
+      "explanation": "Both statements are correct. The 1996 Ganges Water Sharing Treaty between India and Bangladesh was enacted for 30 years and specifies water allocation rules measured at Farakka Barrage during the lean months of January to May."
     },
     {
-      "question": "Primary infection by the free-living amoeba Naegleria fowleri typically occurs through which of the following routes?",
+      "question": "Which of the following bodies is responsible for copied epigraphical records and publishing 'Epigraphia Indica' in India?",
       "options": [
-        "Ingestion of contaminated drinking water",
-        "Nasal passage entry during swimming in warm freshwater",
-        "Direct contact with airborne aerosol droplets",
-        "Vector transmission through mosquitoes"
+        "National Archives of India",
+        "Archaeological Survey of India (ASI)",
+        "Sahitya Akademi",
+        "Indian Council of Historical Research (ICHR)"
       ],
       "correctIndex": 1,
-      "explanation": "Naegleria fowleri enters the body when contaminated water travels up the nose, from where it migrates to the brain causing Primary Amoebic Meningoencephalitis (PAM)."
+      "explanation": "The Epigraphy Branch of the Archaeological Survey of India (ASI) is tasked with copying, deciphering, and publishing ancient inscriptions, including publishing the prestigious journal 'Epigraphia Indica'."
     },
     {
-      "question": "What is the primary rationale behind the adoption of 'Post-Quantum Cryptography' (PQC)?",
+      "question": "The 'Camel Hump' mountain range, recently in news regarding ecological concerns over tunnel construction, is situated in which state?",
       "options": [
-        "To replace traditional fiber-optic cables with quantum entanglement links",
-        "To protect digital encryption standards against computational attacks by quantum computers",
-        "To reduce energy consumption in large data centers",
-        "To accelerate internet bandwidth speeds using quantum processors"
+        "Tamil Nadu",
+        "Karnataka",
+        "Kerala",
+        "Maharashtra"
       ],
-      "correctIndex": 1,
-      "explanation": "Post-Quantum Cryptography involves algorithms designed to resist cracking by future quantum computers capable of solving traditional mathematical problems underpinning RSA/ECC encryption."
+      "correctIndex": 2,
+      "explanation": "The Camel Hump mountain range forms part of the ecologically fragile Western Ghats located in the Kozhikode-Wayanad region of Kerala."
     },
     {
-      "question": "In the context of Indian monetary governance, which body determines the policy repo rate?",
+      "question": "In the context of central banking, what is the primary objective behind allowing commercial banks to issue General Purpose Bonds?",
       "options": [
-        "Financial Stability and Development Council",
-        "Monetary Policy Committee",
-        "Department of Economic Affairs",
-        "Indian Banks' Association"
+        "To satisfy mandatory Cash Reserve Ratio (CRR) targets.",
+        "To provide long-term structural funding independent of short-term retail deposits.",
+        "To directly substitute foreign direct investments.",
+        "To reduce government fiscal deficits."
       ],
       "correctIndex": 1,
-      "explanation": "Under Section 45ZB of the RBI Act, 1934, the six-member Monetary Policy Committee (MPC) headed by the RBI Governor determines the benchmark policy repo rate."
+      "explanation": "General Purpose Bonds allow banks to raise long-term capital from debt markets, helping balance long-term credit growth when retail deposit mobilization lags behind."
     }
   ],
-  "schemes": [],
+  "schemes": [
+    {
+      "name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+      "ministry": "Ministry of Petroleum and Natural Gas",
+      "beneficiaries": "Adult women belonging to Below Poverty Line (BPL) households across India",
+      "objective": "To provide clean cooking fuel (LPG connections) to rural and deprived households to replace traditional biomass and reduce indoor air pollution.",
+      "funding": "Central Sector Scheme funded entirely by the Government of India",
+      "keyFeatures": [
+        "Financial support of ₹1,600 per connection for deposit-free LPG link",
+        "Targeted subsidy transferred directly to bank accounts under DBTL",
+        "Over 10.7 crore beneficiaries covered under the expanding clean fuel initiative"
+      ],
+      "upscRelevance": "High relevance for GS II (Social Justice, Gender Empowerment) and GS III (Energy Access, Environmental Health)."
+    }
+  ],
   "mainsEnrichment": [
     {
-      "topic": "Economic Growth vs. Inflation Management",
+      "topic": "Clean Energy Coverage",
       "points": [
-        "RBI MPC calibrated policy response: Raised repo rate by 50 bps to 6.00% to anchor elevated inflation expectations, while upgrading FY27 GDP growth forecast to 7.5% due to robust private domestic consumption.",
-        "Regulatory focus on capital market stability: Mandatory stock exchange listing enforced for Upper-Layer Non-Banking Financial Companies (NBFCs) to improve financial transparency and corporate governance."
+        "LPG household connections in India have reached approximately 33.4 crore households, with over 10.7 crore supported under PM Ujjwala Yojana (Source: Ministry of Petroleum & Natural Gas data)."
       ]
     },
     {
-      "topic": "Climate Change and Global Governance",
+      "topic": "Environmental Conservation Case Study",
       "points": [
-        "Multilateral Negotiation Deficit: Following the collapse of COP31 consensus, UN Climate Change proposed structural reforms to transition from annual COP events toward continuous accountability frameworks.",
-        "Prolonged Climate Vulnerability: WMO projects an extended El Niño cycle through 2027, highlighting risks to global food security, ocean warming, and agrarian economies."
+        "Kerala's Orchid Rescue Initiative saved over 27,000 epiphytic orchids during road-widening projects, recording a high 71% survival rate as an effective low-cost model for compensatory bio-preservation."
       ]
     }
   ],
   "whatToRemember": [
-    "RBI hiked the policy repo rate by 50 bps to 6.00% while upgrading FY27 real GDP growth forecast to 7.5%.",
-    "ISRO operationalised the NVS-03 satellite, restoring core Position, Navigation, and Timing (PNT) services for the NavIC constellation.",
-    "The Supreme Court Constitution Bench will hear pleas challenging the exclusion of the CJI from the Election Commission appointment panel.",
-    "WMO warned that a severe El Niño pattern will persist into 2027, impacting agricultural yields and climate stability globally.",
-    "ICMR successfully developed and validated an indigenous, low-cost diagnostic test kit for specific detection of HIV-2.",
-    "UN Climate Secretariat proposed structural reforms to global climate negotiations following the breakdown of consensus at COP31."
+    "Bangladesh seeks formal talks with India on renewing the 30-year 1996 Ganges Water Sharing Treaty prior to its expiration.",
+    "RBI hikes repo rate by 50 bps to 6% to combat inflation while maintaining a positive growth projection.",
+    "Indian Oil Corporation approves ₹16,649 crore for its first green ammonia and petrochemical expansion project.",
+    "Tamil Nadu initiates notification process for two new Asian Elephant corridors to reduce human-wildlife conflicts.",
+    "US launches audit into H-1B and PERM visa programs focusing on fraud prevention and local labor verification.",
+    "ASI Epigraphy wing copies 50 historical inscriptions at Tirumala temple, highlighting South Indian epigraphic heritage."
   ]
 }
