@@ -1,274 +1,254 @@
 {
-  "date": "2026-12-06",
-  "updatedAt": "2026-12-06T12:27:49.205Z",
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T17:12:43.552Z",
   "frontPage": [
     {
-      "headline": "India and Bangladesh to Initiate Negotiations on the Extension of the 1996 Ganges Water Treaty",
+      "headline": "Eleventh Agriculture Census preliminary report highlights expansion in irrigation and female land ownership",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/agriculture/indias-cropped-area-irrigation-womens-land-ownership-rise-in-latest-agriculture-census-government/article71794872.ece"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/indias-cropped-area-womens-land-ownership-and-irrigation-footprint-rise-preliminary-findings-of-latest-agriculture-census/articleshow/136599273.cms"
+        }
+      ],
+      "date": "2026-12-09",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Agriculture and Land Reforms",
+      "summary": "Preliminary findings of the latest Agriculture Census reveal a rise in India's total gross cropped area, expanded irrigation coverage, and a notable increase in operational landholdings owned by women. The survey underlines structural changes in rural landholding patterns across states.",
+      "whyItMatters": "Crucial for GS III questions on land reforms, agricultural productivity, gender equity in farming, and government policy outcomes in rural India."
+    },
+    {
+      "headline": "Union Cabinet approves Sagarmala 2.0 with outlay of ₹8,872.85 crore",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/rs-8872-crore-for-sagarmala-2-0-new-national-heritage-policy-and-railway-expansion-key-cabinet-decisions/articleshow/136588748.cms"
+        }
+      ],
+      "date": "2026-12-09",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Infrastructure: Ports and Logistics",
+      "summary": "The Union Cabinet has sanctioned the Sagarmala 2.0 programme spanning ten years from FY 2026-27 to FY 2035-36. The updated scheme focuses on port-led industrialization, coastal shipping efficiency, and port modernization to reduce logistic costs.",
+      "whyItMatters": "Directly impacts GS III syllabus on infrastructure development, blue economy initiatives, and international trade logistics."
+    },
+    {
+      "headline": "Supreme Court judge remarks custodial violence and encounter killings violate the rule of law",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/sc-judge-says-custodial-violence-encounter-killings-are-anti-national/article71796682.ece"
+        }
+      ],
+      "date": "2026-12-09",
+      "gsPaper": "GS II & GS IV",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Judiciary, Rule of Law & Ethics",
+      "summary": "Speaking at the Fifth Justice Rajinder Sachar Memorial Lecture, Supreme Court Justice Ujjal Bhuyan described custodial torture and extrajudicial encounter killings as anti-constitutional and anti-rule of law. He emphasized that state agencies taking the law into their own hands undermines the judiciary.",
+      "whyItMatters": "Extremely relevant for GS II (Police Reforms, Fundamental Rights, Article 21) and GS IV (Ethical governance, police accountability, state violence)."
+    },
+    {
+      "headline": "Supreme Court clarifies 10% EWS quota must be carved out of General pool without disturbing existing reservations",
       "sources": [
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/bangladesh-seeks-ganges-water-treaty-talks-with-india-ahead-of-dec-12-expiry/articleshow/136498523.cms"
+          "url": "https://timesofindia.indiatimes.com/india/10-ews-quota-must-come-from-50-general-category-supreme-court/articleshow/136593891.cms"
         }
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
-      "topic": "India and its Neighborhood - Relations",
-      "summary": "Bangladesh has requested formal bilateral talks with India regarding the renewal of the 1996 Ganges Water Sharing Treaty prior to its upcoming expiration. The 30-year treaty governs the sharing of surface waters of the Ganges river at the Farakka Barrage during the lean season.",
-      "whyItMatters": "Transboundary water management is a vital pillar of India's Neighborhood First Policy. Negotiating water allocation balances domestic agricultural demands in West Bengal with regional hydro-diplomacy and strategic stability."
+      "topic": "Indian Constitution & Social Justice",
+      "summary": "The Supreme Court reiterated that the 10% Economically Weaker Sections (EWS) quota must strictly be drawn from the 50% open/general merit category, ensuring that existing SC, ST, and OBC reservations remain untouched.",
+      "whyItMatters": "Important for constitutional provisions regarding affirmative action, Article 15(6), Article 16(6), and the 50% ceiling rule established in Indra Sawhney."
     },
     {
-      "headline": "Reserve Bank of India Raises Repo Rate to Tame Inflationary Pressures",
+      "headline": "Bangladesh seeks guarantee clause as 1996 Ganges Water Sharing Treaty approaches expiration",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece"
+          "url": "https://www.thehindu.com/news/international/bangladesh-proposes-new-ganges-water-pact-seeks-guarantee-clause-to-prevent-deprivation/article71795069.ece"
         }
       ],
-      "date": "2026-12-06",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Indian Economy and Monetary Policy",
-      "summary": "The Monetary Policy Committee of the Reserve Bank of India increased the benchmark repo rate by 50 basis points to 6% to curb inflationary risks. Despite rate adjustments, official macroeconomic forecasts project GDP growth at a steady pace.",
-      "whyItMatters": "Demonstrates the central bank's dual mandate of controlling inflation while supporting economic growth. Crucial for understanding monetary transmission mechanisms, interest rate cycles, and liquidity management."
-    },
-    {
-      "headline": "Indian Oil Approves Major Green Ammonia Project to Support Clean Energy Transition",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Industry/indian-oil-approves-projects-worth-16649-crore-for-green-ammonia-petrochemicals/article71783573.ece"
-        }
-      ],
-      "date": "2026-12-06",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Energy and Clean Technology",
-      "summary": "State-run Indian Oil Corporation approved investments worth ₹16,649 crore dedicated to setting up green ammonia and petrochemical infrastructure. This marks the first green ammonia enterprise undertaken directly by a public sector oil marketing company in India.",
-      "whyItMatters": "Aligns with India's National Green Hydrogen Mission, aiming to decarbonize hard-to-abate industrial sectors like fertilizers and petrochemicals while reducing fossil fuel imports."
-    },
-    {
-      "headline": "Tamil Nadu Moves to Formally Notify Additional Wildlife Corridors for Elephants",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/Coimbatore/tamil-nadu-to-notify-two-more-elephant-corridors/article71783443.ece"
-        }
-      ],
-      "date": "2026-12-06",
-      "gsPaper": "GS III",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "Environment and Biodiversity Conservation",
-      "summary": "The Tamil Nadu Forest Department announced plans to notify two additional elephant corridors to secure continuous migratory pathways for Asian Elephants. This comes after the notification of three critical corridors earlier in the year.",
-      "whyItMatters": "Establishing legally protected ecological corridors is vital to reducing human-animal conflict, conserving gene flow, and restoring fragmented forest habitats under Project Elephant."
-    },
-    {
-      "headline": "United States Initiates Comprehensive Audit of H-1B and PERM Employment Visa Programs",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-launches-audit-of-h-1b-visa-perm-programmes-to-weed-out-fraud/article71783018.ece"
-        }
-      ],
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Effect of Policies of Developed Countries on India's Interests",
-      "summary": "US authorities have launched a formal audit of the H-1B skilled worker visa and Permanent Labor Certification (PERM) programs aimed at uncovering procedural fraud and ensuring compliance with wage standards. The audit requires employers to strictly verify that no qualified domestic workers were available.",
-      "whyItMatters": "Directly impacts the Indian IT services industry and the Indian skilled diaspora in the US, highlighting economic migration issues and bilateral mobility dynamics."
+      "topic": "India and its Neighborhood",
+      "summary": "Ahead of the expiration of the 30-year Ganges Water Sharing Pact signed in December 1996, Bangladesh has proposed negotiating a new treaty featuring a binding guarantee clause to ensure water flow during lean dry seasons.",
+      "whyItMatters": "Key case study for transboundary water governance, neighborhood diplomacy, and hydro-diplomacy in South Asia."
     },
     {
-      "headline": "Environmentalists Urge Reconsideration of Ecologically Fragile Wayanad Tunnel Road Project",
+      "headline": "Southern states intensify health alerts and contact tracing following Nipah virus outbreak",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/greens-seek-scrapping-of-kozhikode-wayanad-tunnel-road-project-in-keralam/article71783577.ece"
+          "url": "https://www.thehindu.com/news/national/telangana/how-is-telangana-fighting-the-nipah-virus-outbreak-explained/article71790475.ece"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/nipah-scare-five-deaths-under-probe-as-telangana-steps-up-surveillance/articleshow/136589260.cms"
         }
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "gsPaper": "GS III",
-      "relevance": "Mains",
-      "importance": "Medium",
-      "topic": "Environmental Impact Assessment and Infrastructure Development",
-      "summary": "Conservation groups in Kerala have demanded the cancellation of the proposed Kozhikode-Wayanad tunnel road project, citing high vulnerability to landslides and structural disruption in the Camel Hump mountain range of the Western Ghats.",
-      "whyItMatters": "Highlights the ongoing policy conflict between infrastructure expansion and ecological preservation in ecologically sensitive zones (ESZs) post the Madhav Gadgil and Kasturirangan report recommendations."
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Public Health & Biotechnology",
+      "summary": "Following confirmed Nipah cases and deaths in Telangana, neighboring Karnataka and surrounding regions have activated heightened surveillance across bordering districts. Emergency wards, toddy tap restrictions, and contact tracing protocols have been operationalized.",
+      "whyItMatters": "Relates to zoonotic diseases, epidemic preparedness, One Health framework, and public health management under GS III."
     }
   ],
   "gs1": [
     {
-      "headline": "Archaeological Survey of India Epigraphy Wing Documents Ancient Inscriptions at Tirumala",
+      "headline": "Karnataka government orders ethnographic study on Hanaba community for nomadic status evaluation",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/asi-epigraphy-team-copies-50-inscriptions-in-tirumala-in-three-days/article71783357.ece"
+          "url": "https://www.thehindu.com/news/national/karnataka/ethnographic-study-of-hanaba-community-to-be-taken-up/article71795382.ece"
         }
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "gsPaper": "GS I",
       "relevance": "Prelims",
       "importance": "Medium",
-      "topic": "Indian Art, Architecture and Culture",
-      "summary": "A specialized epigraphy team from the Archaeological Survey of India copied and documented 50 epigraphs at the Sri Venkateswara Temple in Tirumala, including rare Kannada inscriptions located along the temple prakara walls.",
-      "whyItMatters": "Temple epigraphy provides critical historical insights into medieval patronage, land grants, administrative structures, and linguistic development in South India."
-    },
-    {
-      "headline": "Evaluating Dr. B.R. Ambedkar's Academic Legacy in Economics and Financial Architecture",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/beyond-the-constitution-the-ambedkar-we-dont-talk-about-enough/articleshow/136498115.cms"
-        }
-      ],
-      "date": "2026-12-06",
-      "gsPaper": "GS I",
-      "relevance": "Mains",
-      "importance": "Medium",
-      "topic": "Modern Indian History and Important Personalities",
-      "summary": "Analysis highlights Dr. B.R. Ambedkar’s seminal contributions as a formal economist, focusing on his doctoral research on the 'Problem of the Rupee' and provincial finance in British India, which later informed the structural foundations of the Reserve Bank of India and the Finance Commission.",
-      "whyItMatters": "UPSC frequently tests multifaceted aspects of national leaders. Understanding Ambedkar beyond Constitutional drafting enriches GS I historical perspectives and GS III economic architecture context."
+      "topic": "Social Empowerment & Demographics",
+      "summary": "The Karnataka government announced an ethnographic study of the Hanaba community to assess their demand for inclusion under the Nomadic/Semi-Nomadic Tribes category.",
+      "whyItMatters": "Useful for Prelims questions on social groups, tribal categorization, and ethnographic studies undertaken for affirmative action."
     }
   ],
   "gs2": [
     {
-      "headline": "Debate Intensifies over Dedicated Statutory Framework versus Sectoral Regulations for Artificial Intelligence",
+      "headline": "Karnataka moves Bill in Legislative Assembly to repeal 2022 Anti-Conversion Act",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/chennai/experts-call-for-standalone-ai-law-caution-against-over-regulation/article71781287.ece"
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-moves-bill-to-repeal-anti-conversion-law/article71796621.ece"
         }
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "gsPaper": "GS II",
       "relevance": "Mains",
-      "importance": "High",
-      "topic": "Government Policies, Interventions, and Regulatory Governance",
-      "summary": "Policy experts and legal scholars have called for a dedicated standalone legislation for Artificial Intelligence in India while cautioning that over-regulation could stifle technological innovation. The debate comes as the government prepares a public consultation paper on AI regulation.",
-      "whyItMatters": "Balancing tech innovation with risk mitigation (ethics, deepfakes, copyright) is a primary policy dilemma for digital governance and regulatory institutions."
+      "importance": "Medium",
+      "topic": "Fundamental Rights & State Legislation",
+      "summary": "The Karnataka government introduced a Bill to repeal its anti-conversion law, arguing that freedom of religion under Article 25 protects an individual's right to choose, profess, and propagate religious beliefs without undue state interference.",
+      "whyItMatters": "Relevant to constitutional debates surrounding Article 25, freedom of conscience, and judicial oversight of anti-conversion laws in India."
     },
     {
-      "headline": "Kerala Releases Standardized Clinical Guidelines for Managing Type 1 Diabetes in Youth",
+      "headline": "Northeastern assemblies ratify constitutional amendment bill on delimitation framework",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/keralam-unveils-standardised-guidelines-for-management-of-type-1-diabetes-in-children-and-adolescents/article71780983.ece"
+          "url": "https://www.thehindu.com/news/national/meghalaya-arunachal-pradesh-and-mizoram-ratify-delimitation-bill/article71795731.ece"
         }
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "Medium",
-      "topic": "Issues Relating to Development and Management of Social Sector/Health",
-      "summary": "The Kerala State Health Department introduced standardized clinical management protocols specifically tailored for children and adolescents living with Type 1 Diabetes to ensure uniform care and early complication prevention across state healthcare centers.",
-      "whyItMatters": "Provides a replicable model of non-communicable disease (NCD) management at the state level under public health governance."
+      "topic": "Electoral Reforms & Federalism",
+      "summary": "State assemblies in Meghalaya, Arunachal Pradesh, and Mizoram have ratified the constitutional amendment bill related to federal delimitation procedures, while other states continue legislative debates.",
+      "whyItMatters": "Connects to GS II topics on constitutional amendments requiring state ratification under Article 368 and federal rebalancing."
     }
   ],
   "gs3": [
     {
-      "headline": "Air Force Chief Emphasizes Indigenization of Advanced Defence Materials for Strategic Sovereignty",
+      "headline": "ICMR SAMPADA survey challenges NFHS methodology on national anaemia prevalence estimates",
       "sources": [
         {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/a-nation-that-cannot-secure-its-materials-cannot-secure-its-skies-air-chief-on-defence-self-reliance/articleshow/136496093.cms"
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/health/a-better-blood-test-but-no-real-fall-in-anaemia/article71754263.ece"
         }
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Indigenization of Technology and Defence Sector",
-      "summary": "Speaking on defence self-reliance, the Chief of the Air Staff stressed that security of raw supply chains and domestic development of advanced aerospace materials are essential prerequisites for long-term air defence self-reliance.",
-      "whyItMatters": "Emphasizes the transition from mere assembly to core material innovation under the 'Atmanirbhar Bharat' defence roadmap."
+      "topic": "Public Health & Technology Assessment",
+      "summary": "Data from ICMR's SAMPADA survey reveals variations in anaemia prevalence rates compared to NFHS-5, primarily driven by differences between venous blood testing and capillary blood drop testing. Experts point out that iron deficiency alone may not explain widespread systemic anaemia.",
+      "whyItMatters": "Highlights data accuracy, diagnostic standards in national surveys, public health nutrition programs (Anaemia Mukt Bharat), and science policy."
     },
     {
-      "headline": "RBI Proposes Permitting Banks to Issue General Purpose Bonds to Support Liquidity",
+      "headline": "Meghalaya's Payment for Ecosystem Services model incentivizes forest conservation among local communities",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/meghalaya-is-paying-farmers-to-keep-trees-standing-as-the-world-watches/article71783218.ece"
+        }
+      ],
+      "date": "2026-12-09",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Conservation & Environmental Economics",
+      "summary": "Meghalaya has expanded its Payment for Ecosystem Services (PES) scheme, compensating farmers and traditional village councils for preserving forest cover instead of shifting cultivation (jhum), creating a scalable climate mitigation model.",
+      "whyItMatters": "Serves as an innovative case study for environmental protection, community-led forest conservation, and economic incentives for sustainable land use."
+    },
+    {
+      "headline": "MIT study highlights centuries of peatland drainage as key driver of cumulative global warming",
       "sources": [
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/in-relief-to-banks-general-purpose-bonds-proposed/articleshow/136468674.cms"
+          "url": "https://timesofindia.indiatimes.com/science/earth/mit-study-finds-centuries-of-draining-peatlands-has-driven-nearly-3-of-human-caused-warming-and-it-could-almost-double-by-2100-without-restoration/articleshow/136549705.cms"
         }
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "gsPaper": "GS III",
       "relevance": "Prelims",
       "importance": "Medium",
-      "topic": "Banking Sector and Financial Market Reforms",
-      "summary": "The Reserve Bank of India has floated a proposal enabling commercial banks to issue general-purpose bonds. The measure seeks to diversify long-term funding sources for lenders during periods when credit demand expands faster than traditional retail deposit growth.",
-      "whyItMatters": "Helps solve structural asset-liability mismatches in commercial banking and strengthens overall credit delivery mechanisms."
-    },
-    {
-      "headline": "Climate Change Altering Volatile Organic Compound Profiles in Terrestrial Ecosystems",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece"
-        }
-      ],
-      "date": "2026-12-06",
-      "gsPaper": "GS III",
-      "relevance": "Prelims",
-      "importance": "Low",
-      "topic": "Environmental Pollution and Ecological Impact",
-      "summary": "Scientific evaluations reveal that global warming and fluctuating precipitation patterns are modifying the release and chemical composition of Volatile Organic Compounds (VOCs) emitted by flora, potentially affecting plant-pollinator signaling and atmospheric chemistry.",
-      "whyItMatters": "Demonstrates indirect biological feedback mechanisms triggered by global climate shifts."
-    },
-    {
-      "headline": "Successful Orchid Relocation Project in Kerala Offers Model for Infrastructure Mitigation",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/keralams-orchids-endure-from-highway-trees-to-salt-sprayed-shores/article71704813.ece"
-        }
-      ],
-      "date": "2026-12-06",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "Medium",
-      "topic": "Conservation and Biodiversity Protection",
-      "summary": "A flora rescue initiative in Kerala successfully transplanted over 27,000 native epiphytic orchids felled during highway widening projects. More than 71% of relocated specimens survived, creating a low-cost conservation protocol during infrastructure works.",
-      "whyItMatters": "Serves as an effective case study for eco-friendly infrastructure planning and ex-situ/in-situ biological preservation."
+      "topic": "Environmental Degradation & Climate Change",
+      "summary": "A research study published by MIT shows that historical draining of global peatlands accounts for nearly 3% of human-induced warming, warning that emissions will compound drastically by 2100 unless peatland restoration is prioritized.",
+      "whyItMatters": "Relevant to wetland protection, carbon sinks, and international agreements like the Ramsar Convention."
     }
   ],
   "gs4": [],
   "prelimsRadar": [
     {
-      "fact": "Farakka Barrage Water Sharing Agreement",
-      "category": "Terminology",
-      "detail": "A bilateral agreement signed in 1996 between India and Bangladesh for sharing Ganges waters at Farakka during the lean season (January 1 to May 31), valid for a period of 30 years."
-    },
-    {
-      "fact": "Epigraphy Wing of ASI",
+      "fact": "1996 Ganges Water Sharing Treaty",
       "category": "Organizations",
-      "detail": "A specialized division of the Archaeological Survey of India responsible for searching, copying, deciphering, and editing ancient and medieval inscriptions across India."
+      "detail": "A 30-year bilateral pact between India and Bangladesh signed in December 1996 setting dry-season water release schedules at the Farakka Barrage; expires in December 2026."
     },
     {
-      "fact": "Camel Hump Mountain Range",
-      "category": "Places",
-      "detail": "An ecologically sensitive hill cluster located along the Western Ghats between Wayanad and Kozhikode districts in Kerala, prone to landslips."
+      "fact": "Sagarmala 2.0",
+      "category": "Schemes",
+      "detail": "Approved for FY 2026-27 to FY 2035-36 with an outlay of ₹8,872.85 crore to enhance port efficiency, hinterland connectivity, and coastal community development."
     },
     {
-      "fact": "Amoebic Meningoencephalitis",
+      "fact": "SAMPADA Survey",
+      "category": "Reports/Indices",
+      "detail": "Conducted by the Indian Council of Medical Research (ICMR) using venous blood sampling to assess nutritional status and anaemia levels across India."
+    },
+    {
+      "fact": "Payment for Ecosystem Services (PES) Scheme",
+      "category": "Schemes",
+      "detail": "An initiative in Meghalaya rewarding landowners financially for maintaining dense forest cover to preserve biodiversity and soil quality."
+    },
+    {
+      "fact": "Hanaba Community",
       "category": "Terminology",
-      "detail": "A rare and lethal central nervous system infection caused by free-living amoebae like Naegleria fowleri, usually contracted through contaminated freshwater entering via nasal passages."
+      "detail": "A social group in Karnataka currently undergoing ethnographic evaluation for inclusion under the Nomadic and Semi-Nomadic Tribes category."
     },
     {
-      "fact": "Volatile Organic Compounds (VOCs)",
+      "fact": "TESS TNO-2",
       "category": "Terminology",
-      "detail": "Organic chemicals that have a high vapor pressure at room temperature, naturally emitted by plants for signaling and defence, but also originating from human industrial activities."
-    },
-    {
-      "fact": "Vallarta Mud Turtle",
-      "category": "Species",
-      "detail": "A critically endangered freshwater turtle species endemic to the Pacific coastal plain of Mexico, facing high risk from illegal wildlife trafficking."
+      "detail": "A candidate dwarf planet beyond Neptune identified by researchers using artificial intelligence to analyze archived astronomical data."
     }
   ],
   "quiz": [
     {
-      "question": "With reference to transboundary river management between India and Bangladesh, consider the following statements:\n1. The Ganges Water Sharing Treaty signed in 1996 has a validity period of 30 years.\n2. Water sharing under the treaty is measured at the Farakka Barrage during the lean season.\nWhich of the statements given above is/are correct?",
+      "question": "Regarding the 1996 Ganges Water Sharing Treaty between India and Bangladesh, consider the following statements:\n1. It was signed for a fixed duration of 30 years.\n2. The treaty governs water sharing measured at the Farakka Barrage during the lean dry season.\nWhich of the statements given above is/are correct?",
       "options": [
         "1 only",
         "2 only",
@@ -276,77 +256,92 @@
         "Neither 1 nor 2"
       ],
       "correctIndex": 2,
-      "explanation": "Both statements are correct. The 1996 Ganges Water Sharing Treaty between India and Bangladesh was enacted for 30 years and specifies water allocation rules measured at Farakka Barrage during the lean months of January to May."
+      "explanation": "Both statements are correct. The Ganges Water Treaty was signed in December 1996 for 30 years and regulates dry-season water allocation measured at Farakka."
     },
     {
-      "question": "Which of the following bodies is responsible for copied epigraphical records and publishing 'Epigraphia Indica' in India?",
+      "question": "Under the 103rd Constitutional Amendment Act, how is the Economically Weaker Sections (EWS) quota operationalized relative to existing reservations?",
       "options": [
-        "National Archives of India",
-        "Archaeological Survey of India (ASI)",
-        "Sahitya Akademi",
-        "Indian Council of Historical Research (ICHR)"
+        "It is carved out of the existing 27% OBC quota.",
+        "It is carved out of the 50% open/unreserved category.",
+        "It subsumes the Scheduled Castes and Scheduled Tribes quotas.",
+        "It reduces the overall reservation ceiling to below 40%."
       ],
       "correctIndex": 1,
-      "explanation": "The Epigraphy Branch of the Archaeological Survey of India (ASI) is tasked with copying, deciphering, and publishing ancient inscriptions, including publishing the prestigious journal 'Epigraphia Indica'."
+      "explanation": "The Supreme Court clarified that the 10% EWS quota is drawn exclusively from the 50% unreserved/general pool without altering SC, ST, or OBC quotas."
     },
     {
-      "question": "The 'Camel Hump' mountain range, recently in news regarding ecological concerns over tunnel construction, is situated in which state?",
+      "question": "The primary objective of the Sagarmala 2.0 programme approved by the Union Cabinet is:",
       "options": [
-        "Tamil Nadu",
-        "Karnataka",
-        "Kerala",
-        "Maharashtra"
-      ],
-      "correctIndex": 2,
-      "explanation": "The Camel Hump mountain range forms part of the ecologically fragile Western Ghats located in the Kozhikode-Wayanad region of Kerala."
-    },
-    {
-      "question": "In the context of central banking, what is the primary objective behind allowing commercial banks to issue General Purpose Bonds?",
-      "options": [
-        "To satisfy mandatory Cash Reserve Ratio (CRR) targets.",
-        "To provide long-term structural funding independent of short-term retail deposits.",
-        "To directly substitute foreign direct investments.",
-        "To reduce government fiscal deficits."
+        "Constructing high-speed passenger rail corridors in landlocked states.",
+        "Promoting port-led development, maritime connectivity, and coastal logistics.",
+        "Subsidy distribution for inland freshwater fish farming.",
+        "Setting up naval defense bases across overseas ports."
       ],
       "correctIndex": 1,
-      "explanation": "General Purpose Bonds allow banks to raise long-term capital from debt markets, helping balance long-term credit growth when retail deposit mobilization lags behind."
+      "explanation": "Sagarmala 2.0 focuses on port modernization, port-led industrialization, coastal shipping, and hinterland connectivity."
+    },
+    {
+      "question": "What is the key methodological difference between ICMR’s SAMPADA survey and NFHS-5 regarding anaemia assessment?",
+      "options": [
+        "SAMPADA uses self-reporting questionnaires instead of clinical testing.",
+        "SAMPADA uses venous blood sampling whereas NFHS primarily relies on capillary blood drops.",
+        "NFHS tests bone marrow samples while SAMPADA tests urine samples.",
+        "SAMPADA evaluates only geriatric populations."
+      ],
+      "correctIndex": 1,
+      "explanation": "ICMR's SAMPADA survey utilizes venous blood sampling, which yields different baseline measurements compared to capillary finger-prick tests used in NFHS."
     }
   ],
   "schemes": [
     {
-      "name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
-      "ministry": "Ministry of Petroleum and Natural Gas",
-      "beneficiaries": "Adult women belonging to Below Poverty Line (BPL) households across India",
-      "objective": "To provide clean cooking fuel (LPG connections) to rural and deprived households to replace traditional biomass and reduce indoor air pollution.",
-      "funding": "Central Sector Scheme funded entirely by the Government of India",
+      "name": "Sagarmala 2.0 Programme",
+      "ministry": "Ministry of Ports, Shipping and Waterways",
+      "beneficiaries": "Maritime sector, coastal communities, logistics and trade operators",
+      "objective": "To optimize logistics performance through port-led development, infrastructure enhancement, and coastal shipping expansion over a 10-year period.",
       "keyFeatures": [
-        "Financial support of ₹1,600 per connection for deposit-free LPG link",
-        "Targeted subsidy transferred directly to bank accounts under DBTL",
-        "Over 10.7 crore beneficiaries covered under the expanding clean fuel initiative"
+        "Ten-year implementation tenure (FY 2026-27 to FY 2035-36)",
+        "Outlay of ₹8,872.85 crore approved by the Union Cabinet",
+        "Focus on last-mile port connectivity, coastal community development, and port modernization"
       ],
-      "upscRelevance": "High relevance for GS II (Social Justice, Gender Empowerment) and GS III (Energy Access, Environmental Health)."
+      "funding": "Central sector outlay approved by Union Cabinet",
+      "upscRelevance": "High relevance for GS III Infrastructure (Ports) and economic growth."
+    },
+    {
+      "name": "Payment for Ecosystem Services (PES) Meghalaya",
+      "ministry": "Department of Environment and Forests, Government of Meghalaya",
+      "beneficiaries": "Local farmers, traditional forest managers, and village councils",
+      "objective": "To prevent deforestation and soil degradation by financially compensating landowners for maintaining existing forest cover.",
+      "keyFeatures": [
+        "Direct benefit transfers to community landowners",
+        "Encourages transition away from destructive jhum (slash-and-burn) practices",
+        "Protects local biodiversity hotspots in the Northeast"
+      ],
+      "funding": "State environmental conservation funds and climate adaptation grants",
+      "upscRelevance": "Useful case study for GS III Environment and sustainable development models."
     }
   ],
   "mainsEnrichment": [
     {
-      "topic": "Clean Energy Coverage",
+      "topic": "Rule of Law and Custodial Justice",
       "points": [
-        "LPG household connections in India have reached approximately 33.4 crore households, with over 10.7 crore supported under PM Ujjwala Yojana (Source: Ministry of Petroleum & Natural Gas data)."
+        "SC Justice Ujjal Bhuyan noted: 'Taking law into their own hands by state agencies is anti-rule of law, anti-judiciary, and anti-constitutional.' (Useful for GS II Judiciary/Police Reforms & GS IV Ethics)",
+        "Custodial violence undermines judicial process by bypassing trial procedures and eroding public trust in constitutional institutions."
       ]
     },
     {
-      "topic": "Environmental Conservation Case Study",
+      "topic": "Agricultural Demographics & Gender",
       "points": [
-        "Kerala's Orchid Rescue Initiative saved over 27,000 epiphytic orchids during road-widening projects, recording a high 71% survival rate as an effective low-cost model for compensatory bio-preservation."
+        "11th Agriculture Census preliminary data shows a rising share of female-operated landholdings, demonstrating progressive gender inclusion in agricultural asset ownership.",
+        "Highlights the need for gender-targeted farm credit, mechanization tailored for women farmers, and land title digitisation."
       ]
     }
   ],
   "whatToRemember": [
-    "Bangladesh seeks formal talks with India on renewing the 30-year 1996 Ganges Water Sharing Treaty prior to its expiration.",
-    "RBI hikes repo rate by 50 bps to 6% to combat inflation while maintaining a positive growth projection.",
-    "Indian Oil Corporation approves ₹16,649 crore for its first green ammonia and petrochemical expansion project.",
-    "Tamil Nadu initiates notification process for two new Asian Elephant corridors to reduce human-wildlife conflicts.",
-    "US launches audit into H-1B and PERM visa programs focusing on fraud prevention and local labor verification.",
-    "ASI Epigraphy wing copies 50 historical inscriptions at Tirumala temple, highlighting South Indian epigraphic heritage."
+    "11th Agriculture Census preliminary data shows increases in gross cropped area, irrigation coverage, and female land ownership.",
+    "Union Cabinet sanctioned ₹8,872.85 crore for Sagarmala 2.0 spanning FY 2026-27 to FY 2035-36.",
+    "Supreme Court affirmed that the 10% EWS quota must come out of the 50% open merit pool.",
+    "Justice Ujjal Bhuyan declared custodial violence and encounter killings to be unconstitutional and contrary to the rule of law.",
+    "Bangladesh requested a binding guarantee clause in negotiations for renewing the 1996 Ganges Water Sharing Treaty.",
+    "Methodological differences between ICMR's SAMPADA (venous blood) and NFHS-5 (capillary blood) alter national anaemia estimates."
   ]
 }
