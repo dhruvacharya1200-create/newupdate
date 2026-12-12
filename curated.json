@@ -1,273 +1,228 @@
 {
-  "date": "2026-12-11",
-  "updatedAt": "2026-12-11T19:59:05.663Z",
+  "date": "2026-12-12",
+  "updatedAt": "2026-12-12T18:47:01.879Z",
   "frontPage": [
     {
-      "headline": "India and United States Launch Energy Security Pact to Bolster Clean Energy and Supply Chains",
+      "headline": "President Grants Assent to 132nd Constitutional Amendment Bill Governing Delimitation and Women's Reservation",
       "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/india-us-launch-energy-security-pact-to-deepen-trade-investment/article71801130.ece"
-        },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-launch-energy-security-pact-from-oil-and-gas-to-nuclear-power-heres-what-the-deal-covers/articleshow/136639316.cms"
-        }
-      ],
-      "date": "2026-12-11",
-      "gsPaper": "GS II & III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Bilateral Relations & Energy Security",
-      "summary": "India and the United States have established a comprehensive energy security partnership aimed at expanding bilateral trade and investment across traditional oil, gas, nuclear power, and clean energy technologies. The pact focuses on supply chain diversification, technological innovation, and strengthening institutional cooperation.",
-      "whyItMatters": "Energy security and supply chain resilience are crucial components of GS II international relations and GS III infrastructure and energy security. Aspirants should note how bilateral partnerships enhance energy transition goals and strategic autonomy."
-    },
-    {
-      "headline": "Cyclone Kaani Hits Maldives in Rare Equatorial Storm Event Alongside Twin Cyclone Bertrand",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/maldives-hit-by-cyclone-for-first-time-in-150-years/article71802911.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/twin-tropical-cyclones-kaani-and-bertrand-form-rare-meteorological-event-near-equator/articleshow/136658296.cms"
-        }
-      ],
-      "date": "2026-12-11",
-      "gsPaper": "GS I & III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Physical Geography & Climate Change",
-      "summary": "Tropical Cyclone Kaani struck the Maldives archipelago, marking a rare cyclone event for the equatorial region in 150 years. The storm formed alongside twin cyclone Bertrand across the equator, prompting a national state of disaster and evacuations.",
-      "whyItMatters": "Directly relevant to GS I Physical Geography (cyclonogenesis near the equator) and GS III Environment & Disaster Management, highlighting changing climate dynamics and vulnerability of low-lying island states."
-    },
-    {
-      "headline": "India-Canada Bilateral Agreements Signed to Streamline Mobility, Customs, and Food Safety Standards",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/pm-nanrendra-modi-four-nation-tour-canada-mark-carney-czech-republic-prague-us-belgium-live-updates-december-11-2026/article71802979.ece"
+          "url": "https://timesofindia.indiatimes.com/india/president-gives-assent-to-delimitation-bills/articleshow/136679922.cms"
         },
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/opinion/op-ed/economic-realities-could-transform-india-canada-ties/article71805336.ece"
+          "url": "https://www.thehindu.com/news/national/telangana/political-mobilisation-by-southern-states-could-have-stopped-delimitation-exercise-yogendra-yadav/article71808128.ece"
         }
       ],
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Bilateral Relations",
-      "summary": "Ahead of high-level diplomatic visits, India and Canada executed several agreements targeting student mobility, skilled worker migration, mutual customs assistance, and food safety regulations. The accords seek to leverage economic complementarities despite ongoing political friction.",
-      "whyItMatters": "Important for GS II International Relations, demonstrating how economic ties, human mobility, and regulatory harmonisation act as stabilizing pillars in bilateral diplomacy."
+      "topic": "Constitutional Amendments & Electoral Reforms",
+      "summary": "President Droupadi Murmu has granted assent to the Constitution (132nd Amendment) Bill, finalizing the framework linking federal delimitation with the implementation of seats reserved for women in Parliament and State Assemblies. The law has reignited policy debates around federal representation and seat allocation among states based on population dynamics.",
+      "whyItMatters": "Delimitation directly affects federal balance, proportional representation, and North-South political equity under Articles 81 and 82 of the Constitution. Crucial for UPSC Mains questions on cooperative federalism and legislative electoral reforms."
     },
     {
-      "headline": "India Condemns Restriction of Transit Access for Landlocked Afghanistan at United Nations Security Council",
+      "headline": "Lapse of 1996 Ganga Water Treaty and Implications for India-Bangladesh Transboundary Hydrology",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/at-unsc-india-condemns-pakistan-weaponising-afghanistans-access-to-world-in-breach-of-international-standards/article71802796.ece"
+          "url": "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece"
         }
       ],
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
       "topic": "India & Its Neighbourhood",
-      "summary": "At the UNSC, India criticized the weaponisation and closure of overland trade transit corridors to landlocked Afghanistan by neighbouring Pakistan. India emphasized that Afghanistan's economic self-reliance requires international connectivity and the inclusion of Afghan women in economic life.",
-      "whyItMatters": "Directly impacts GS II topics concerning Neighbourhood First policy, international law on landlocked states' transit rights, and regional security dynamics."
+      "summary": "Following the 30-year term expiration of the landmark 1996 Ganga Water Treaty between India and Bangladesh, experts highlight that while natural downstream water flow to Bangladesh will continue, legal treaty commitments have lapsed. Negotiations on renewal or a revised bilateral water-sharing protocol are under watch amidst geopolitical shifts in Dhaka.",
+      "whyItMatters": "Transboundary river water management is a cornerstone of South Asian regional stability and India's 'Neighbourhood First' policy. Essential for GS II international relations and hydro-diplomacy analysis."
     },
     {
-      "headline": "India Records 4.3% Rise in Annual Road Fatalities in 2025; Speeding and Two-Wheelers Remain Top Factors",
+      "headline": "European Union Approves Alang-Sosiya Ship Recycling Yards Under Global Environmental Standards",
       "sources": [
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/road-deaths-rise-4-3-to-1-85-lakh-in-2025-spike-in-speeding-2-wheeler-related-fatalities/articleshow/136663219.cms"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/delhi-tops-50-cities-in-road-crashes-deaths-pedestrians-account-for-40-of-fatalities/articleshow/13662462.cms"
-        }
-      ],
-      "date": "2026-12-11",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Infrastructure & Public Health",
-      "summary": "Official statistics report 1,85,000 road fatalities in India during 2025, representing a 4.3% increase over the previous year. Speeding, two-wheeler crashes, and vulnerable road users like pedestrians accounted for a significant share of fatalities, with Delhi topping urban crash statistics.",
-      "whyItMatters": "Essential for GS III Infrastructure (Road Safety) and governance. Provides valuable quantitative data for Mains answers on urban planning, traffic enforcement, and public health impact."
-    },
-    {
-      "headline": "Karnataka Legislature Passes Revised Cattle Preservation Bill 2026 Overhauling Earlier Law",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/karnataka/assembly-passes-karnataka-protection-of-cow-and-preservation-of-cattle-bill-2026-replaces-law-that-had-draconian-provision/article71803232.ece"
+          "url": "https://timesofindia.indiatimes.com/india/european-union-backing-puts-alang-on-global-ship-recycling-map/articleshow/136681660.cms"
         }
       ],
       "date": "2026-12-12",
-      "gsPaper": "GS II",
-      "relevance": "Mains",
-      "importance": "Medium",
-      "topic": "State Legislation & Directive Principles",
-      "summary": "The Karnataka Legislative Assembly enacted the Protection of Cow and Preservation of Cattle Bill, 2026, replacing earlier legislation. While continuing the ban on slaughtering cows and calves, the updated law permits farmers to trade bulls, bullocks, and buffaloes over 13 years of age.",
-      "whyItMatters": "Illustrates the legal balance between Article 48 of Directive Principles of State Policy (organization of agriculture and animal husbandry) and economic livelihoods of agrarian communities."
-    }
-  ],
-  "gs1": [
-    {
-      "headline": "WWF Highlights Fragile Mountain Ecosystems and Species on International Mountain Day",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/wwf-spotlights-19-lesser-known-himalayan-species-in-three-countries/article71803899.ece"
-        },
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/call-for-ecologically-sensitive-development-to-protect-mountain-ecosystems/article71803987.ece"
-        }
-      ],
-      "date": "2026-12-11",
       "gsPaper": "GS I & III",
       "relevance": "Both",
-      "importance": "Medium",
-      "topic": "Geographical Features & Eco-sensitive Zones",
-      "summary": "Conservation scientists warned that commercial tourism and rapid infrastructure expansion are threatening fragile Himalayan and mountain ecosystems. Concurrently, WWF launched an initiative spotlighting 19 lesser-known Himalayan species across India, Nepal, and Bhutan, beginning with the Pallas's cat.",
-      "whyItMatters": "Fits GS I Geography (mountain ecosystems and biodiversity geographical distribution) and GS III Environment protection."
-    }
-  ],
-  "gs2": [
-    {
-      "headline": "Debate Over Electoral Federalism and the Decentralisation of the Election Commission of India",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/opinion/lead/decentralising-the-eci-a-case-for-electoral-federalism/article71805304.ece"
-        }
-      ],
-      "date": "2026-12-12",
-      "gsPaper": "GS II",
-      "relevance": "Mains",
       "importance": "High",
-      "topic": "Electoral Reform & Constitutional Bodies",
-      "summary": "Constitutional experts advocate for decentralising electoral administration to strengthen State Election Commissions and enforce electoral federalism. Proponents argue that empowering state-level authorities improves local transparency, institutional accountability, and operational efficiency.",
-      "whyItMatters": "Crucial for GS II polity questions on constitutional bodies (ECI under Art 324 vs SEC under Art 243K/243ZA), federal structure, and electoral administration reforms."
+      "topic": "Environmental Governance & Industrial Economy",
+      "summary": "EU member states have approved the inclusion of key ship-breaking facilities at Alang-Sosiya in Gujarat under the official European List of Ship Recycling Facilities. This endorsement validates compliance with the Hong Kong International Convention for Safe and Environmentally Sound Recycling of Ships.",
+      "whyItMatters": "Alang handles over 30% of global ship dismantling. EU approval boosts green industrial transit, circular economy practices, and international trade compliance for India's maritime sector."
     },
     {
-      "headline": "Supreme Court Expresses Concern Over Hostile Witnesses Impacting Criminal Justice Delivery",
+      "headline": "India and European Union Prepare to Conclude Comprehensive Free Trade Agreement",
       "sources": [
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/cbi-either-cooked-up-sohrab-case-or-failed-to-protect-witnesses-supreme-court/articleshow/136666504.cms"
+          "url": "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-von-der-leyen-confirms-signing-mother-of-all-deals-next-week-with-pm-modi/articleshow/136673496.cms"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/opinion/op-ed/industry-must-capitalise-on-the-fta-momentum/article71801048.ece"
+        }
+      ],
+      "date": "2026-12-12",
+      "gsPaper": "GS II & III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Bilateral Trade & International Organizations",
+      "summary": "India and the European Union are set to finalize a landmark Free Trade Agreement (FTA) designed to lower or eliminate tariffs on nearly 90% of traded goods and expand market access in services and investment sectors. The agreement aims to diversify supply chains and boost export competitiveness.",
+      "whyItMatters": "FTAs with key economic blocs are vital for achieving India's export targets, addressing non-tariff barriers, and balancing global economic integration with domestic industrial protection."
+    },
+    {
+      "headline": "Centre Removes Quantitative Restrictions on Duty-Free Raw Sugar Imports Until July 2027",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/government-allows-duty-free-raw-sugar-imports-without-volume-cap-until-july-2027/article71808843.ece"
+        }
+      ],
+      "date": "2026-12-12",
+      "gsPaper": "GS III",
+      "relevance": "Prelims",
+      "importance": "Medium",
+      "topic": "Agricultural Economics & Supply Chain",
+      "summary": "The Central Government has extended duty-free raw sugar imports without any capping limit until July 2027, transitioning from the earlier restricted Tariff Rate Quota (TRQ) regime. The measure aims to stabilize domestic retail prices and support domestic refining capacity.",
+      "whyItMatters": "Exemplifies trade policy interventions to curb food inflation and balance consumer interests against sugar mill economics."
+    },
+    {
+      "headline": "Ministry of Health Heightens Nipah Virus Surveillance and Outbreak Management Protocols",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/haryana/all-19-samples-from-haryanas-sirsa-test-negative-for-nipah-virus-official/article71807160.ece"
+        }
+      ],
+      "date": "2026-12-12",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "Medium",
+      "topic": "Public Health & Zoonotic Diseases",
+      "summary": "The Union Health Ministry has deployed national outbreak response teams to monitor confirmed Nipah virus cases in Telangana, while interstate surveillance helped rule out transmission in suspected cases in Haryana. Standard Operating Procedures for contact tracing and bat-to-human spillover prevention have been reactivated.",
+      "whyItMatters": "Nipah is a high-fatality Biosafety Level 4 (BSL-4) zoonotic pathogen, highlighting India's epidemic preparedness and One Health strategy priorities."
+    }
+  ],
+  "gs1": [],
+  "gs2": [
+    {
+      "headline": "National Lok Adalats Resolve Over 2.5 Lakh Disputes, Highlighting Alternative Dispute Resolution Mechanism",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/253933-cases-settled-in-national-lok-adalat-conducted-across-ap/article71808406.ece"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/five-decades-of-litigation-over-land-compensation-ends-at-guntur-lok-adalat/article71807877.ece"
         }
       ],
       "date": "2026-12-12",
       "gsPaper": "GS II",
-      "relevance": "Mains",
+      "relevance": "Both",
       "importance": "Medium",
-      "topic": "Judiciary & Criminal Justice System",
-      "summary": "The Supreme Court observed that witness retraction and hostile testimony reflect systemic deficiencies in witness protection mechanisms, damaging public confidence in investigative agencies and the criminal trial system.",
-      "whyItMatters": "Directly applicable to GS II Police Reforms and Judicial System issues, specifically the implementation of the Witness Protection Scheme, 2018."
+      "topic": "Judiciary & Statutory Bodies",
+      "summary": "The nationwide National Lok Adalat drive successfully settled over 2.53 lakh pending court cases in Andhra Pradesh alone, including a 52-year-old land acquisition compensation dispute involving 51 farmers in Guntur. Statutory Lok Adalats operate under the Legal Services Authorities Act, 1987.",
+      "whyItMatters": "Demonstrates the effectiveness of Statutory ADR mechanisms in reducing pendency in Indian courts and providing speedy, final justice without further right to appeal."
     }
   ],
   "gs3": [
     {
-      "headline": "Indigenous Gene Therapy BIRSA 101 Offers Hope Amid Gaps in Sickle Cell Anemia Treatment",
+      "headline": "IISc Study Uncovers Specific Genetic Mutation Triggering High-Pathogenicity Spread of H5N1 Avian Flu",
       "sources": [
         {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/health/even-as-gene-therapy-promises-hope-indias-sickle-cell-patients-face-testing-treatment-gaps/article71772831.ece"
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/science/iisc-study-identifies-molecular-change-linked-to-spread-of-h5n1-bird-flu/article718655362.cms"
         }
       ],
       "date": "2026-12-11",
       "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Biotechnology & Public Health",
-      "summary": "India's development of BIRSA 101, an indigenous gene therapy candidate for sickle cell anemia, marks a significant technological advancement. However, healthcare experts highlight persistent challenges in diagnostic screening coverage and equitable treatment access across tribal belts.",
-      "whyItMatters": "Relevant to GS III S&T (indigenous tech and biotechnology) and National Sickle Cell Anemia Elimination Mission 2047 goals."
+      "relevance": "Prelims",
+      "importance": "Medium",
+      "topic": "Science & Technology - Biotechnology",
+      "summary": "Researchers at the Indian Institute of Science (IISc) have pinpointed a critical structural molecular alteration in the H5N1 avian influenza virus that enhances its binding affinity to mammalian cell receptors, explaining its expanding host species range.",
+      "whyItMatters": "Understanding viral mutation dynamics is essential for developing targeted pan-influenza vaccines and biosurveillance frameworks under public health S&T."
     },
     {
-      "headline": "China's Tianwen-2 Mission Successfully Collects Samples from Quasi-Moon Kamoʻoalewa",
+      "headline": "Road Ministry Report Highlights Decline in Car Passenger Fatalities alongside Surge in Vulnerable Road User Vulnerability",
       "sources": [
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/science/space/a-chinese-spacecraft-has-collected-samples-from-an-asteroid-that-follows-earth-around-the-sun-scientists-hope-the-mysterious-quasi-moon-could-reveal-whether-it-is-a-lost-piece-of-our-moon/articleshow/136596520.cms"
+          "url": "https://timesofindia.indiatimes.com/india/car-deaths-decline-for-first-time-biker-and-pedestrian-fatalities-rise-to-68-of-total-fatalities/articleshow/136687407.cms"
         }
       ],
-      "date": "2026-12-10",
+      "date": "2026-12-12",
       "gsPaper": "GS III",
-      "relevance": "Prelims",
+      "relevance": "Mains",
       "importance": "Medium",
-      "topic": "Space Technology",
-      "summary": "China's Tianwen-2 deep space probe successfully extracted samples from asteroid Kamoʻoalewa, an Earth quasi-satellite. Spectroscopic data suggests the near-Earth object may be a fragment ejected from the Moon following an ancient impact.",
-      "whyItMatters": "Important for Prelims S&T regarding international space missions, quasi-satellites, and solar system origin research."
-    },
+      "topic": "Infrastructure & Public Safety",
+      "summary": "Recent national road accident data reveals that while deaths among car occupants decreased for the first time, combined pedestrian and two-wheeler fatalities increased, accounting for 68% of total road traffic deaths in India.",
+      "whyItMatters": "Highlights urban planning flaws and the need to prioritize non-motorized transport (NMT) infrastructure, pedestrian safety, and strict helmet/speed enforcement under the Motor Vehicles Amendment Act."
+    }
+  ],
+  "gs4": [
     {
-      "headline": "Stagnant Real Wage Growth Demands Targeted Policy Interventions, Say Economists",
+      "headline": "Chief Justice of India Cautions Young Jurists Against Chasing Social Media Popularity Over Professional Integrity",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/the-problem-of-stagnant-real-wages/article71792955.ece"
+          "url": "https://www.thehindu.com/news/national/social-media-visibility-should-not-become-career-ambition-says-cji-surya-kant/article71807452.ece"
         }
       ],
-      "date": "2026-12-10",
-      "gsPaper": "GS III",
+      "date": "2026-12-12",
+      "gsPaper": "GS IV",
       "relevance": "Mains",
-      "importance": "High",
-      "topic": "Indian Economy & Employment",
-      "summary": "Economic analysis reveals that despite steady overall GDP growth, real wage growth across rural and informal sectors remains subdued. Policy recommendations emphasize expanding public employment guarantee schemes, revising statutory minimum wages, and investing in human capital.",
-      "whyItMatters": "Key analytical topic for GS III Inclusive Growth, employment patterns, and income distribution challenges in post-pandemic recovery."
+      "importance": "Medium",
+      "topic": "Ethics & Human Interface",
+      "summary": "Delivering a university convocation address, CJI Surya Kant warned law graduates and public servants against prioritizing online visibility and sensationalism over institutional ethics, professional competence, and quiet judicial rigor.",
+      "whyItMatters": "Provides a useful contemporary illustration for GS IV essays on professional ethics, duty versus public recognition, and the impact of digital media on public institutional integrity."
     }
   ],
-  "gs4": [],
   "prelimsRadar": [
     {
-      "fact": "Kamoʻoalewa is an Earth quasi-satellite (quasi-moon) believed to be an ancient lunar impact fragment.",
-      "category": "Terminology",
-      "detail": "Targeted by China's Tianwen-2 mission for sample collection."
-    },
-    {
-      "fact": "Pallas's cat (Otocolobus manul) is a small wild cat native to the high-altitude steppes and mountains of Central Asia.",
+      "fact": "Eskimo Curlew (Numenius borealis) declared officially extinct",
       "category": "Species",
-      "detail": "Spotlighted by WWF on International Mountain Day as a key mountain predator."
+      "detail": "Canadian wildlife conservation agencies officially declared the Eskimo Curlew extinct; the migratory shorebird once flew in massive flocks across North and South America but was last confirmed seen in 1963."
     },
     {
-      "fact": "Apollonia is an ancient Greek and Roman port city located on the Mediterranean coast of Libya.",
+      "fact": "Alang-Sosiya Ship Recycling Yard",
       "category": "Places",
-      "detail": "Recent coastal storm surges revealed a buried white marble artifact in its historic sea wall."
+      "detail": "Located in Bhavnagar district, Gujarat, on the Gulf of Khambhat. It is the world's largest graveyard of ships, recently approved by the EU for green recycling compliance."
     },
     {
-      "fact": "Nangur spiny skink (Nangura spinosa) is a critically endangered reptile species endemic to Queensland, Australia.",
-      "category": "Species",
-      "detail": "Subject of a major conservation effort involving captive breeding and wild reintroduction."
-    },
-    {
-      "fact": "BIRSA 101 is an indigenous gene therapy candidate developed in India.",
+      "fact": "Marja' (Marja-i-Taqlid)",
       "category": "Terminology",
-      "detail": "Aims to provide a curative treatment for Sickle Cell Disease."
+      "detail": "In Shia Islam, a 'Marja' is the highest level of legal authority and religious jurisprudence (Grand Ayatollah) whose rulings followers adhere to in practice."
     },
     {
-      "fact": "ICRISAT (International Crops Research Institute for the Semi-Arid Tropics) is headquartered in Patancheru, Telangana.",
+      "fact": "Twin Tropical Cyclones (Kaani and Bertrand)",
+      "category": "Terminology",
+      "detail": "A rare meteorological event occurring near the equator where twin tropical storms form simultaneously on opposite sides of the equator due to equatorial Rossby wave interactions."
+    },
+    {
+      "fact": "Project Obscurus",
       "category": "Organizations",
-      "detail": "Urged integrated agricultural policy reforms to meet the 2030 global food system targets."
+      "detail": "A specialized wildlife conservation program led by the US Fish and Wildlife Service dedicated to captive breeding and rewilding of the endangered New Mexico Ridge-nosed Rattlesnake."
     }
   ],
   "quiz": [
     {
-      "question": "Which of the following statements regarding 'Quasi-satellites' (Quasi-moons) is correct?",
+      "question": "Regarding Lok Adalats in India, which of the following statements is/are correct?\n1. Lok Adalats have statutory status under the Legal Services Authorities Act, 1987.\n2. An award made by a Lok Adalat is deemed to be a decree of a civil court and is final and binding on all parties.\n3. An appeal against an award of a Lok Adalat lies before the High Court.",
       "options": [
-        "A. They are celestial bodies that orbit planets in permanent circular trajectories outside the Hill sphere.",
-        "B. They orbit the Sun in a 1:1 orbital resonance with a planet, remaining close to the planet over extended periods.",
-        "C. They are artificial satellites positioned at Lagrange point L2.",
-        "D. They are comets captured permanently by a planet's gravity."
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 only",
+        "1, 2 and 3"
       ],
-      "correctIndex": 1,
-      "explanation": "Quasi-satellites orbit the Sun in a 1:1 orbital resonance with a host planet, giving the appearance of orbiting the planet when observed from its frame of reference, such as asteroid Kamoʻoalewa near Earth."
+      "correctIndex": 0,
+      "explanation": "Statements 1 and 2 are correct. Statement 3 is incorrect because no appeal lies against an award of a Lok Adalat before any court of law; it is final and binding."
     },
     {
-      "question": "Regarding Sickle Cell Disease (SCD), consider the following statements:\n1. It is an inherited blood disorder caused by a genetic mutation affecting hemoglobin synthesis.\n2. India has launched the National Sickle Cell Anemia Elimination Mission targeting complete elimination by 2047.\nWhich of the statements given above is/are correct?",
+      "question": "Consider the following statements regarding the Ganga Water Treaty of 1996:\n1. It was signed between India and Bangladesh for sharing the waters of the River Ganga at Farakka.\n2. The treaty was concluded for an initial period of 30 years.\nSelect the correct answer using the code given below:",
       "options": [
         "1 only",
         "2 only",
@@ -275,68 +230,55 @@
         "Neither 1 nor 2"
       ],
       "correctIndex": 2,
-      "explanation": "Both statements are correct. Sickle cell disease is a genetic blood disorder, and India's national mission aims to eliminate the disease by 2047."
+      "explanation": "Both statements are correct. Signed in December 1996 for 30 years, the bilateral treaty governs lean-season water allocation measured at the Farakka Barrage."
     },
     {
-      "question": "The international research institute ICRISAT primarily focuses on agricultural development in which type of ecosystem?",
+      "question": "The Hong Kong International Convention, often in news regarding global maritime infrastructure, relates to:",
       "options": [
-        "A. Alpine mountain regions",
-        "B. Coastal and mangrove wetlands",
-        "C. Semi-arid tropical environments",
-        "D. Tropical rainforest zones"
+        "Prevention of maritime piracy in the High Seas",
+        "Safe and Environmentally Sound Recycling of Ships",
+        "Regulation of Deep-Sea Mining in International Waters",
+        "Harmonization of International Port Customs Duties"
       ],
-      "correctIndex": 2,
-      "explanation": "ICRISAT stands for the International Crops Research Institute for the Semi-Arid Tropics, conducting research for dryland farming systems."
-    },
-    {
-      "question": "Under Article 48 of the Constitution of India, the State is directed to:",
-      "options": [
-        "A. Organize agriculture and animal husbandry on modern and scientific lines.",
-        "B. Protect and improve the environment and safeguard forests.",
-        "C. Promote educational and economic interests of Scheduled Castes.",
-        "D. Separate the judiciary from the executive in public services."
-      ],
-      "correctIndex": 0,
-      "explanation": "Article 48 of the DPSP instructs the State to organize agriculture and animal husbandry on modern and scientific lines and prohibit the slaughter of cows, calves, and other milch and draught cattle."
+      "correctIndex": 1,
+      "explanation": "The Hong Kong Convention, adopted under the IMO, lays down international standards for safe and environmentally sound ship recycling."
     }
   ],
   "schemes": [
     {
-      "name": "Samajik Sahayak AI Chatbot Initiative",
-      "ministry": "Ministry of Social Justice and Empowerment",
-      "beneficiaries": "Citizens seeking information and access to central welfare and social security schemes",
-      "objective": "Leverage artificial intelligence to simplify citizen access, query resolution, and application procedures for government welfare programmes.",
+      "name": "Tariff Rate Quota (TRQ) Scheme for Raw Sugar",
+      "ministry": "Ministry of Commerce and Industry / Directorate General of Foreign Trade (DGFT)",
+      "beneficiaries": "Domestic sugar refiners, food processing industries, and consumers",
+      "objective": "Allows imports of specified quantities of raw sugar at reduced or zero customs duty rates to maintain price stability in domestic markets.",
       "keyFeatures": [
-        "Multilingual conversational assistance for scheme eligibility",
-        "Direct integration with central digital social welfare portals"
+        "Provides duty exemptions for quantitative quotas set by government notification.",
+        "Temporarily relaxed until July 2027 by removing volume caps to address domestic supply fluctuations."
       ],
       "funding": "Not specified in source coverage",
-      "upscRelevance": "Relevant to GS II e-Governance, application of AI in public service delivery, and welfare administration."
+      "upscRelevance": "Relevant for GS III topics on trade policy, tariff barriers, and agricultural market management."
     }
   ],
   "mainsEnrichment": [
     {
-      "topic": "Road Infrastructure & Public Safety",
+      "topic": "Road Safety Infrastructure and Public Health",
       "points": [
-        "Data Point: India recorded 1,85,000 road traffic fatalities in 2025, averaging over 506 deaths per day, representing a 4.3% annual increase.",
-        "Data Point: Vulnerable road users, including two-wheeler riders and pedestrians (accounting for ~40% in major urban centers like Delhi), constitute the vast majority of casualties.",
-        "Policy Angle: Highlights the urgent need for adopting the Safe System Approach, strict speed enforcement, and pedestrian-centric urban road engineering."
+        "Data point: Vulnerable road users (pedestrians and two-wheeler riders) account for 68% of total road traffic fatalities in India, even as occupant deaths inside passenger cars decreased.",
+        "Policy takeaway: High-speed corridor planning must integrate physical segregation for non-motorized transport (NMT) and dedicated pedestrian crossings rather than focusing solely on vehicular throughput."
       ]
     },
     {
-      "topic": "Inclusive Economic Growth & Wage Dynamics",
+      "topic": "Alternative Dispute Resolution (ADR)",
       "points": [
-        "Analytical Point: Stagnation of real wages alongside positive macroeconomic GDP growth underscores a divergence between capital returns and labor compensation.",
-        "Recommendation: Strengthening public work schemes (MGNREGA), periodically adjusting minimum wage thresholds to inflation, and promoting high-productivity rural non-farm jobs are vital for wage recovery."
+        "Case Study: The resolution of a 52-year-old land acquisition compensation dispute involving 51 farmers at the Guntur National Lok Adalat demonstrates how ADR eliminates multi-generational litigation fatigue and reduces judicial pendency."
       ]
     }
   ],
   "whatToRemember": [
-    "India and the US launched a major Energy Security Pact focusing on oil, natural gas, nuclear power, and clean technology supply chains.",
-    "Tropical Cyclone Kaani hit the Maldives, marking a historic 150-year event for equatorial cyclone strikes.",
-    "India registered 1,85,000 road fatalities in 2025 (4.3% increase), emphasizing major gaps in road safety enforcement.",
-    "At the UNSC, India raised concerns over Pakistan weaponising transit corridor access for landlocked Afghanistan.",
-    "India is advancing indigenous gene therapy (BIRSA 101) for Sickle Cell Disease while working to bridge diagnostic screening gaps.",
-    "China's Tianwen-2 mission successfully retrieved samples from near-Earth quasi-satellite Kamoʻoalewa."
+    "President Droupadi Murmu assented to the Constitution (132nd Amendment) Bill, linking delimitation to women's legislative quotas.",
+    "The 30-year term of the 1996 India-Bangladesh Ganga Water Treaty has lapsed, opening diplomatic discussion on future water sharing.",
+    "EU officially included Gujarat's Alang-Sosiya ship recycling yards under its approved green recycling compliance framework.",
+    "India and the European Union are finalizing a comprehensive Free Trade Agreement covering 90% of traded goods.",
+    "Government removed quantitative limits on duty-free raw sugar imports through July 2027.",
+    "Pedestrians and two-wheeler riders now account for 68% of all road accident deaths in India."
   ]
 }
