@@ -1,309 +1,286 @@
 {
-  "date": "2026-12-13",
-  "updatedAt": "2026-12-13T18:17:00.493Z",
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-15T23:41:32.254Z",
   "frontPage": [
     {
-      "headline": "India and Canada Finalize Comprehensive Economic Partnership Agreement",
+      "headline": "India and United States Substantially Conclude Negotiations on Interim Bilateral Trade Agreement",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece"
+          "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/trade-deal-with-canada-how-will-india-benefit-from-free-trade-agreement-explained/articleshow/136701222.cms"
+          "url": "https://timesofindia.indiatimes.com/india/17-us-tariff-likely-in-interim-trade-pact-no-duty-on-1850-products/articleshow/136772199.cms"
         }
       ],
-      "date": "2026-12-13",
-      "gsPaper": "GS II",
+      "date": "2026-12-16",
+      "gsPaper": "GS II & III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Bilateral Agreements & International Relations",
-      "summary": "India and Canada have announced a new bilateral trade deal alongside agreements to tackle transnational crime and streamline mobility for students and skilled professionals. The pact aims to grant duty-free access for key Indian exports including textiles and auto components.",
-      "whyItMatters": "Restoring bilateral ties with Canada marks a strategic pivot to enhance economic integration, diversify trade, and secure counter-terrorism cooperation under GS II international relations."
+      "topic": "Bilateral Trade & Bilateral Agreements",
+      "summary": "India and the United States have announced the substantial conclusion of an interim trade agreement aimed at boosting bilateral commerce toward $500 billion by 2030. The agreement establishes duty-free access for around 1,850 Indian product lines while protecting sensitive Indian agricultural and dairy sectors from concessions.",
+      "whyItMatters": "Crucial for GS-II (India-US Relations) and GS-III (Indian Economy & Foreign Trade). It reflects India's strategic balancing act in international trade negotiations by securing market access for textiles and pharmaceuticals while protecting domestic food security."
     },
     {
-      "headline": "High-Powered Committee Calls for Demand-Management to Save Fragile Aravalli Range",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/fragile-aravallis-cannot-be-prey-to-luxury-real-estate-development-says-hpc-report/article71811513.ece"
-        }
-      ],
-      "date": "2026-12-13",
-      "gsPaper": "GS I & III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Environmental Conservation & Geographical Degradation",
-      "summary": "A High-Powered Committee report recommended strict limits on luxury real estate expansion and intensive mining in the Aravallis. It advocated a state-led demand-management strategy to curb excessive extraction of granite and marble to prevent further ecological damage.",
-      "whyItMatters": "The Aravalli range acts as a critical ecological barrier against desertification in North India. This report directly aligns with GS I physical geography and GS III environmental conservation topics."
-    },
-    {
-      "headline": "India and European Union Set to Sign Free Trade Agreement",
+      "headline": "Supreme Court Exercises Inherent Powers to Expunge High Court Remarks and Clarifies Constitutional Limits on Delimitation",
       "sources": [
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-von-der-leyen-confirms-signing-mother-of-all-deals-next-week-with-pm-modi/articleshow/136673496.cms"
-        }
-      ],
-      "date": "2026-12-12",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Bilateral & Regional Groupings",
-      "summary": "European Commission President Ursula von der Leyen confirmed that the India-EU Free Trade Agreement is expected to be signed during the upcoming summit in Brussels. The pact aims to reduce tariffs on approximately 90% of goods and expand access for services.",
-      "whyItMatters": "The India-EU FTA is a major trade agreement that enhances market access for Indian service providers and goods while cementing geopolitical ties with key European nations."
-    },
-    {
-      "headline": "Indian Air Force Inducts Privately Overhauled AN-32 Aircraft Under Indigenous MRO Push",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/iaf-receives-an-32-transport-aircraft-overhauled-by-kanpur-based-firm-in-presence-of-rajnath-singh/article71811484.ece"
-        }
-      ],
-      "date": "2026-12-13",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Indigenisation of Technology & Defence",
-      "summary": "The Indian Air Force received an AN-32 transport aircraft overhauled by a Kanpur-based private firm. This handover signifies a strategic step toward expanding domestic Maintenance, Repair, and Overhaul (MRO) capabilities within the domestic defence sector.",
-      "whyItMatters": "Promoting domestic private MRO capabilities reduces reliance on foreign OEMs for military upkeep, advancing self-reliance (Atmanirbharata) in defence manufacturing under GS III."
-    },
-    {
-      "headline": "Agricultural Scientists Develop Heat-Resilient Wheat Varieties for Central and Peninsular India",
-      "sources": [
+          "url": "https://timesofindia.indiatimes.com/india/sc-to-use-extraordinary-powers-to-expunge-hc-remark-on-christianity/articleshow/136773734.cms"
+        },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/four-new-wheat-varieties-offer-hope-against-rising-temperatures-water-stress-in-central-and-peninsular-india/articleshow/136705265.cms"
+          "url": "https://timesofindia.indiatimes.com/india/will-hear-delimitation-plea-but-were-not-parliament-3rd-arm-supreme-court/articleshow/136771578.cms"
         }
       ],
-      "date": "2026-12-13",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Agriculture & Climate Resilience",
-      "summary": "Agricultural researchers have introduced four new wheat varieties engineered to withstand terminal heat stress and water scarcity. These varieties are tailored to maintain yield stability across warmer farming zones in Peninsular and Central India.",
-      "whyItMatters": "Climate change poses severe risks to crop yields and food security. Developing bio-fortified and climate-resilient crop varieties is crucial for sustainable agriculture and farmer adaptation."
-    },
-    {
-      "headline": "West Bengal Begins Public Consultations on Draft Uniform Civil Code Framework",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-seeks-public-opinion-on-uniform-civil-code-implementation/article71811414.ece"
-        }
-      ],
-      "date": "2026-12-13",
+      "date": "2026-12-16",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Indian Constitution & Personal Laws",
-      "summary": "A committee led by Justice (Retd.) Ranjana Prakash Desai has invited public feedback regarding the implementation of a Uniform Civil Code (UCC). The draft framework aims to standardise personal laws governing marriage, divorce, and inheritance across communities.",
-      "whyItMatters": "Article 44 of the Directive Principles of State Policy (DPSP) advocates for a Uniform Civil Code. Legal developments at the state level spark key constitutional and societal debates for GS II Polity."
-    }
-  ],
-  "gs1": [
+      "topic": "Judiciary & Separation of Powers",
+      "summary": "The Supreme Court indicated it would invoke extraordinary powers to expunge adverse judicial observations made by a High Court regarding Christianity. Separately, while agreeing to hear petitions related to electoral delimitation, the apex court emphasized that judiciary cannot function as a third chamber of Parliament.",
+      "whyItMatters": "Directly impacts GS-II topics including Judicial Discretion, Separation of Powers, Article 142 powers, and secular principles in judicial writing."
+    },
     {
-      "headline": "Karnatak Fossil Discovery Uncovers Prehistoric Turtle Belonging to Extinct Lineage",
+      "headline": "Fatal Coal Mine Explosion in Asansol Highlights Mine Safety Gaps and Regulatory Enforcement Issues",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/turtle-fossil-found-in-karnataka-is-from-before-india-was-part-of-asia/article71810417.ece"
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-workers-union-claims-it-warned-of-grave-danger-days-before-accident/article71817854.ece"
         }
       ],
-      "date": "2026-12-13",
-      "gsPaper": "GS I",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "Paleontology & Continental Drift",
-      "summary": "Paleontologists have identified a fossilised turtle skull in Karnataka dating back to the period before the Indian tectonic plate collided with Asia. The specimen has been identified as a member of the extinct Kurmademydini group.",
-      "whyItMatters": "Fossil records provide empirical evidence for continental drift theory, Gondwanaland breakup, and historical biogeography in South Asia."
+      "date": "2026-12-16",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Disaster Management & Industrial Safety",
+      "summary": "A major underground explosion at a coal colliery in Asansol, West Bengal, resulted in multiple fatalities and trapped miners, triggering joint rescue operations by emergency teams and the Army. Trade unions alleged that safety warnings were ignored prior to the disaster, leading to police filing charges under the Bharatiya Nyaya Sanhita.",
+      "whyItMatters": "Relevant for GS-III Disaster Management and Industrial Safety protocols, bringing focus to safety compliance, worker protections, and statutory oversight in underground mining operations."
+    },
+    {
+      "headline": "Supreme Court Orders Immediate Closure of 198 Tanneries Polluting the Palar River",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/sc-slams-tamil-nadu-pollution-board-orders-immediate-closure-of-198-tanneries-polluting-palar-river/article71813836.ece"
+        }
+      ],
+      "date": "2026-12-16",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Environmental Pollution & Judicial Activism",
+      "summary": "The Supreme Court ordered the immediate shutdown of 198 tannery units discharging industrial effluents into the Palar River, severely reprimanding the State Pollution Control Board for failing its statutory and constitutional duties. The court reiterated that industrial growth cannot be permitted at the cost of environmental degradation and public health.",
+      "whyItMatters": "Directly links to GS-III (Environmental Pollution and Regulation) and GS-II (Role of Statutory Bodies). Highlights the enforcement of the Public Trust Doctrine and Polluter Pays Principle."
+    },
+    {
+      "headline": "November Retail Inflation Reaches 25-Month High of 6.2%, Exceeding RBI Upper Tolerance Limit",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/opinion/editorial/mend-the-farm-on-novembers-retail-inflation/article71818530.ece"
+        }
+      ],
+      "date": "2026-12-16",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Indian Economy & Inflation Management",
+      "summary": "India's Consumer Price Index (CPI) retail inflation climbed to 6.2% in November 2026, driven primarily by persistent food prices. The rise crosses the Reserve Bank of India's statutory upper tolerance band of 6%, complicating monetary policy decisions.",
+      "whyItMatters": "Key GS-III topic on Monetary Policy, Inflation Dynamics, and the Macroeconomic Framework governed by the RBI's Flexible Inflation Targeting (FIT) regime."
     }
   ],
+  "gs1": [],
   "gs2": [
     {
-      "headline": "Sri Lankan President Anura Kumara Dissanayake Invited as Chief Guest for Republic Day 2027",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/sri-lankan-president-dissanayake-to-be-chief-guest-at-republic-day-2027/article71809997.ece"
-        }
-      ],
-      "date": "2026-12-13",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "Medium",
-      "topic": "India and its Neighbourhood",
-      "summary": "Sri Lankan President Anura Kumara Dissanayake has accepted the invitation to be the Chief Guest for India's Republic Day celebrations in January 2027. This invitation underscores India's 'Neighbourhood First' diplomatic stance.",
-      "whyItMatters": "Diplomatic invitations for Republic Day highlight strategic priorities in foreign policy, reinforcing maritime security cooperation in the Indian Ocean Region."
-    },
-    {
-      "headline": "High Court Upholds Cancellation of Property Gift Deeds Over Failure to Maintain Senior Citizen",
+      "headline": "Study Highlights Operational Vacancies in State Human Rights Commissions Across India",
       "sources": [
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/63-year-old-widowed-mother-gifts-apartments-to-3-daughters-but-alleges-they-failed-to-care-for-her-karnataka-high-court-upholds-cancellation-of-all-3-gift-deeds-ruling-that-her-rs-40000-monthly-pension-does-not-absolve-children-of-their-duty-to-maintain-her/articleshow/136687325.cms"
+          "url": "https://timesofindia.indiatimes.com/india/only-10-state-human-rights-bodies-functioned-as-full-three-member-commissions-in-2025-26-no-woman-chief-in-five-years-says-study/articleshow/136770636.cms"
         }
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-16",
       "gsPaper": "GS II",
       "relevance": "Mains",
       "importance": "Medium",
-      "topic": "Social Justice & Senior Citizen Rights",
-      "summary": "The Karnataka High Court affirmed the nullification of property gift deeds executed by a senior citizen after her children failed to provide basic care. The court held that an elderly parent's personal pension earnings do not eliminate a child's legal obligation under welfare laws.",
-      "whyItMatters": "Highlights judicial interpretation of the Maintenance and Welfare of Parents and Senior Citizens Act, 2007, emphasizing statutory protections for vulnerable demographic groups."
+      "topic": "Statutory Bodies & Human Rights Architecture",
+      "summary": "A comprehensive study revealed that only 10 State Human Rights Commissions (SHRCs) functioned with full three-member quorum during 2025-26. The study also highlighted gender disparity in appointments, noting the complete absence of female heads of SHRCs over the past five years.",
+      "whyItMatters": "Useful analytical data for GS-II questions evaluating statutory oversight bodies, institutional capacity, and gender representation in constitutional and statutory authorities."
+    },
+    {
+      "headline": "Constitutional Controversy Arises in Jammu & Kashmir Over Legislative Nomination Powers",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/lg-nominates-5-to-jk-assembly-valley-parties-allege-bid-to-disempower-muslims-facilitate-op-lotus/articleshow/136770889.cms"
+        }
+      ],
+      "date": "2026-12-16",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "Medium",
+      "topic": "Federalism & Union Territory Governance",
+      "summary": "The Lieutenant Governor’s nomination of five members to the Jammu & Kashmir Legislative Assembly has sparked debate among regional political leaders, who claim the move alters democratic representation. Concerns were raised regarding executive discretion in legislative assembly compositions.",
+      "whyItMatters": "Examines the federal structure, discretionary powers of Governors/LGs, and legislative composition in Union Territories under Article 239A and related statutory provisions."
     }
   ],
   "gs3": [
     {
-      "headline": "Simplification of Bone Marrow Transplant Protocol Significantly Improves Survival in Thalassaemic Children",
+      "headline": "India's Trade Deficit Expands to $33.5 Billion Amid Spikes in Commodity and Energy Imports",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/karnataka/simplified-bone-marrow-transplant-protocol-reports-962-survival-in-children-with-thalassaemia/article71791843.ece"
+          "url": "https://www.thehindu.com/business/Economy/india-trade-deficit-jumps-in-november-2026-on-higher-oil-gold-and-metal-imports/article71813757.ece"
         }
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-16",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Biotechnology & Public Health Innovations",
-      "summary": "A novel, low-cost bone marrow transplantation protocol developed in India demonstrated a 96.2% overall survival rate among children suffering from thalassaemia. The study relies on accessible, low-cost pharmaceuticals to widen access to curatives.",
-      "whyItMatters": "Affordable medical innovation is essential for addressing rare and genetic blood disorders in developing nations, aiding public healthcare economics under GS III."
+      "topic": "External Sector & Current Account Deficit",
+      "summary": "India's merchandise trade deficit widened significantly to $33.5 billion in November 2026 due to sharp increases in crude oil, gold, and metal imports. However, underlying volume data indicated sustained quantum growth in core manufactured exports.",
+      "whyItMatters": "Directly impacts GS-III coverage of Balance of Payments, Foreign Trade, and Macroeconomic Stability."
     },
     {
-      "headline": "Solar Physics Study Explains Rapid Rotational Dynamics of Solar Spicules",
+      "headline": "SEBI Proposes Dormancy Norms and Debit Freezes to Protect Inactive Demat Accounts",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/sebi-proposes-24-month-dormancy-period-for-demat-accounts-debit-freeze-after-5-years/articleshow/136755221.cms"
+        }
+      ],
+      "date": "2026-12-16",
+      "gsPaper": "GS III",
+      "relevance": "Prelims",
+      "importance": "Medium",
+      "topic": "Capital Markets & Financial Regulation",
+      "summary": "The Securities and Exchange Board of India (SEBI) has published a discussion paper proposing to classify demat accounts as dormant after 24 months of inactivity. Under the proposed rules, a debit freeze would be applied after five consecutive years of inactivity to prevent fraud while permitting incoming credits.",
+      "whyItMatters": "Relevant for GS-III regulatory framework governing capital markets and investor protection measures."
+    },
+    {
+      "headline": "IIA Study Explains Rapid Plasma Rotations in Solar Spicules",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece"
+          "url": "https://www.thehindu.com/sci-tech/science/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece"
         }
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-16",
       "gsPaper": "GS III",
       "relevance": "Prelims",
       "importance": "Medium",
       "topic": "Space Technology & Astronomy",
-      "summary": "Researchers at the Indian Institute of Astrophysics (IIA) have uncovered the physical processes driving the rapid spinning of spicules—plasma jets shot out from the Sun's chromosphere. The findings explain how energy is transferred into the outer solar corona.",
-      "whyItMatters": "Understanding solar atmospheric dynamics helps improve space weather prediction models, which are vital for protecting satellite infrastructure."
-    },
-    {
-      "headline": "Reserve Bank of India Evaluates Introduction of Polymer Banknotes to Reduce Currency Disposal Waste",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-shredded-over-100-billion-soiled-banknotes-in-five-years-with-disposal-hitting-23-9-billion-in-fy25-now-plastic-notes-could-reduce-replacement-needs-as-india-explores-rs-10-and-rs-20-polymer-notes-from-april-2027/articleshow/136648056.cms"
-        }
-      ],
-      "date": "2026-12-13",
-      "gsPaper": "GS III",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "Indian Economy & Currency Management",
-      "summary": "After shredding over 100 billion soiled paper notes in five years, the Reserve Bank of India is planning pilot trials for durable polymer (plastic) currency notes. Polymer notes offer extended lifespan, enhanced security features, and lower lifecycle replacement costs.",
-      "whyItMatters": "Currency management costs directly impact central bank balance sheets and municipal waste processing; polymer adoption represents a structural operational shift."
+      "summary": "Researchers at the Indian Institute of Astrophysics (IIA) have discovered the physical mechanism behind the rapid spinning motion observed in solar spicules—narrow plasma jets ejected from the Sun's chromosphere. The study sheds light on energy transfer processes within the solar atmosphere.",
+      "whyItMatters": "Important for S&T developments in solar physics, complementary to India's Aditya-L1 solar mission observations."
     }
   ],
   "gs4": [],
   "prelimsRadar": [
     {
-      "fact": "Kurmademydini",
-      "category": "Terminology",
-      "detail": "An extinct side-necked turtle clade; recent fossil discoveries in Karnataka show its presence on the Indian landmass prior to collision with Asia."
-    },
-    {
       "fact": "Solar Spicules",
       "category": "Terminology",
-      "detail": "Dynamic jets of magnetised plasma expelled continuously from the Sun's chromosphere into the corona at high speeds."
+      "detail": "Narrow, high-velocity jets of magnetised plasma ejected from the Sun's chromosphere into the corona, contributing to coronal heating."
     },
     {
-      "fact": "Eskimo Curlew",
-      "category": "Species",
-      "detail": "A migratory shorebird species formerly abundant across North America, recently officially declared globally extinct."
-    },
-    {
-      "fact": "AN-32 Aircraft",
+      "fact": "Asteroid 3200 Phaethon",
       "category": "Terminology",
-      "detail": "A twin-engine turboprop military transport aircraft extensively operated by the Indian Air Force for tactical airlift operations."
+      "detail": "An Apollo asteroid responsible for the annual Geminids meteor shower; notable for displaying comet-like sodium emissions despite its rocky origin."
     },
     {
-      "fact": "Strait of Hormuz",
+      "fact": "Palar River",
       "category": "Places",
-      "detail": "A critical strategic maritime choke point between the Persian Gulf and the Gulf of Oman, handling a large share of global sea-borne petroleum."
+      "detail": "A major river in southern India originating in Karnataka and flowing through Andhra Pradesh and Tamil Nadu before entering the Bay of Bengal."
+    },
+    {
+      "fact": "Baya Weaver (Ploceus philippinus)",
+      "category": "Species",
+      "detail": "A weaverbird species native to the Indian subcontinent, renowned for weaving intricate pendulous nests from grass leaves."
+    },
+    {
+      "fact": "California Condor",
+      "category": "Species",
+      "detail": "One of the world's rarest and largest flying birds (Critically Endangered), subject to intensive captive breeding and reintroduction programs."
     }
   ],
   "quiz": [
     {
-      "question": "With reference to solar atmospheric phenomena, what are 'spicules'?",
+      "question": "Which solar atmospheric layer is directly responsible for originating plasma jets known as spicules?",
       "options": [
-        "A. Dark, cooler regions observed on the photosphere",
-        "B. Narrow, high-speed jets of magnetised plasma ejected from the chromosphere",
-        "C. Large eruptions of magnetic field and plasma from the solar corona into space",
-        "D. Gravitational waves detected from stellar collisions"
+        "Photosphere",
+        "Chromosphere",
+        "Corona",
+        "Convective Zone"
       ],
       "correctIndex": 1,
-      "explanation": "Spicules are narrow, jet-like features of magnetised plasma ejected from the Sun's chromosphere into its outer atmosphere."
+      "explanation": "Spicules are narrow jets of magnetised plasma ejected directly from the chromosphere, the atmospheric layer situated between the photosphere and corona."
     },
     {
-      "question": "Which of the following provisions of the Indian Constitution directs the State to secure a Uniform Civil Code for its citizens?",
+      "question": "The annual Geminids meteor shower is unique because its parent body is:",
       "options": [
-        "A. Article 39A",
-        "B. Article 40",
-        "C. Article 44",
-        "D. Article 48A"
+        "A Halley-type comet",
+        "An Apollo asteroid (3200 Phaethon)",
+        "A Kuiper Belt object",
+        "A Main Belt dwarf planet"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unlike most meteor showers caused by cometary debris, the Geminids originate from the rocky asteroid 3200 Phaethon."
+    },
+    {
+      "question": "In the context of Indian macroeconomics, what is the upper tolerance limit for Consumer Price Index (CPI) inflation set under the RBI Monetary Policy Framework?",
+      "options": [
+        "4%",
+        "5%",
+        "6%",
+        "7%"
       ],
       "correctIndex": 2,
-      "explanation": "Article 44 of the Directive Principles of State Policy explicitly states that the State shall endeavour to secure for the citizens a Uniform Civil Code throughout the territory of India."
-    },
-    {
-      "question": "Consider the following statements regarding polymer banknotes:\n1. They generally exhibit a longer operational lifespan than paper-based notes.\n2. Polymer substrate notes are completely immune to counterfeiting.\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "correctIndex": 0,
-      "explanation": "Statement 1 is correct as polymer notes resist soilage and wear far better than paper. Statement 2 is incorrect because no currency material is completely immune to counterfeiting, though polymer enhances security."
+      "explanation": "The Reserve Bank of India operates under a flexible inflation target of 4% with an allowable tolerance band of +/- 2%, making 6% the upper statutory limit."
     }
   ],
   "schemes": [
     {
-      "name": "Maintenance and Welfare of Parents and Senior Citizens Act",
-      "ministry": "Ministry of Social Justice and Empowerment",
-      "beneficiaries": "Senior citizens and elderly parents aged 60 and above",
-      "objective": "To provide legally enforceable mechanisms for maintenance, healthcare, and protection of life and property of senior citizens.",
+      "name": "Flexible Inflation Targeting (FIT) Framework",
+      "ministry": "Ministry of Finance / Reserve Bank of India",
+      "beneficiaries": "Macroeconomic Ecosystem & Indian Economy",
+      "objective": "Maintain price stability while keeping in mind the objective of economic growth.",
       "keyFeatures": [
-        "Establishes dedicated Maintenance Tribunals at the sub-divisional level",
-        "Permits cancellation of property transfers made by senior citizens if transferees fail to provide basic care"
+        "Statutory inflation target of 4% CPI",
+        "Tolerance band of +/- 2% (2% to 6%)",
+        "Monetary Policy Committee (MPC) holds statutory authority over policy rates"
       ],
-      "funding": "Statutory legal framework implemented across states",
-      "upscRelevance": "Directly linked to social justice, governance, and vulnerability management under GS II."
+      "funding": "Statutory regulatory framework under the RBI Act, 1934",
+      "upscRelevance": "Core concept for GS-III Indian Economy (Monetary Policy & Inflation Dynamics)."
     }
   ],
   "mainsEnrichment": [
     {
-      "topic": "Judicial Interpretation of Senior Citizen Rights",
+      "topic": "Judicial Enforcement of Environmental Laws",
       "points": [
-        "Karnataka High Court affirmed that an elderly parent's personal pension income does not absolve adult children of their statutory duty to maintain them under the Senior Citizens Act.",
-        "Property transfers executed out of affection can be revoked if basic maintenance obligations are willfully ignored by transferees."
+        "The Supreme Court reaffirmed that statutory regulatory failures by Pollution Control Boards violate public trust, emphasizing that economic activity cannot override ecological survival (Palar River Tannery Judgment, 2026)."
       ]
     },
     {
-      "topic": "Defence Indigenisation & Private Sector Integration",
+      "topic": "Institutional Capacity of Human Rights Bodies",
       "points": [
-        "Induction of privately overhauled military aircraft like the AN-32 underscores the growing operational capability of domestic private defense MRO hubs.",
-        "Promoting domestic Maintenance, Repair, and Overhaul (MRO) ecosystem minimizes reliance on foreign Original Equipment Manufacturers (OEMs) and conserves foreign exchange reserves."
+        "Only 10 out of 28 State Human Rights Commissions operated at full capacity in 2025-26, highlighting administrative vacancies that undermine human rights enforcement across states."
       ]
     }
   ],
   "whatToRemember": [
-    "India and Canada finalised a bilateral trade deal alongside joint initiatives against transnational crime.",
-    "A High-Powered Committee recommended demand-management strategies to restrict mining and luxury construction in the Aravallis.",
-    "West Bengal initiated public consultations on implementing a Uniform Civil Code based on expert committee recommendations.",
-    "IAF inducted an AN-32 aircraft overhauled by a domestic private firm, marking a milestone for defense MRO indigenisation.",
-    "Indian Institute of Astrophysics researchers uncovered the rotational dynamics driving plasma spicules in the Sun's chromosphere.",
-    "Sri Lankan President Anura Kumara Dissanayake has been invited as Chief Guest for India's Republic Day 2027."
+    "India and the US substantially concluded negotiations on an interim trade agreement covering ~1,850 product lines while excluding sensitive Indian agricultural and dairy goods.",
+    "November retail inflation rose to a 25-month high of 6.2%, breaching the RBI's upper tolerance limit of 6%.",
+    "Supreme Court ordered the shutdown of 198 tanneries polluting Tamil Nadu's Palar River, citing regulatory failure by state boards.",
+    "Supreme Court clarified that while judicial review extends to electoral matters, the judiciary will not function as a 'third chamber' of Parliament during delimitation challenges.",
+    "IIA scientists identified magnetic driver mechanisms explaining the rapid spin of plasma spicules in the solar atmosphere."
   ]
 }
