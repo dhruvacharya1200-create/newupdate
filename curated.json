@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "updatedAt": "2026-12-15T23:41:32.254Z",
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-16T14:46:33.149Z",
   "frontPage": [
     {
       "headline": "India and United States Substantially Conclude Negotiations on Interim Bilateral Trade Agreement",
@@ -11,276 +11,306 @@
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/17-us-tariff-likely-in-interim-trade-pact-no-duty-on-1850-products/articleshow/136772199.cms"
-        }
-      ],
-      "date": "2026-12-16",
-      "gsPaper": "GS II & III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Bilateral Trade & Bilateral Agreements",
-      "summary": "India and the United States have announced the substantial conclusion of an interim trade agreement aimed at boosting bilateral commerce toward $500 billion by 2030. The agreement establishes duty-free access for around 1,850 Indian product lines while protecting sensitive Indian agricultural and dairy sectors from concessions.",
-      "whyItMatters": "Crucial for GS-II (India-US Relations) and GS-III (Indian Economy & Foreign Trade). It reflects India's strategic balancing act in international trade negotiations by securing market access for textiles and pharmaceuticals while protecting domestic food security."
-    },
-    {
-      "headline": "Supreme Court Exercises Inherent Powers to Expunge High Court Remarks and Clarifies Constitutional Limits on Delimitation",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/sc-to-use-extraordinary-powers-to-expunge-hc-remark-on-christianity/articleshow/136773734.cms"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/will-hear-delimitation-plea-but-were-not-parliament-3rd-arm-supreme-court/articleshow/136771578.cms"
+          "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-interim-trade-deal-balances-farm-export-opportunities-with-safeguards-for-sensitive-sectors/articleshow/136765963.cms"
         }
       ],
       "date": "2026-12-16",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Judiciary & Separation of Powers",
-      "summary": "The Supreme Court indicated it would invoke extraordinary powers to expunge adverse judicial observations made by a High Court regarding Christianity. Separately, while agreeing to hear petitions related to electoral delimitation, the apex court emphasized that judiciary cannot function as a third chamber of Parliament.",
-      "whyItMatters": "Directly impacts GS-II topics including Judicial Discretion, Separation of Powers, Article 142 powers, and secular principles in judicial writing."
+      "topic": "Bilateral Trade & Bilateral Groupings",
+      "summary": "India and the United States have announced the substantial conclusion of an interim trade agreement, targeting $500 billion in bilateral trade volume by 2030. Under the arrangement, India secured market access and tariff advantages while explicitly keeping sensitive domestic agricultural sectors like dairy, cereals, millets, and sugar outside tariff concession schedules.",
+      "whyItMatters": "This deal outlines the evolving trade policy stance between India and the US. For UPSC Mains (GS II - Bilateral Relations and GS III - Economy), understanding India's protective stance on agriculture versus market access gains in non-farm exports is critical."
     },
     {
-      "headline": "Fatal Coal Mine Explosion in Asansol Highlights Mine Safety Gaps and Regulatory Enforcement Issues",
+      "headline": "Prime Minister Arrives in Brussels for India-European Union Summit to Conclude Trade and Maritime Security Pacts",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece"
+          "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece"
         },
         {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-workers-union-claims-it-warned-of-grave-danger-days-before-accident/article71817854.ece"
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/bmws-chocolates-wines-more-what-could-get-cheaper-in-india-after-india-eu-trade-deal/articleshow/136782382.cms"
         }
       ],
       "date": "2026-12-16",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Bilateral Trade & International Treaties",
+      "summary": "The Indian Prime Minister has arrived in Brussels to finalize a high-stakes Free Trade Agreement (FTA) with the European Union, along with a dedicated bilateral maritime security pact. The FTA aims to provide reciprocal duty-free or concessionary market access covering over 20% of global GDP.",
+      "whyItMatters": "The EU-India FTA is one of India's largest trade agreements, impacting tariffs on industrial goods, machinery, and agricultural exports. The accompanying maritime security pact reinforces India's strategic positioning in the Indo-Pacific and global sea lanes of communication."
+    },
+    {
+      "headline": "Retail Inflation Rises to 25-Month High of 6.2% Driven by Agricultural Stress and Seasonal Pressures",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece"
+        }
+      ],
+      "date": "2026-12-15",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Disaster Management & Industrial Safety",
-      "summary": "A major underground explosion at a coal colliery in Asansol, West Bengal, resulted in multiple fatalities and trapped miners, triggering joint rescue operations by emergency teams and the Army. Trade unions alleged that safety warnings were ignored prior to the disaster, leading to police filing charges under the Bharatiya Nyaya Sanhita.",
-      "whyItMatters": "Relevant for GS-III Disaster Management and Industrial Safety protocols, bringing focus to safety compliance, worker protections, and statutory oversight in underground mining operations."
+      "topic": "Indian Economy & Inflation",
+      "summary": "India's Consumer Price Index (CPI) based retail inflation surged to 6.2% in November 2026, breaching the Reserve Bank of India's upper tolerance limit of 6%. The uptick is primarily attributed to rising food inflation caused by unseasonal weather patterns and farm stress, while wholesale inflation cooled slightly due to lower international oil prices.",
+      "whyItMatters": "Inflation targeting is a primary objective of monetary policy under the RBI framework. Sustained inflation above 6% restricts monetary easing and affects rural consumption, making it a key GS III topic."
     },
     {
-      "headline": "Supreme Court Orders Immediate Closure of 198 Tanneries Polluting the Palar River",
+      "headline": "Supreme Court Orders Immediate Closure of 198 Tanneries Polluting the Palar River in Tamil Nadu",
       "sources": [
         {
           "name": "The Hindu",
           "url": "https://www.thehindu.com/news/national/sc-slams-tamil-nadu-pollution-board-orders-immediate-closure-of-198-tanneries-polluting-palar-river/article71813836.ece"
         }
       ],
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Environmental Pollution & Judicial Activism",
-      "summary": "The Supreme Court ordered the immediate shutdown of 198 tannery units discharging industrial effluents into the Palar River, severely reprimanding the State Pollution Control Board for failing its statutory and constitutional duties. The court reiterated that industrial growth cannot be permitted at the cost of environmental degradation and public health.",
-      "whyItMatters": "Directly links to GS-III (Environmental Pollution and Regulation) and GS-II (Role of Statutory Bodies). Highlights the enforcement of the Public Trust Doctrine and Polluter Pays Principle."
+      "topic": "Environmental Pollution & Conservation",
+      "summary": "The Supreme Court of India ordered the immediate shutdown of 198 tannery units polluting the Palar River, pulling up the Tamil Nadu Pollution Control Board for failing in its statutory and constitutional duties. The Court emphasized that industrial growth cannot come at the expense of ecological destruction and public health.",
+      "whyItMatters": "Directly links to environmental governance, statutory compliance of State Pollution Control Boards, the Public Trust Doctrine, and Article 21 rights to clean drinking water."
     },
     {
-      "headline": "November Retail Inflation Reaches 25-Month High of 6.2%, Exceeding RBI Upper Tolerance Limit",
+      "headline": "ISRO Tests Two-Stage Parachute Reefing System for Gaganyaan Mission in Madhya Pradesh",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece"
-        },
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/opinion/editorial/mend-the-farm-on-novembers-retail-inflation/article71818530.ece"
+          "url": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece"
         }
       ],
       "date": "2026-12-16",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Indian Economy & Inflation Management",
-      "summary": "India's Consumer Price Index (CPI) retail inflation climbed to 6.2% in November 2026, driven primarily by persistent food prices. The rise crosses the Reserve Bank of India's statutory upper tolerance band of 6%, complicating monetary policy decisions.",
-      "whyItMatters": "Key GS-III topic on Monetary Policy, Inflation Dynamics, and the Macroeconomic Framework governed by the RBI's Flexible Inflation Targeting (FIT) regime."
+      "topic": "Space Technology",
+      "summary": "The Indian Space Research Organisation (ISRO) successfully conducted a key qualification test for the main parachute deployment system of the Gaganyaan human spaceflight mission at Sheopur, Madhya Pradesh. The test validated a two-stage reefing configuration, a first for an Indian parachute deceleration mechanism.",
+      "whyItMatters": "Crucial technical progress under India's flagship Human Spaceflight Programme (Gaganyaan), demonstrating indigenous developments in space vehicle re-entry safety."
+    },
+    {
+      "headline": "Supreme Court Directs Union Government to Examine Gaps in Gender-Neutral Rape Laws under BNS",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/sc-flags-lacuna-in-rape-law-under-bns-asks-centre-to-examine-exclusion-of-male-victims/articleshow/136779836.cms"
+        }
+      ],
+      "date": "2026-12-16",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "Medium",
+      "topic": "Judiciary & Law Reforms",
+      "summary": "The Supreme Court highlighted legal gaps in the Bharatiya Nyaya Sanhita (BNS) regarding sexual offenses and asked the Union Government to review the non-inclusion of adult male victims under statutory protection against non-consensual sexual acts.",
+      "whyItMatters": "Touches upon constitutional guarantees of equality under Article 14 and structural reforms in criminal law jurisprudence."
     }
   ],
   "gs1": [],
   "gs2": [
     {
-      "headline": "Study Highlights Operational Vacancies in State Human Rights Commissions Across India",
+      "headline": "Former Karnataka Chief Minister Demands Constitutional Amendment to Relax 50% Ceiling on Reservations",
       "sources": [
         {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/only-10-state-human-rights-bodies-functioned-as-full-three-member-commissions-in-2025-26-no-woman-chief-in-five-years-says-study/articleshow/136770636.cms"
-        }
-      ],
-      "date": "2026-12-16",
-      "gsPaper": "GS II",
-      "relevance": "Mains",
-      "importance": "Medium",
-      "topic": "Statutory Bodies & Human Rights Architecture",
-      "summary": "A comprehensive study revealed that only 10 State Human Rights Commissions (SHRCs) functioned with full three-member quorum during 2025-26. The study also highlighted gender disparity in appointments, noting the complete absence of female heads of SHRCs over the past five years.",
-      "whyItMatters": "Useful analytical data for GS-II questions evaluating statutory oversight bodies, institutional capacity, and gender representation in constitutional and statutory authorities."
-    },
-    {
-      "headline": "Constitutional Controversy Arises in Jammu & Kashmir Over Legislative Nomination Powers",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/lg-nominates-5-to-jk-assembly-valley-parties-allege-bid-to-disempower-muslims-facilitate-op-lotus/articleshow/136770889.cms"
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/former-karnataka-chief-minister-siddaramaiah-urges-union-government-to-amend-constitution-to-provide-for-increasing-reservation-beyond-50/article71823435.ece"
         }
       ],
       "date": "2026-12-16",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "Medium",
-      "topic": "Federalism & Union Territory Governance",
-      "summary": "The Lieutenant Governor’s nomination of five members to the Jammu & Kashmir Legislative Assembly has sparked debate among regional political leaders, who claim the move alters democratic representation. Concerns were raised regarding executive discretion in legislative assembly compositions.",
-      "whyItMatters": "Examines the federal structure, discretionary powers of Governors/LGs, and legislative composition in Union Territories under Article 239A and related statutory provisions."
+      "topic": "Reservation & Constitutional Amendments",
+      "summary": "Calls have been renewed for the Union government to pass a constitutional amendment to breach the 50% legal cap on backward class reservations established by the Supreme Court in the landmark 1992 Indra Sawhney judgment.",
+      "whyItMatters": "Connects directly to GS II topics on Affirmative Action, Indra Sawhney ruling, Article 15/16, and the distribution of legislative powers."
+    },
+    {
+      "headline": "Supreme Court Criticizes Elite Security Cover as a Status Symbol in Political Petitions",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/elite-personal-protection-has-become-a-status-symbol-for-politicians-supreme-court-says/article71822986.ece"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/has-security-cover-become-a-status-symbol-sc-asks-as-abhishek-banerjee-challenges-z-security-downgrade/articleshow/136781618.cms"
+        }
+      ],
+      "date": "2026-12-16",
+      "gsPaper": "GS II",
+      "relevance": "Prelims",
+      "importance": "Medium",
+      "topic": "Governance & Security Management",
+      "summary": "During a legal hearing regarding the downgrading of Z+ security cover for an MP, a three-judge Bench of the Supreme Court remarked that high-level personal protection has increasingly morphed into a political status symbol rather than an objective threat-assessment necessity.",
+      "whyItMatters": "Highlights administrative issues surrounding executive discretion, public expenditure, and police resource allocation for VIP security."
+    },
+    {
+      "headline": "Supreme Court Rules Consensual Healthcare for Transgender Persons Protected from Coercive Action",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/professionals-providing-consensual-healthcare-to-transgenders-must-not-face-coercive-action-sc/article71817055.ece"
+        }
+      ],
+      "date": "2026-12-16",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "Medium",
+      "topic": "Social Justice & Vulnerable Sections",
+      "summary": "The Supreme Court clarified that medical practitioners offering consensual gender-affirming healthcare to transgender individuals should not be subjected to penal or coercive action, affirming principles derived from the landmark 2014 NALSA ruling.",
+      "whyItMatters": "Protects fundamental rights of transgender communities under Articles 14, 19, and 21, and aligns medical jurisprudence with self-determined gender identity."
     }
   ],
   "gs3": [
     {
-      "headline": "India's Trade Deficit Expands to $33.5 Billion Amid Spikes in Commodity and Energy Imports",
+      "headline": "Karnataka Signs ₹5,190 Crore Loan Agreement with Asian Development Bank for Rural Infrastructure",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/india-trade-deficit-jumps-in-november-2026-on-higher-oil-gold-and-metal-imports/article71813757.ece"
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-signs-mou-with-asian-development-bank-for-improving-rural-road-network/article71822595.ece"
+        }
+      ],
+      "date": "2026-12-16",
+      "gsPaper": "GS III",
+      "relevance": "Prelims",
+      "importance": "Medium",
+      "topic": "Infrastructure & Multilateral Funding",
+      "summary": "The Karnataka State Government signed a Memorandum of Understanding with the Asian Development Bank (ADB) to upgrade over 5,183 km of rural roads across 195 assembly constituencies under the Pragathipatha scheme.",
+      "whyItMatters": "Demonstrates the role of Multilateral Development Banks (MDBs) in state-level infrastructure funding and rural connectivity in India."
+    },
+    {
+      "headline": "EU Lifts Export Restrictions on Ferrous Metal Scrap to India Ahead of Trade Deal",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/ahead-of-fta-signing-eu-lifts-restrictions-on-ferrous-scrap-exports-to-india/articleshow/136789578.cms"
         }
       ],
       "date": "2026-12-16",
       "gsPaper": "GS III",
       "relevance": "Both",
-      "importance": "High",
-      "topic": "External Sector & Current Account Deficit",
-      "summary": "India's merchandise trade deficit widened significantly to $33.5 billion in November 2026 due to sharp increases in crude oil, gold, and metal imports. However, underlying volume data indicated sustained quantum growth in core manufactured exports.",
-      "whyItMatters": "Directly impacts GS-III coverage of Balance of Payments, Foreign Trade, and Macroeconomic Stability."
+      "importance": "Medium",
+      "topic": "Industrial Growth & Circular Economy",
+      "summary": "The European Union approved the resumption of ferrous scrap exports to India after evaluating India’s sustainable waste management and recycling standards. The decision supports secondary steelmakers relying on imported metal scrap.",
+      "whyItMatters": "Supports green steel production and circular economic practices by using recycled steel scrap to reduce overall carbon intensity in manufacturing."
     },
     {
-      "headline": "SEBI Proposes Dormancy Norms and Debit Freezes to Protect Inactive Demat Accounts",
+      "headline": "SEBI Proposes 24-Month Inactivity Period to Declare Demat Accounts Dormant",
       "sources": [
         {
           "name": "Times of India",
           "url": "https://timesofindia.indiatimes.com/business/india-business/sebi-proposes-24-month-dormancy-period-for-demat-accounts-debit-freeze-after-5-years/articleshow/136755221.cms"
         }
       ],
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "gsPaper": "GS III",
       "relevance": "Prelims",
       "importance": "Medium",
       "topic": "Capital Markets & Financial Regulation",
-      "summary": "The Securities and Exchange Board of India (SEBI) has published a discussion paper proposing to classify demat accounts as dormant after 24 months of inactivity. Under the proposed rules, a debit freeze would be applied after five consecutive years of inactivity to prevent fraud while permitting incoming credits.",
-      "whyItMatters": "Relevant for GS-III regulatory framework governing capital markets and investor protection measures."
-    },
-    {
-      "headline": "IIA Study Explains Rapid Plasma Rotations in Solar Spicules",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece"
-        }
-      ],
-      "date": "2026-12-16",
-      "gsPaper": "GS III",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "Space Technology & Astronomy",
-      "summary": "Researchers at the Indian Institute of Astrophysics (IIA) have discovered the physical mechanism behind the rapid spinning motion observed in solar spicules—narrow plasma jets ejected from the Sun's chromosphere. The study sheds light on energy transfer processes within the solar atmosphere.",
-      "whyItMatters": "Important for S&T developments in solar physics, complementary to India's Aditya-L1 solar mission observations."
+      "summary": "Capital markets regulator SEBI proposed establishing a uniform 24-month inactivity timeline to mark demat accounts as dormant, with a mandatory debit freeze after five consecutive inactive years to prevent unauthorized transactions and fraud.",
+      "whyItMatters": "Protects investor interest, improves financial cybersecurity, and standardizes operations across depository participants."
     }
   ],
   "gs4": [],
   "prelimsRadar": [
     {
-      "fact": "Solar Spicules",
-      "category": "Terminology",
-      "detail": "Narrow, high-velocity jets of magnetised plasma ejected from the Sun's chromosphere into the corona, contributing to coronal heating."
-    },
-    {
-      "fact": "Asteroid 3200 Phaethon",
-      "category": "Terminology",
-      "detail": "An Apollo asteroid responsible for the annual Geminids meteor shower; notable for displaying comet-like sodium emissions despite its rocky origin."
-    },
-    {
-      "fact": "Palar River",
-      "category": "Places",
-      "detail": "A major river in southern India originating in Karnataka and flowing through Andhra Pradesh and Tamil Nadu before entering the Bay of Bengal."
-    },
-    {
-      "fact": "Baya Weaver (Ploceus philippinus)",
+      "fact": "Nellai Golden Leaf-nosed Bat",
       "category": "Species",
-      "detail": "A weaverbird species native to the Indian subcontinent, renowned for weaving intricate pendulous nests from grass leaves."
+      "detail": "A newly recorded subspecies of the bi-coloured leaf-nosed bat (Hipposideros bicolor) identified by researchers in the Tirunelveli region of Tamil Nadu."
     },
     {
-      "fact": "California Condor",
-      "category": "Species",
-      "detail": "One of the world's rarest and largest flying birds (Critically Endangered), subject to intensive captive breeding and reintroduction programs."
+      "fact": "3200 Phaethon",
+      "category": "Terminology",
+      "detail": "An Apollo asteroid with an eccentric orbit that exhibits comet-like traits (such as a sodium dust tail) and acts as the parent body for the annual Geminids meteor shower."
+    },
+    {
+      "fact": "Quorum Sensing",
+      "category": "Terminology",
+      "detail": "A cell-to-cell chemical communication mechanism used by bacteria to coordinate group behavior, biofilm formation, and virulence based on population density."
+    },
+    {
+      "fact": "Pragathipatha Scheme",
+      "category": "Schemes",
+      "detail": "A state initiative in Karnataka supported by the Asian Development Bank aimed at modernizing and upgrading rural road networks."
+    },
+    {
+      "fact": "Ferrous Scrap Export Norms",
+      "category": "Terminology",
+      "detail": "Under revised EU waste shipment regulations, non-OECD countries like India must demonstrate environmentally sound management of waste to import metallic scrap."
     }
   ],
   "quiz": [
     {
-      "question": "Which solar atmospheric layer is directly responsible for originating plasma jets known as spicules?",
+      "question": "With reference to the Geminids meteor shower, consider the following statements:\n1. Unlike most meteor showers which originate from comets, Geminids originate from an asteroid.\n2. The parent body associated with the Geminids shower is 3200 Phaethon.\nWhich of the statements given above is/are correct?",
       "options": [
-        "Photosphere",
-        "Chromosphere",
-        "Corona",
-        "Convective Zone"
-      ],
-      "correctIndex": 1,
-      "explanation": "Spicules are narrow jets of magnetised plasma ejected directly from the chromosphere, the atmospheric layer situated between the photosphere and corona."
-    },
-    {
-      "question": "The annual Geminids meteor shower is unique because its parent body is:",
-      "options": [
-        "A Halley-type comet",
-        "An Apollo asteroid (3200 Phaethon)",
-        "A Kuiper Belt object",
-        "A Main Belt dwarf planet"
-      ],
-      "correctIndex": 1,
-      "explanation": "Unlike most meteor showers caused by cometary debris, the Geminids originate from the rocky asteroid 3200 Phaethon."
-    },
-    {
-      "question": "In the context of Indian macroeconomics, what is the upper tolerance limit for Consumer Price Index (CPI) inflation set under the RBI Monetary Policy Framework?",
-      "options": [
-        "4%",
-        "5%",
-        "6%",
-        "7%"
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
       ],
       "correctIndex": 2,
-      "explanation": "The Reserve Bank of India operates under a flexible inflation target of 4% with an allowable tolerance band of +/- 2%, making 6% the upper statutory limit."
+      "explanation": "Both statements are correct. Geminids are unique because they originate from the asteroid 3200 Phaethon rather than a traditional icy comet."
+    },
+    {
+      "question": "What is 'Quorum Sensing', recently seen in news discussions regarding biological research?",
+      "options": [
+        "A mechanism by which plants regulate stomatal opening during drought.",
+        "A process of chemical communication among bacteria to coordinate collective actions.",
+        "A deep-sea sonar navigation system modeled on marine mammals.",
+        "A satellite tracking system used for monitoring migratory bird routes."
+      ],
+      "correctIndex": 1,
+      "explanation": "Quorum sensing is a mechanism of chemical communication used by bacteria to sense population density and regulate gene expression for group behaviors."
+    },
+    {
+      "question": "Under the Consumer Price Index (CPI) framework managed by the Reserve Bank of India, what is the flexible inflation targeting band?",
+      "options": [
+        "3% with a tolerance band of +/- 1%",
+        "4% with a tolerance band of +/- 2%",
+        "5% with a tolerance band of +/- 1.5%",
+        "6% with no lower tolerance threshold"
+      ],
+      "correctIndex": 1,
+      "explanation": "The RBI's statutory inflation target under the Monetary Policy Framework is 4% with an upper limit of 6% and a lower limit of 2% (4 +/- 2%)."
     }
   ],
   "schemes": [
     {
-      "name": "Flexible Inflation Targeting (FIT) Framework",
-      "ministry": "Ministry of Finance / Reserve Bank of India",
-      "beneficiaries": "Macroeconomic Ecosystem & Indian Economy",
-      "objective": "Maintain price stability while keeping in mind the objective of economic growth.",
+      "name": "Pragathipatha Scheme",
+      "ministry": "Public Works Department, Government of Karnataka",
+      "beneficiaries": "Rural communities across 195 Assembly Constituencies in Karnataka",
+      "objective": "To upgrade, widen, and ensure climate-resilient connectivity across over 5,000 km of rural roads in Karnataka.",
       "keyFeatures": [
-        "Statutory inflation target of 4% CPI",
-        "Tolerance band of +/- 2% (2% to 6%)",
-        "Monetary Policy Committee (MPC) holds statutory authority over policy rates"
+        "Co-financed through external aid from the Asian Development Bank (ADB).",
+        "Focuses on improving last-mile market connectivity for agricultural produce."
       ],
-      "funding": "Statutory regulatory framework under the RBI Act, 1934",
-      "upscRelevance": "Core concept for GS-III Indian Economy (Monetary Policy & Inflation Dynamics)."
+      "funding": "State Government co-funding with ADB loan support (total project size ₹5,190 crore).",
+      "upscRelevance": "Relevant for GS III (Infrastructure: Roads, Rural Development) and international financial institution funding."
     }
   ],
   "mainsEnrichment": [
     {
-      "topic": "Judicial Enforcement of Environmental Laws",
+      "topic": "Judicial Enforcement of Environmental Accountability",
       "points": [
-        "The Supreme Court reaffirmed that statutory regulatory failures by Pollution Control Boards violate public trust, emphasizing that economic activity cannot override ecological survival (Palar River Tannery Judgment, 2026)."
+        "In a strict environmental enforcement order, the Supreme Court ordered the closure of 198 polluting tanneries along the Palar River, noting that State Pollution Control Boards must not abdicate their constitutional duties under Article 48A and Article 21.",
+        "Highlighting the 'Polluter Pays Principle' and the Public Trust Doctrine, the court observed that industrial economic gains cannot override clean drinking water rights."
       ]
     },
     {
-      "topic": "Institutional Capacity of Human Rights Bodies",
+      "topic": "Trade Negotiations & Agricultural Protection",
       "points": [
-        "Only 10 out of 28 State Human Rights Commissions operated at full capacity in 2025-26, highlighting administrative vacancies that undermine human rights enforcement across states."
+        "During the interim trade negotiations with the United States, India established clear red lines by excluding sensitive sectors such as dairy, poultry, sugar, and food grains to protect smallholder farmer livelihoods.",
+        "Demonstrates India's dual strategy: securing non-tariff concessions for industrial/labour-intensive goods while maintaining agricultural safeguards in free trade agreements."
       ]
     }
   ],
   "whatToRemember": [
-    "India and the US substantially concluded negotiations on an interim trade agreement covering ~1,850 product lines while excluding sensitive Indian agricultural and dairy goods.",
-    "November retail inflation rose to a 25-month high of 6.2%, breaching the RBI's upper tolerance limit of 6%.",
-    "Supreme Court ordered the shutdown of 198 tanneries polluting Tamil Nadu's Palar River, citing regulatory failure by state boards.",
-    "Supreme Court clarified that while judicial review extends to electoral matters, the judiciary will not function as a 'third chamber' of Parliament during delimitation challenges.",
-    "IIA scientists identified magnetic driver mechanisms explaining the rapid spin of plasma spicules in the solar atmosphere."
+    "India and the US substantially concluded an interim trade agreement aimed at hitting $500B bilateral trade by 2030, keeping domestic farm sectors excluded.",
+    "Prime Minister arrived in Brussels for the India-EU Summit to finalize a comprehensive Free Trade Agreement and a bilateral Maritime Security Pact.",
+    "Retail CPI inflation jumped to a 25-month high of 6.2% in November 2026, breaching RBI's upper tolerance threshold due to crop stress.",
+    "Supreme Court ordered the immediate closure of 198 tanneries along the Palar River over severe environmental pollution in Tamil Nadu.",
+    "ISRO successfully tested a novel two-stage parachute reefing system for the Gaganyaan crew capsule recovery program.",
+    "SEBI has proposed declaring Demat accounts dormant after 24 months of continuous inactivity to curb fraudulent operations."
   ]
 }
