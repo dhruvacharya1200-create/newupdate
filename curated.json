@@ -1,215 +1,188 @@
 {
-  "date": "2026-12-16",
-  "updatedAt": "2026-12-16T14:46:33.149Z",
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-17T10:21:03.704Z",
   "frontPage": [
     {
-      "headline": "India and United States Substantially Conclude Negotiations on Interim Bilateral Trade Agreement",
+      "headline": "India Signs Landmark Free Trade Agreement with European Union",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece"
+          "url": "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-interim-trade-deal-balances-farm-export-opportunities-with-safeguards-for-sensitive-sectors/articleshow/136765963.cms"
+          "url": "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-signed-why-is-mother-of-all-trade-deals-important-for-india-25-faqs-answered/articleshow/136798106.cms"
         }
       ],
-      "date": "2026-12-16",
-      "gsPaper": "GS II",
+      "date": "2026-12-17",
+      "gsPaper": "GS II & III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Bilateral Trade & Bilateral Groupings",
-      "summary": "India and the United States have announced the substantial conclusion of an interim trade agreement, targeting $500 billion in bilateral trade volume by 2030. Under the arrangement, India secured market access and tariff advantages while explicitly keeping sensitive domestic agricultural sectors like dairy, cereals, millets, and sugar outside tariff concession schedules.",
-      "whyItMatters": "This deal outlines the evolving trade policy stance between India and the US. For UPSC Mains (GS II - Bilateral Relations and GS III - Economy), understanding India's protective stance on agriculture versus market access gains in non-farm exports is critical."
+      "topic": "Bilateral Trade Agreements",
+      "summary": "India and the European Union have formally signed a Free Trade Agreement (FTA) covering nearly two billion people and a quarter of global GDP. The pact offers immediate duty-free access for over 90% of Indian export lines into the EU market, provides services mobility for Indian professionals, and integrates India into the €93.5 billion Horizon Europe research framework.",
+      "whyItMatters": "Crucial for GS-II (International Relations) and GS-III (Indian Economy). The deal enhances India's export competitiveness in labor-intensive sectors like textiles, leather, and gems while safeguarding sensitive domestic agriculture and dairy sectors."
     },
     {
-      "headline": "Prime Minister Arrives in Brussels for India-European Union Summit to Conclude Trade and Maritime Security Pacts",
+      "headline": "G20 Miami Summit Adopts Doral Declaration Amid Fractured Consensus",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece"
+          "url": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece"
+        }
+      ],
+      "date": "2026-12-17",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Important International Groupings",
+      "summary": "The G20 Summit in Miami concluded with the release of the Doral Declaration without full consensus, as Brazil refused to endorse the final document. The declaration prioritizes energy security and market forces while omitting traditional consensus commitments on climate change, conflict resolution, and artificial intelligence regulation.",
+      "whyItMatters": "Reflects growing fragmentation within global governance forums like the G20. Highly relevant for Mains GS-II questions on multilateralism, global supply chains, and environmental diplomacy."
+    },
+    {
+      "headline": "J&K Assembly Seat Dynamics Shift Following Lieutenant Governor's Nomination of Five Members",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/how-jk-lieutenant-governors-nomination-of-five-members-impacts-balance-of-seats-in-assembly-explained/article71825539.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/bmws-chocolates-wines-more-what-could-get-cheaper-in-india-after-india-eu-trade-deal/articleshow/136782382.cms"
+          "url": "https://timesofindia.indiatimes.com/india/omar-vows-court-fight-as-lgs-nominations-leave-govt-1-short-of-majority/articleshow/136806233.cms"
         }
       ],
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Bilateral Trade & International Treaties",
-      "summary": "The Indian Prime Minister has arrived in Brussels to finalize a high-stakes Free Trade Agreement (FTA) with the European Union, along with a dedicated bilateral maritime security pact. The FTA aims to provide reciprocal duty-free or concessionary market access covering over 20% of global GDP.",
-      "whyItMatters": "The EU-India FTA is one of India's largest trade agreements, impacting tariffs on industrial goods, machinery, and agricultural exports. The accompanying maritime security pact reinforces India's strategic positioning in the Indo-Pacific and global sea lanes of communication."
+      "topic": "Federalism & Union Territories",
+      "summary": "The Lieutenant Governor of Jammu and Kashmir nominated five members to the Legislative Assembly, leading to political friction and legal challenges regarding the altering of the House strength. The state government announced plans to challenge the move in the Supreme Court, arguing it undermines the electoral mandate.",
+      "whyItMatters": "Directly impacts GS-II topics on Federal Governance, powers of nominated members, statutory rights of Lieutenant Governors versus elected governments, and constitutional mechanics of Union Territories."
     },
     {
-      "headline": "Retail Inflation Rises to 25-Month High of 6.2% Driven by Agricultural Stress and Seasonal Pressures",
+      "headline": "RBI Panel Sets 2029 Deadline for Adoption of Post-Quantum Cryptography in Banking",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece"
+          "url": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece"
         }
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-17",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Indian Economy & Inflation",
-      "summary": "India's Consumer Price Index (CPI) based retail inflation surged to 6.2% in November 2026, breaching the Reserve Bank of India's upper tolerance limit of 6%. The uptick is primarily attributed to rising food inflation caused by unseasonal weather patterns and farm stress, while wholesale inflation cooled slightly due to lower international oil prices.",
-      "whyItMatters": "Inflation targeting is a primary objective of monetary policy under the RBI framework. Sustained inflation above 6% restricts monetary easing and affects rural consumption, making it a key GS III topic."
+      "topic": "Cybersecurity & Science & Technology",
+      "summary": "A high-level Reserve Bank of India panel has recommended that financial institutions transition to Post-Quantum Cryptography (PQC) standards by 2029. The directive comes as advancing quantum computing threatens existing RSA and public-key encryption standards essential for securing electronic transactions.",
+      "whyItMatters": "Important for GS-III Science & Tech (Quantum Computing) and Internal Security (Cybersecurity infrastructure). Highlights proactive regulatory measures against future cryptographic vulnerabilities."
     },
     {
-      "headline": "Supreme Court Orders Immediate Closure of 198 Tanneries Polluting the Palar River in Tamil Nadu",
+      "headline": "Asansol Coal Mine Blast Highlights Industrial Safety and Regulatory Deficits",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/sc-slams-tamil-nadu-pollution-board-orders-immediate-closure-of-198-tanneries-polluting-palar-river/article71813836.ece"
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece"
         }
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-17",
       "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Environmental Pollution & Conservation",
-      "summary": "The Supreme Court of India ordered the immediate shutdown of 198 tannery units polluting the Palar River, pulling up the Tamil Nadu Pollution Control Board for failing in its statutory and constitutional duties. The Court emphasized that industrial growth cannot come at the expense of ecological destruction and public health.",
-      "whyItMatters": "Directly links to environmental governance, statutory compliance of State Pollution Control Boards, the Public Trust Doctrine, and Article 21 rights to clean drinking water."
-    },
-    {
-      "headline": "ISRO Tests Two-Stage Parachute Reefing System for Gaganyaan Mission in Madhya Pradesh",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece"
-        }
-      ],
-      "date": "2026-12-16",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Space Technology",
-      "summary": "The Indian Space Research Organisation (ISRO) successfully conducted a key qualification test for the main parachute deployment system of the Gaganyaan human spaceflight mission at Sheopur, Madhya Pradesh. The test validated a two-stage reefing configuration, a first for an Indian parachute deceleration mechanism.",
-      "whyItMatters": "Crucial technical progress under India's flagship Human Spaceflight Programme (Gaganyaan), demonstrating indigenous developments in space vehicle re-entry safety."
-    },
-    {
-      "headline": "Supreme Court Directs Union Government to Examine Gaps in Gender-Neutral Rape Laws under BNS",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/sc-flags-lacuna-in-rape-law-under-bns-asks-centre-to-examine-exclusion-of-male-victims/articleshow/136779836.cms"
-        }
-      ],
-      "date": "2026-12-16",
-      "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "Medium",
-      "topic": "Judiciary & Law Reforms",
-      "summary": "The Supreme Court highlighted legal gaps in the Bharatiya Nyaya Sanhita (BNS) regarding sexual offenses and asked the Union Government to review the non-inclusion of adult male victims under statutory protection against non-consensual sexual acts.",
-      "whyItMatters": "Touches upon constitutional guarantees of equality under Article 14 and structural reforms in criminal law jurisprudence."
+      "topic": "Disaster Management & Industrial Safety",
+      "summary": "A major explosion at the Chinakuri coal mine in Asansol, West Bengal, resulted in over 30 fatalities, leading to the arrest of top mine managers under negligence charges. The disaster has drawn focus to safety protocol compliance and underground gas monitoring infrastructure in Indian mines.",
+      "whyItMatters": "Relevant for GS-III Disaster Management, mine safety guidelines under the Mines Act, 1952, and enforcement mechanisms of the Directorate General of Mines Safety (DGMS)."
     }
   ],
-  "gs1": [],
-  "gs2": [
+  "gs1": [
     {
-      "headline": "Former Karnataka Chief Minister Demands Constitutional Amendment to Relax 50% Ceiling on Reservations",
+      "headline": "Discovery of 'Nellai Golden Leaf-nosed Bat' Subspecies in the Western Ghats of Tirunelveli",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/karnataka/former-karnataka-chief-minister-siddaramaiah-urges-union-government-to-amend-constitution-to-provide-for-increasing-reservation-beyond-50/article71823435.ece"
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/new-subspecies-of-bat-spotted-in-tirunelveli-christened-nellai-golden-leaf-nosed-bat/article71822523.ece"
         }
       ],
-      "date": "2026-12-16",
-      "gsPaper": "GS II",
-      "relevance": "Both",
+      "date": "2026-12-17",
+      "gsPaper": "GS I",
+      "relevance": "Prelims",
       "importance": "Medium",
-      "topic": "Reservation & Constitutional Amendments",
-      "summary": "Calls have been renewed for the Union government to pass a constitutional amendment to breach the 50% legal cap on backward class reservations established by the Supreme Court in the landmark 1992 Indra Sawhney judgment.",
-      "whyItMatters": "Connects directly to GS II topics on Affirmative Action, Indra Sawhney ruling, Article 15/16, and the distribution of legislative powers."
-    },
+      "topic": "Geographical Features & Biodiversity hotspots",
+      "summary": "Researchers identified a new bat subspecies, the 'Nellai Golden Leaf-nosed Bat', in the Southern Western Ghats region of Tirunelveli. It is closely related to the bi-coloured leaf-nosed bat (*Hipposideros bicolor*) found predominantly in Southeast Asia.",
+      "whyItMatters": "Enriches knowledge of Western Ghats biodiversity and endemic mammalian taxa, relevant for biogeography and environmental geography under GS-I."
+    }
+  ],
+  "gs2": [
     {
-      "headline": "Supreme Court Criticizes Elite Security Cover as a Status Symbol in Political Petitions",
+      "headline": "Attappady Maternal Health Crisis Highlights Gaps in Tribal Healthcare Delivery",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/elite-personal-protection-has-become-a-status-symbol-for-politicians-supreme-court-says/article71822986.ece"
+          "url": "https://www.thehindu.com/news/national/kerala/unborn-baby-dies-at-attappady-hospital-in-keralam/article71825865.ece"
+        }
+      ],
+      "date": "2026-12-17",
+      "gsPaper": "GS II",
+      "relevance": "Mains",
+      "importance": "High",
+      "topic": "Issues Relating to Health & Vulnerable Sections",
+      "summary": "Recent foetal deaths due to pregnancy-related complications like preeclampsia in Kerala's Attappady tribal belt have brought focus back onto maternal nutrition, emergency healthcare infrastructure, and healthcare access in remote tribal settlements.",
+      "whyItMatters": "Provides a real-world case study for GS-II (Social Justice, Health Infrastructure, Tribal Welfare) and GS-IV (Ethical responsibility in public service delivery to vulnerable groups)."
+    },
+    {
+      "headline": "NMC Launches Portal to Standardize and Enlist Foreign Medical Institutions",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/health/nmc-launches-online-portal-to-streamline-recognition-of-foreign-medical-qualifications-and-enlistment-of-foreign-medical-institutions/article71823277.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/has-security-cover-become-a-status-symbol-sc-asks-as-abhishek-banerjee-challenges-z-security-downgrade/articleshow/136781618.cms"
+          "url": "https://timesofindia.indiatimes.com/india/nmc-launches-portal-to-verify-foreign-medical-colleges-makes-enlistment-mandatory-by-2028-29/articleshow/136809844.cms"
         }
       ],
-      "date": "2026-12-16",
-      "gsPaper": "GS II",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "Governance & Security Management",
-      "summary": "During a legal hearing regarding the downgrading of Z+ security cover for an MP, a three-judge Bench of the Supreme Court remarked that high-level personal protection has increasingly morphed into a political status symbol rather than an objective threat-assessment necessity.",
-      "whyItMatters": "Highlights administrative issues surrounding executive discretion, public expenditure, and police resource allocation for VIP security."
-    },
-    {
-      "headline": "Supreme Court Rules Consensual Healthcare for Transgender Persons Protected from Coercive Action",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/professionals-providing-consensual-healthcare-to-transgenders-must-not-face-coercive-action-sc/article71817055.ece"
-        }
-      ],
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "Medium",
-      "topic": "Social Justice & Vulnerable Sections",
-      "summary": "The Supreme Court clarified that medical practitioners offering consensual gender-affirming healthcare to transgender individuals should not be subjected to penal or coercive action, affirming principles derived from the landmark 2014 NALSA ruling.",
-      "whyItMatters": "Protects fundamental rights of transgender communities under Articles 14, 19, and 21, and aligns medical jurisprudence with self-determined gender identity."
+      "topic": "Governance & Education/Health Regulations",
+      "summary": "The National Medical Commission (NMC) introduced an online verification portal to regulate the recognition of foreign medical qualifications. The system mandates foreign medical institutions to complete enlistment by the 2028-29 academic year to protect Indian students studying abroad.",
+      "whyItMatters": "Demonstrates regulatory intervention to streamline cross-border professional qualifications, consumer protection, and standardizing medical education norms."
     }
   ],
   "gs3": [
     {
-      "headline": "Karnataka Signs ₹5,190 Crore Loan Agreement with Asian Development Bank for Rural Infrastructure",
+      "headline": "Department of Telecommunications Proposes Mandatory SIM-Binding to Curb Online Messaging Fraud",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-signs-mou-with-asian-development-bank-for-improving-rural-road-network/article71822595.ece"
+          "url": "https://www.thehindu.com/sci-tech/technology/how-sim-binding-will-change-the-way-india-messages/article71813230.ece"
         }
       ],
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "gsPaper": "GS III",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "Infrastructure & Multilateral Funding",
-      "summary": "The Karnataka State Government signed a Memorandum of Understanding with the Asian Development Bank (ADB) to upgrade over 5,183 km of rural roads across 195 assembly constituencies under the Pragathipatha scheme.",
-      "whyItMatters": "Demonstrates the role of Multilateral Development Banks (MDBs) in state-level infrastructure funding and rural connectivity in India."
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Cybersecurity & Telecommunication Infrastructure",
+      "summary": "The Indian government has initiated measures toward mandatory SIM-binding for instant messaging applications. The technology ensures that messaging applications function only when the active physical SIM or eSIM card is present inside the device, eliminating remote operation of accounts registered with discarded numbers.",
+      "whyItMatters": "Directly impacts GS-III internal security, financial fraud prevention, digital governance, and privacy trade-offs in cybersecurity policy."
     },
     {
-      "headline": "EU Lifts Export Restrictions on Ferrous Metal Scrap to India Ahead of Trade Deal",
+      "headline": "US FDA Approves Galleri Multi-Cancer Early Detection Blood Test",
       "sources": [
         {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/health/what-is-galleri-the-fda-approved-blood-test-designed-to-detect-multiple-types-of-cancer/article71824388.ece"
+        },
+        {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/ahead-of-fta-signing-eu-lifts-restrictions-on-ferrous-scrap-exports-to-india/articleshow/136789578.cms"
+          "url": "https://timesofindia.indiatimes.com/india/fda-approves-first-blood-test-to-screen-for-multiple-cancers/articleshow/136808262.cms"
         }
       ],
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "Medium",
-      "topic": "Industrial Growth & Circular Economy",
-      "summary": "The European Union approved the resumption of ferrous scrap exports to India after evaluating India’s sustainable waste management and recycling standards. The decision supports secondary steelmakers relying on imported metal scrap.",
-      "whyItMatters": "Supports green steel production and circular economic practices by using recycled steel scrap to reduce overall carbon intensity in manufacturing."
-    },
-    {
-      "headline": "SEBI Proposes 24-Month Inactivity Period to Declare Demat Accounts Dormant",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/sebi-proposes-24-month-dormancy-period-for-demat-accounts-debit-freeze-after-5-years/articleshow/136755221.cms"
-        }
-      ],
-      "date": "2026-12-15",
-      "gsPaper": "GS III",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "Capital Markets & Financial Regulation",
-      "summary": "Capital markets regulator SEBI proposed establishing a uniform 24-month inactivity timeline to mark demat accounts as dormant, with a mandatory debit freeze after five consecutive inactive years to prevent unauthorized transactions and fraud.",
-      "whyItMatters": "Protects investor interest, improves financial cybersecurity, and standardizes operations across depository participants."
+      "topic": "Biotechnology & Public Health Tech",
+      "summary": "The US Food and Drug Administration (FDA) has cleared 'Galleri', a multi-cancer early detection (MCED) blood test capable of identifying cell-free DNA signals across multiple cancer types. Medical experts emphasize the need for population-level validation prior to deployment in countries like India.",
+      "whyItMatters": "Relates to GS-III Science & Tech developments in biotechnology, liquid biopsy diagnostic tools, and preventive healthcare technology."
     }
   ],
   "gs4": [],
@@ -217,100 +190,103 @@
     {
       "fact": "Nellai Golden Leaf-nosed Bat",
       "category": "Species",
-      "detail": "A newly recorded subspecies of the bi-coloured leaf-nosed bat (Hipposideros bicolor) identified by researchers in the Tirunelveli region of Tamil Nadu."
+      "detail": "A newly described bat subspecies found in the Western Ghats of Tirunelveli, Tamil Nadu, belonging to the Hipposideridae family."
     },
     {
-      "fact": "3200 Phaethon",
+      "fact": "Horizon Europe",
+      "category": "Organizations",
+      "detail": "The European Union's key funding programme for research and innovation with a budget of €93.5 billion, which India has recently joined following the FTA pact."
+    },
+    {
+      "fact": "SIM-Binding Technology",
       "category": "Terminology",
-      "detail": "An Apollo asteroid with an eccentric orbit that exhibits comet-like traits (such as a sodium dust tail) and acts as the parent body for the annual Geminids meteor shower."
+      "detail": "A technical mechanism requiring an app's operating identity to be cryptographically validated with the physical presence of the SIM card inside the smartphone."
     },
     {
-      "fact": "Quorum Sensing",
+      "fact": "Galleri MCED Test",
       "category": "Terminology",
-      "detail": "A cell-to-cell chemical communication mechanism used by bacteria to coordinate group behavior, biofilm formation, and virulence based on population density."
+      "detail": "A novel liquid biopsy blood test that screens for methylation patterns of cell-free DNA (cfDNA) to detect multiple types of cancers simultaneously."
     },
     {
-      "fact": "Pragathipatha Scheme",
-      "category": "Schemes",
-      "detail": "A state initiative in Karnataka supported by the Asian Development Bank aimed at modernizing and upgrading rural road networks."
+      "fact": "Attappady",
+      "category": "Places",
+      "detail": "An extensive tribal-populated block in the Palakkad district of Kerala, frequently in the news regarding maternal health and nutritional interventions."
     },
     {
-      "fact": "Ferrous Scrap Export Norms",
+      "fact": "Post-Quantum Cryptography (PQC)",
       "category": "Terminology",
-      "detail": "Under revised EU waste shipment regulations, non-OECD countries like India must demonstrate environmentally sound management of waste to import metallic scrap."
+      "detail": "Cryptographic algorithms designed to be secure against cracking attempts by both quantum and classical computers."
     }
   ],
   "quiz": [
     {
-      "question": "With reference to the Geminids meteor shower, consider the following statements:\n1. Unlike most meteor showers which originate from comets, Geminids originate from an asteroid.\n2. The parent body associated with the Geminids shower is 3200 Phaethon.\nWhich of the statements given above is/are correct?",
+      "question": "Regarding the newly concluded India-European Union Free Trade Agreement (FTA), consider the following statements:\n1. India gets entry into the Horizon Europe research funding framework under the deal.\n2. The deal mandates complete duty elimination on 100% of agricultural products imported into India.\nWhich of the statements given above is/are correct?",
       "options": [
         "1 only",
         "2 only",
         "Both 1 and 2",
         "Neither 1 nor 2"
       ],
-      "correctIndex": 2,
-      "explanation": "Both statements are correct. Geminids are unique because they originate from the asteroid 3200 Phaethon rather than a traditional icy comet."
+      "correctIndex": 0,
+      "explanation": "Statement 1 is correct as India joins the €93.5 billion Horizon Europe program. Statement 2 is incorrect because sensitive agricultural and dairy products in India remain protected from total duty elimination."
     },
     {
-      "question": "What is 'Quorum Sensing', recently seen in news discussions regarding biological research?",
+      "question": "What is the primary objective of 'SIM-binding' tech proposed by telecommunication regulators?",
       "options": [
-        "A mechanism by which plants regulate stomatal opening during drought.",
-        "A process of chemical communication among bacteria to coordinate collective actions.",
-        "A deep-sea sonar navigation system modeled on marine mammals.",
-        "A satellite tracking system used for monitoring migratory bird routes."
+        "To allow dual SIM devices to run unlimited cellular data networks",
+        "To ensure messaging applications operate only when the physical SIM/eSIM is present in the device",
+        "To automatically encrypt all SMS communications through satellite networks",
+        "To link Aadhaar biometric data directly to internet protocol addresses"
       ],
       "correctIndex": 1,
-      "explanation": "Quorum sensing is a mechanism of chemical communication used by bacteria to sense population density and regulate gene expression for group behaviors."
+      "explanation": "SIM-binding binds instant messaging apps directly to the active SIM inside the phone, preventing fraudsters from running messaging accounts remotely after abandoning physical SIMs."
     },
     {
-      "question": "Under the Consumer Price Index (CPI) framework managed by the Reserve Bank of India, what is the flexible inflation targeting band?",
+      "question": "The term 'Post-Quantum Cryptography' (PQC), often seen in the news recently, relates to:",
       "options": [
-        "3% with a tolerance band of +/- 1%",
-        "4% with a tolerance band of +/- 2%",
-        "5% with a tolerance band of +/- 1.5%",
-        "6% with no lower tolerance threshold"
+        "Developing software for deep-space radio communications",
+        "Securing digital systems against decryption attacks by future quantum computers",
+        "Upgrading 5G telecommunication towers to 6G networks",
+        "Standardizing blockchain databases for land registration"
       ],
       "correctIndex": 1,
-      "explanation": "The RBI's statutory inflation target under the Monetary Policy Framework is 4% with an upper limit of 6% and a lower limit of 2% (4 +/- 2%)."
+      "explanation": "PQC refers to cryptographic algorithms engineered to withstand the computational capabilities of advanced quantum computers."
     }
   ],
   "schemes": [
     {
-      "name": "Pragathipatha Scheme",
-      "ministry": "Public Works Department, Government of Karnataka",
-      "beneficiaries": "Rural communities across 195 Assembly Constituencies in Karnataka",
-      "objective": "To upgrade, widen, and ensure climate-resilient connectivity across over 5,000 km of rural roads in Karnataka.",
+      "name": "Horizon Europe Program",
+      "ministry": "European Commission (International Partner: Ministry of Science and Technology, India)",
+      "beneficiaries": "Researchers, academic institutions, and technology innovators across member and associated countries.",
+      "objective": "To facilitate joint scientific research, tackle global environmental and socio-economic challenges, and drive technological innovation.",
       "keyFeatures": [
-        "Co-financed through external aid from the Asian Development Bank (ADB).",
-        "Focuses on improving last-mile market connectivity for agricultural produce."
+        "Focuses on scientific excellence, global challenges, and industrial competitiveness.",
+        "Allows international research collaboration across associated non-EU member states like India."
       ],
-      "funding": "State Government co-funding with ADB loan support (total project size ₹5,190 crore).",
-      "upscRelevance": "Relevant for GS III (Infrastructure: Roads, Rural Development) and international financial institution funding."
+      "funding": "€93.5 Billion (2021-2027 budget frame)",
+      "upscRelevance": "High relevance for GS-II and GS-III regarding international technology transfer, collaborative R&D, and innovation policy."
     }
   ],
   "mainsEnrichment": [
     {
-      "topic": "Judicial Enforcement of Environmental Accountability",
+      "topic": "Bilateral Trade & Economic Integration",
       "points": [
-        "In a strict environmental enforcement order, the Supreme Court ordered the closure of 198 polluting tanneries along the Palar River, noting that State Pollution Control Boards must not abdicate their constitutional duties under Article 48A and Article 21.",
-        "Highlighting the 'Polluter Pays Principle' and the Public Trust Doctrine, the court observed that industrial economic gains cannot override clean drinking water rights."
+        "India-EU FTA encompasses nearly 2 billion consumers and 25% of global Gross Domestic Product (GDP).",
+        "Immediate removal of tariffs on 90.7% of Indian export lines strengthens labor-surplus sectors such as textiles, leather goods, and handicrafts."
       ]
     },
     {
-      "topic": "Trade Negotiations & Agricultural Protection",
+      "topic": "Financial System Cybersecurity",
       "points": [
-        "During the interim trade negotiations with the United States, India established clear red lines by excluding sensitive sectors such as dairy, poultry, sugar, and food grains to protect smallholder farmer livelihoods.",
-        "Demonstrates India's dual strategy: securing non-tariff concessions for industrial/labour-intensive goods while maintaining agricultural safeguards in free trade agreements."
+        "RBI panel mandates adoption of Post-Quantum Cryptography (PQC) standards by 2029 to neutralize quantum decryption threats to commercial banking architecture."
       ]
     }
   ],
   "whatToRemember": [
-    "India and the US substantially concluded an interim trade agreement aimed at hitting $500B bilateral trade by 2030, keeping domestic farm sectors excluded.",
-    "Prime Minister arrived in Brussels for the India-EU Summit to finalize a comprehensive Free Trade Agreement and a bilateral Maritime Security Pact.",
-    "Retail CPI inflation jumped to a 25-month high of 6.2% in November 2026, breaching RBI's upper tolerance threshold due to crop stress.",
-    "Supreme Court ordered the immediate closure of 198 tanneries along the Palar River over severe environmental pollution in Tamil Nadu.",
-    "ISRO successfully tested a novel two-stage parachute reefing system for the Gaganyaan crew capsule recovery program.",
-    "SEBI has proposed declaring Demat accounts dormant after 24 months of continuous inactivity to curb fraudulent operations."
+    "India and the European Union signed a landmark Free Trade Agreement covering 2 billion people, granting duty-free access to over 90% of Indian exports.",
+    "The RBI panel has recommended a 2029 deadline for Indian financial institutions to transition to Post-Quantum Cryptography (PQC).",
+    "G20 Miami Summit concluded with the Doral Declaration without full consensus due to Brazil's dissent over omissions of climate and conflict resolution commitments.",
+    "DoT is pushing for SIM-binding technology to prevent online financial fraud and remote account operation by cybercriminals.",
+    "A new bat subspecies, 'Nellai Golden Leaf-nosed Bat', was discovered in the Tirunelveli district of the Western Ghats."
   ]
 }
