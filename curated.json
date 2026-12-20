@@ -1,292 +1,324 @@
 {
-  "date": "2026-12-17",
-  "updatedAt": "2026-12-17T10:21:03.704Z",
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T09:43:10.813Z",
   "frontPage": [
     {
-      "headline": "India Signs Landmark Free Trade Agreement with European Union",
+      "headline": "Supreme Court Directs Restriction of Stem Cell Therapy for Autism to Approved Clinical Trials",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece"
+          "url": "https://www.thehindu.com/sci-tech/health/stem-cell-therapy-for-autism-what-the-supreme-court-wants-the-government-to-stop-and-why-explained/article71829772.ece"
+        }
+      ],
+      "date": "2026-12-20",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Issues Relating to Development and Management of Social Sector/Health",
+      "summary": "Following intervention from the Supreme Court, the Central Government has restricted the commercial use of stem cell therapy for Autism Spectrum Disorder (ASD), permitting it solely within accredited, ethical clinical trials. The decision aims to curb unproven claims by private clinics and safeguard patients from non-evidence-based treatments.",
+      "whyItMatters": "This order highlights the bioethical standards, medical regulation, and patient protection framework in India. ASPIRANTS should connect this with GS II Health governance and GS III Bio-technology ethics."
+    },
+    {
+      "headline": "Government Proposes Raising Foreign Direct Investment Limit in Public Sector Banks to 49%",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Economy/bank-union-opposes-bill-to-raise-limit-of-fdi-in-psu-banks-threatens-strike/article71835513.ece"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-signed-why-is-mother-of-all-trade-deals-important-for-india-25-faqs-answered/articleshow/136798106.cms"
+          "url": "https://timesofindia.indiatimes.com/business/india-business/psb-foreign-investment-ceiling-may-rise-to-49/articleshow/136862185.cms"
         }
       ],
-      "date": "2026-12-17",
+      "date": "2026-12-20",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Indian Economy and Mobilization of Resources",
+      "summary": "The Union Government is preparing legislative changes to increase the ceiling on Foreign Direct Investment (FDI) in Public Sector Banks (PSBs) from 20% to 49% while maintaining majority public ownership. Bank unions have raised objections, voicing concerns over gradual privatisation and systemic risks.",
+      "whyItMatters": "Foreign investment limits in public sector financial institutions directly relate to capital adequacy, banking reforms, and state control over essential public services."
+    },
+    {
+      "headline": "India-Canada Free Trade Talks Progress with $250 Billion Long-Term Investment Commitment",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Economy/how-significant-is-the-india-canada-cepa-explained/article71831615.ece"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/india-gets-250-billion-fdi-commitment-from-canada-piyush-goyal/articleshow/136862182.cms"
+        }
+      ],
+      "date": "2026-12-20",
       "gsPaper": "GS II & III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Bilateral Trade Agreements",
-      "summary": "India and the European Union have formally signed a Free Trade Agreement (FTA) covering nearly two billion people and a quarter of global GDP. The pact offers immediate duty-free access for over 90% of Indian export lines into the EU market, provides services mobility for Indian professionals, and integrates India into the €93.5 billion Horizon Europe research framework.",
-      "whyItMatters": "Crucial for GS-II (International Relations) and GS-III (Indian Economy). The deal enhances India's export competitiveness in labor-intensive sectors like textiles, leather, and gems while safeguarding sensitive domestic agriculture and dairy sectors."
+      "topic": "Bilateral Agreements involving India and India's Interests",
+      "summary": "Negotiations surrounding the Comprehensive Economic Partnership Agreement (CEPA) between India and Canada have advanced, including a long-term foreign investment pledge of $250 billion over 15 years. The agreement aims to boost trade in clean energy, critical minerals, technology, and services while shielding domestic agricultural sensitivities.",
+      "whyItMatters": "Demonstrates diplomatic resilience and economic recalibration in trade policy, addressing both market access and supply chain resilience for critical inputs."
     },
     {
-      "headline": "G20 Miami Summit Adopts Doral Declaration Amid Fractured Consensus",
+      "headline": "NCPCR Finalises Draft Guidelines for Regulating Children's Social Media and Digital Platform Use",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece"
+          "url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece"
         }
       ],
-      "date": "2026-12-17",
+      "date": "2026-12-20",
       "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Important International Groupings",
-      "summary": "The G20 Summit in Miami concluded with the release of the Doral Declaration without full consensus, as Brazil refused to endorse the final document. The declaration prioritizes energy security and market forces while omitting traditional consensus commitments on climate change, conflict resolution, and artificial intelligence regulation.",
-      "whyItMatters": "Reflects growing fragmentation within global governance forums like the G20. Highly relevant for Mains GS-II questions on multilateralism, global supply chains, and environmental diplomacy."
-    },
-    {
-      "headline": "J&K Assembly Seat Dynamics Shift Following Lieutenant Governor's Nomination of Five Members",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/how-jk-lieutenant-governors-nomination-of-five-members-impacts-balance-of-seats-in-assembly-explained/article71825539.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/omar-vows-court-fight-as-lgs-nominations-leave-govt-1-short-of-majority/articleshow/136806233.cms"
-        }
-      ],
-      "date": "2026-12-17",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Federalism & Union Territories",
-      "summary": "The Lieutenant Governor of Jammu and Kashmir nominated five members to the Legislative Assembly, leading to political friction and legal challenges regarding the altering of the House strength. The state government announced plans to challenge the move in the Supreme Court, arguing it undermines the electoral mandate.",
-      "whyItMatters": "Directly impacts GS-II topics on Federal Governance, powers of nominated members, statutory rights of Lieutenant Governors versus elected governments, and constitutional mechanics of Union Territories."
-    },
-    {
-      "headline": "RBI Panel Sets 2029 Deadline for Adoption of Post-Quantum Cryptography in Banking",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece"
-        }
-      ],
-      "date": "2026-12-17",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Cybersecurity & Science & Technology",
-      "summary": "A high-level Reserve Bank of India panel has recommended that financial institutions transition to Post-Quantum Cryptography (PQC) standards by 2029. The directive comes as advancing quantum computing threatens existing RSA and public-key encryption standards essential for securing electronic transactions.",
-      "whyItMatters": "Important for GS-III Science & Tech (Quantum Computing) and Internal Security (Cybersecurity infrastructure). Highlights proactive regulatory measures against future cryptographic vulnerabilities."
-    },
-    {
-      "headline": "Asansol Coal Mine Blast Highlights Industrial Safety and Regulatory Deficits",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece"
-        }
-      ],
-      "date": "2026-12-17",
-      "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "Medium",
-      "topic": "Disaster Management & Industrial Safety",
-      "summary": "A major explosion at the Chinakuri coal mine in Asansol, West Bengal, resulted in over 30 fatalities, leading to the arrest of top mine managers under negligence charges. The disaster has drawn focus to safety protocol compliance and underground gas monitoring infrastructure in Indian mines.",
-      "whyItMatters": "Relevant for GS-III Disaster Management, mine safety guidelines under the Mines Act, 1952, and enforcement mechanisms of the Directorate General of Mines Safety (DGMS)."
+      "topic": "Mechanisms, Laws, Institutions and Bodies constituted for Protection of Vulnerable Sections",
+      "summary": "The National Commission for Protection of Child Rights (NCPCR) has finalized draft guidelines aimed at limiting exposure and risks for minors using online social networks, AI platforms, and online gaming. The measures introduce stringent age-verification requirements and parental consent controls for platforms operating in India.",
+      "whyItMatters": "Balancing digital access with child protection is an emerging public policy priority, touching upon statutory powers of child-rights commissions and platform liability."
+    },
+    {
+      "headline": "Monsoon Deficit Triggers Altered Avian Migration Patterns to Kerala Wetlands",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/kerala/why-monsoon-deficit-in-parts-of-northwestern-india-is-driving-more-migratory-birds-to-keralam-this-season/article71834340.ece"
+        }
+      ],
+      "date": "2026-12-20",
+      "gsPaper": "GS III",
+      "relevance": "Prelims",
+      "importance": "Medium",
+      "topic": "Conservation, Environmental Pollution and Degradation",
+      "summary": "A monsoon rainfall deficit in parts of northwestern India, influenced by climate anomalies, has led to shrinking migratory bird habitats in traditional stopovers. Consequently, wetland sites in Kerala are experiencing a higher-than-usual influx of migratory species seeking suitable foraging habitats.",
+      "whyItMatters": "Highlights ecological linkages between climate phenomena (such as El Niño), seasonal rainfall variability, and migratory bird pathways in India."
+    },
+    {
+      "headline": "NITI Aayog Recommends Infrastructure Status for India's Dredging Sector",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Economy/infrastructure-push-for-dredgers-but-who-gains-the-most/article71830206.ece"
+        }
+      ],
+      "date": "2026-12-20",
+      "gsPaper": "GS III",
+      "relevance": "Mains",
+      "importance": "Medium",
+      "topic": "Infrastructure: Ports, Waterways and Transport",
+      "summary": "NITI Aayog has proposed granting official infrastructure status to the dredging industry to facilitate easier access to long-term financing and boost domestic port capacity. The initiative is linked to expanding national waterways and maintaining navigable depths at major maritime ports.",
+      "whyItMatters": "Important for maritime logistics, inland water transport efficiency, and coastal economic corridor development."
     }
   ],
   "gs1": [
     {
-      "headline": "Discovery of 'Nellai Golden Leaf-nosed Bat' Subspecies in the Western Ghats of Tirunelveli",
+      "headline": "Arrival of 'Chilla-i-Kalan' Marks 40-Day Period of Extreme Winter in Kashmir",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/new-subspecies-of-bat-spotted-in-tirunelveli-christened-nellai-golden-leaf-nosed-bat/article71822523.ece"
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/40-days-of-harsh-cold-kashmir-prepares-for-chilla-i-kalan-amid-fresh-rain-snow-forecast/article71837632.ece"
         }
       ],
-      "date": "2026-12-17",
+      "date": "2026-12-20",
       "gsPaper": "GS I",
       "relevance": "Prelims",
       "importance": "Medium",
-      "topic": "Geographical Features & Biodiversity hotspots",
-      "summary": "Researchers identified a new bat subspecies, the 'Nellai Golden Leaf-nosed Bat', in the Southern Western Ghats region of Tirunelveli. It is closely related to the bi-coloured leaf-nosed bat (*Hipposideros bicolor*) found predominantly in Southeast Asia.",
-      "whyItMatters": "Enriches knowledge of Western Ghats biodiversity and endemic mammalian taxa, relevant for biogeography and environmental geography under GS-I."
+      "topic": "Geographical Features and their Location",
+      "summary": "The Kashmir Valley is preparing for 'Chilla-i-Kalan', the traditional 40-day winter period characterized by sub-zero temperatures, heavy snowfall, and freezing of water bodies. It is followed by shorter, milder cold snaps known locally as 'Chilla-i-Khurd' and 'Chilla-i-Bachha'.",
+      "whyItMatters": "Cultural geography and regional meteorological phenomena frequently figure in Prelims identification questions."
     }
   ],
   "gs2": [
     {
-      "headline": "Attappady Maternal Health Crisis Highlights Gaps in Tribal Healthcare Delivery",
+      "headline": "Supreme Court Rules Short-Term Cohabitation Does Not Automatically Grant Statutory Maintenance",
       "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/unborn-baby-dies-at-attappady-hospital-in-keralam/article71825865.ece"
-        }
-      ],
-      "date": "2026-12-17",
-      "gsPaper": "GS II",
-      "relevance": "Mains",
-      "importance": "High",
-      "topic": "Issues Relating to Health & Vulnerable Sections",
-      "summary": "Recent foetal deaths due to pregnancy-related complications like preeclampsia in Kerala's Attappady tribal belt have brought focus back onto maternal nutrition, emergency healthcare infrastructure, and healthcare access in remote tribal settlements.",
-      "whyItMatters": "Provides a real-world case study for GS-II (Social Justice, Health Infrastructure, Tribal Welfare) and GS-IV (Ethical responsibility in public service delivery to vulnerable groups)."
-    },
-    {
-      "headline": "NMC Launches Portal to Standardize and Enlist Foreign Medical Institutions",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/health/nmc-launches-online-portal-to-streamline-recognition-of-foreign-medical-qualifications-and-enlistment-of-foreign-medical-institutions/article71823277.ece"
-        },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/nmc-launches-portal-to-verify-foreign-medical-colleges-makes-enlistment-mandatory-by-2028-29/articleshow/136809844.cms"
+          "url": "https://timesofindia.indiatimes.com/india/cant-claim-maintenance-after-brief-live-in-says-supreme-court/articleshow/136884975.cms"
         }
       ],
-      "date": "2026-12-17",
+      "date": "2026-12-20",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "Medium",
-      "topic": "Governance & Education/Health Regulations",
-      "summary": "The National Medical Commission (NMC) introduced an online verification portal to regulate the recognition of foreign medical qualifications. The system mandates foreign medical institutions to complete enlistment by the 2028-29 academic year to protect Indian students studying abroad.",
-      "whyItMatters": "Demonstrates regulatory intervention to streamline cross-border professional qualifications, consumer protection, and standardizing medical education norms."
+      "topic": "Judiciary and Social Justice",
+      "summary": "The Supreme Court has clarified that brief live-in relationships without evidence of long-term cohabitation or domestic partnership cannot form the basis for financial maintenance claims under personal and welfare laws. The court emphasized distinguishing casual cohabitation from relationships 'in the nature of marriage'.",
+      "whyItMatters": "Clarifies legal standards regarding domestic relations, social protection, and rights of partners under Indian law."
+    },
+    {
+      "headline": "India Reciprocates EU Banking Access under Proposed Trade Negotiations",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece"
+        }
+      ],
+      "date": "2026-12-20",
+      "gsPaper": "GS II & III",
+      "relevance": "Mains",
+      "importance": "Medium",
+      "topic": "Bilateral, Regional and Global Groupings involving India",
+      "summary": "As part of the ongoing India-EU Free Trade Agreement deliberations, India has agreed to permit European Union banks to set up up to 15 branches over four years. In exchange, Indian digital financial service providers and fintech firms will gain improved entry into European markets.",
+      "whyItMatters": "Reflects trade-offs in services trade negotiations, focusing on banking regulations, financial inclusion, and international market access."
     }
   ],
   "gs3": [
     {
-      "headline": "Department of Telecommunications Proposes Mandatory SIM-Binding to Curb Online Messaging Fraud",
+      "headline": "RBI Monetary Policy Committee Maintains Tightening Stance Amid Inflationary Concerns",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/technology/how-sim-binding-will-change-the-way-india-messages/article71813230.ece"
-        }
-      ],
-      "date": "2026-12-17",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Cybersecurity & Telecommunication Infrastructure",
-      "summary": "The Indian government has initiated measures toward mandatory SIM-binding for instant messaging applications. The technology ensures that messaging applications function only when the active physical SIM or eSIM card is present inside the device, eliminating remote operation of accounts registered with discarded numbers.",
-      "whyItMatters": "Directly impacts GS-III internal security, financial fraud prevention, digital governance, and privacy trade-offs in cybersecurity policy."
-    },
-    {
-      "headline": "US FDA Approves Galleri Multi-Cancer Early Detection Blood Test",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/health/what-is-galleri-the-fda-approved-blood-test-designed-to-detect-multiple-types-of-cancer/article71824388.ece"
+          "url": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/fda-approves-first-blood-test-to-screen-for-multiple-cancers/articleshow/136808262.cms"
+          "url": "https://timesofindia.indiatimes.com/business/india-business/future-rate-action-to-be-data-driven-mpc/articleshow/136862184.cms"
         }
       ],
-      "date": "2026-12-17",
+      "date": "2026-12-20",
       "gsPaper": "GS III",
       "relevance": "Both",
+      "importance": "High",
+      "topic": "Indian Economy and issues relating to Growth, Development and Inflation",
+      "summary": "Minutes from the Reserve Bank of India’s Monetary Policy Committee (MPC) meeting confirm a majority vote to maintain a policy rate hike to control headline inflation. MPC members highlighted that monetary policy decisions will remain strictly data-driven while assessing risks to economic growth.",
+      "whyItMatters": "Central bank interest rate decisions directly affect inflation dynamics, liquidity management, and economic growth policy."
+    },
+    {
+      "headline": "SEBI Mandates Uniform Risk Disclaimers Across All Advertised Financial Products",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/not-just-mutual-funds-regulator-widens-risk-disclaimer/articleshow/136862187.cms"
+        }
+      ],
+      "date": "2026-12-20",
+      "gsPaper": "GS III",
+      "relevance": "Prelims",
       "importance": "Medium",
-      "topic": "Biotechnology & Public Health Tech",
-      "summary": "The US Food and Drug Administration (FDA) has cleared 'Galleri', a multi-cancer early detection (MCED) blood test capable of identifying cell-free DNA signals across multiple cancer types. Medical experts emphasize the need for population-level validation prior to deployment in countries like India.",
-      "whyItMatters": "Relates to GS-III Science & Tech developments in biotechnology, liquid biopsy diagnostic tools, and preventive healthcare technology."
+      "topic": "Regulatory Frameworks and Financial Sector Reforms",
+      "summary": "The Securities and Exchange Board of India (SEBI) has expanded market risk disclosure requirements beyond mutual funds to cover all registered intermediaries, including stockbrokers, investment advisers, and bond platforms. Advertisements across media types will be mandated to display standardized risk warnings.",
+      "whyItMatters": "Enhances investor protection mechanisms and transparency in retail financial services."
+    },
+    {
+      "headline": "Commercial Satellite Constellations Present Cyber-Vulnerabilities for Sovereign Defence",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece"
+        }
+      ],
+      "date": "2026-12-20",
+      "gsPaper": "GS III",
+      "relevance": "Mains",
+      "importance": "Medium",
+      "topic": "Basics of Cyber Security; Awareness in the field of Space",
+      "summary": "The proliferation of mega-constellations of low-Earth orbit satellites managed by private corporations provides enhanced operational resilience but creates dependencies on external infrastructure. Analysts highlight the necessity for nations like India to foster sovereign space infrastructure to safeguard strategic autonomy.",
+      "whyItMatters": "Crucial for analyzing the intersection of space technology, private sector involvement in critical national infrastructure, and national security."
     }
   ],
   "gs4": [],
   "prelimsRadar": [
     {
-      "fact": "Nellai Golden Leaf-nosed Bat",
+      "fact": "Chilla-i-Kalan",
+      "category": "Terminology",
+      "detail": "Refers to the traditional 40-day period of severe winter cold in the Kashmir region, running from late December to late January."
+    },
+    {
+      "fact": "Himalayan Ibex (Capra sibirica)",
       "category": "Species",
-      "detail": "A newly described bat subspecies found in the Western Ghats of Tirunelveli, Tamil Nadu, belonging to the Hipposideridae family."
+      "detail": "A wild goat species native to high-altitude mountain ranges of Central Asia and the Himalayas; protected under Schedule I of India's Wild Life (Protection) Act, 1972."
     },
     {
-      "fact": "Horizon Europe",
-      "category": "Organizations",
-      "detail": "The European Union's key funding programme for research and innovation with a budget of €93.5 billion, which India has recently joined following the FTA pact."
-    },
-    {
-      "fact": "SIM-Binding Technology",
+      "fact": "Paramapadha Vaasal",
       "category": "Terminology",
-      "detail": "A technical mechanism requiring an app's operating identity to be cryptographically validated with the physical presence of the SIM card inside the smartphone."
+      "detail": "The 'Gateway to Salvation' at Sri Ranganathaswamy Temple in Srirangam, opened specifically during the Vaikunta Ekadasi festival."
     },
     {
-      "fact": "Galleri MCED Test",
+      "fact": "Plains-wanderer (Pedionomus torquatus)",
+      "category": "Species",
+      "detail": "A small, ground-dwelling bird species endemic to Australia, currently classified as Critically Endangered on the IUCN Red List."
+    },
+    {
+      "fact": "Experimental Breeder Reactor-I (EBR-I)",
       "category": "Terminology",
-      "detail": "A novel liquid biopsy blood test that screens for methylation patterns of cell-free DNA (cfDNA) to detect multiple types of cancers simultaneously."
+      "detail": "Historical nuclear facility located in Idaho, USA, which in 1951 became the first reactor to produce a usable amount of electricity using nuclear power."
     },
     {
-      "fact": "Attappady",
-      "category": "Places",
-      "detail": "An extensive tribal-populated block in the Palakkad district of Kerala, frequently in the news regarding maternal health and nutritional interventions."
-    },
-    {
-      "fact": "Post-Quantum Cryptography (PQC)",
-      "category": "Terminology",
-      "detail": "Cryptographic algorithms designed to be secure against cracking attempts by both quantum and classical computers."
+      "fact": "Brachistosternus ascotan",
+      "category": "Species",
+      "detail": "A newly identified species of fluorescent scorpion found inhabiting high-altitude volcanic terrains in the Atacama Desert in Chile."
     }
   ],
   "quiz": [
     {
-      "question": "Regarding the newly concluded India-European Union Free Trade Agreement (FTA), consider the following statements:\n1. India gets entry into the Horizon Europe research funding framework under the deal.\n2. The deal mandates complete duty elimination on 100% of agricultural products imported into India.\nWhich of the statements given above is/are correct?",
+      "question": "Regarding the clinical applications of stem cell therapy in India, consider the following statements:\n1. The Supreme Court of India has restricted the commercial use of stem cell therapy for Autism Spectrum Disorder.\n2. Stem cell treatments for autism are currently permitted only within approved clinical trials.\nWhich of the statements given above is/are correct?",
       "options": [
         "1 only",
         "2 only",
         "Both 1 and 2",
         "Neither 1 nor 2"
       ],
-      "correctIndex": 0,
-      "explanation": "Statement 1 is correct as India joins the €93.5 billion Horizon Europe program. Statement 2 is incorrect because sensitive agricultural and dairy products in India remain protected from total duty elimination."
+      "correctIndex": 2,
+      "explanation": "Both statements are correct. The Supreme Court mandated that stem cell therapy for autism cannot be marketed as standard clinical practice and must be limited strictly to regulatory-approved clinical trials."
     },
     {
-      "question": "What is the primary objective of 'SIM-binding' tech proposed by telecommunication regulators?",
+      "question": "With reference to Public Sector Banks (PSBs) in India, what is the current statutory cap on Foreign Direct Investment (FDI)?",
       "options": [
-        "To allow dual SIM devices to run unlimited cellular data networks",
-        "To ensure messaging applications operate only when the physical SIM/eSIM is present in the device",
-        "To automatically encrypt all SMS communications through satellite networks",
-        "To link Aadhaar biometric data directly to internet protocol addresses"
+        "15%",
+        "20%",
+        "49%",
+        "74%"
       ],
       "correctIndex": 1,
-      "explanation": "SIM-binding binds instant messaging apps directly to the active SIM inside the phone, preventing fraudsters from running messaging accounts remotely after abandoning physical SIMs."
+      "explanation": "The current permissible FDI limit in Public Sector Banks is capped at 20%, though the Union Government has proposed legislation to increase this limit up to 49%."
     },
     {
-      "question": "The term 'Post-Quantum Cryptography' (PQC), often seen in the news recently, relates to:",
+      "question": "The term 'Chilla-i-Kalan', frequently seen in news during winter months, is associated with which region of India?",
       "options": [
-        "Developing software for deep-space radio communications",
-        "Securing digital systems against decryption attacks by future quantum computers",
-        "Upgrading 5G telecommunication towers to 6G networks",
-        "Standardizing blockchain databases for land registration"
+        "Lahaul and Spiti",
+        "Kashmir Valley",
+        "Tawang",
+        "Uttarkashi"
       ],
       "correctIndex": 1,
-      "explanation": "PQC refers to cryptographic algorithms engineered to withstand the computational capabilities of advanced quantum computers."
-    }
-  ],
-  "schemes": [
+      "explanation": "'Chilla-i-Kalan' denotes the 40-day period of intense winter cold experienced in the Kashmir Valley."
+    },
     {
-      "name": "Horizon Europe Program",
-      "ministry": "European Commission (International Partner: Ministry of Science and Technology, India)",
-      "beneficiaries": "Researchers, academic institutions, and technology innovators across member and associated countries.",
-      "objective": "To facilitate joint scientific research, tackle global environmental and socio-economic challenges, and drive technological innovation.",
-      "keyFeatures": [
-        "Focuses on scientific excellence, global challenges, and industrial competitiveness.",
-        "Allows international research collaboration across associated non-EU member states like India."
+      "question": "Consider the following statements regarding the Himalayan Ibex:\n1. It is native to the high-altitude regions of the Himalayan range.\n2. It is listed as a protected species under Indian wildlife laws.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
       ],
-      "funding": "€93.5 Billion (2021-2027 budget frame)",
-      "upscRelevance": "High relevance for GS-II and GS-III regarding international technology transfer, collaborative R&D, and innovation policy."
+      "correctIndex": 2,
+      "explanation": "Both statements are correct. The Himalayan Ibex inhabits high mountain regions and receives strict legal protection against poaching under India's Wildlife Protection Act."
     }
   ],
+  "schemes": [],
   "mainsEnrichment": [
     {
-      "topic": "Bilateral Trade & Economic Integration",
+      "topic": "Bioethics and Medical Governance",
       "points": [
-        "India-EU FTA encompasses nearly 2 billion consumers and 25% of global Gross Domestic Product (GDP).",
-        "Immediate removal of tariffs on 90.7% of Indian export lines strengthens labor-surplus sectors such as textiles, leather goods, and handicrafts."
+        "Judicial interventions restricting unproven stem cell therapies reinforce evidence-based medicine and safeguard vulnerable patients from commercial exploitation.",
+        "Clinical practices involving emerging healthcare technologies require strict oversight by statutory bodies like the ICMR to preserve public trust."
       ]
     },
     {
-      "topic": "Financial System Cybersecurity",
+      "topic": "Banking Reforms & Sovereign Control",
       "points": [
-        "RBI panel mandates adoption of Post-Quantum Cryptography (PQC) standards by 2029 to neutralize quantum decryption threats to commercial banking architecture."
+        "Proposals to raise FDI in Public Sector Banks to 49% aim to meet Basel III capital standards while preserving state management control.",
+        "Balancing foreign equity entry with national financial stability remains crucial to prevent excessive exposure to external global shocks."
       ]
     }
   ],
   "whatToRemember": [
-    "India and the European Union signed a landmark Free Trade Agreement covering 2 billion people, granting duty-free access to over 90% of Indian exports.",
-    "The RBI panel has recommended a 2029 deadline for Indian financial institutions to transition to Post-Quantum Cryptography (PQC).",
-    "G20 Miami Summit concluded with the Doral Declaration without full consensus due to Brazil's dissent over omissions of climate and conflict resolution commitments.",
-    "DoT is pushing for SIM-binding technology to prevent online financial fraud and remote account operation by cybercriminals.",
-    "A new bat subspecies, 'Nellai Golden Leaf-nosed Bat', was discovered in the Tirunelveli district of the Western Ghats."
+    "The Supreme Court restricted commercial stem cell therapy for autism, permitting it exclusively within regulatory-approved clinical trials.",
+    "The Central Government plans to table a Bill raising the FDI ceiling in Public Sector Banks from 20% to 49%.",
+    "India and Canada are finalizing a CEPA trade agreement featuring a $250 billion long-term FDI commitment.",
+    "NCPCR issued draft guidelines regulating children's usage of social media platforms, AI services, and online games.",
+    "NITI Aayog has recommended granting official infrastructure status to the dredging sector to strengthen maritime logistics.",
+    "Monsoon deficits in northwestern India have shifted winter bird migration patterns, increasing flocks at Kerala wetland habitats."
   ]
 }
