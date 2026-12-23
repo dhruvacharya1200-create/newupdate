@@ -1,324 +1,362 @@
 {
-  "date": "2026-12-20",
-  "updatedAt": "2026-12-20T09:43:10.813Z",
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-23T10:41:57.500Z",
   "frontPage": [
     {
-      "headline": "Supreme Court Directs Restriction of Stem Cell Therapy for Autism to Approved Clinical Trials",
+      "headline": "Parliament considers Goods and Services Tax amendment bills to reduce compliance burdens and decriminalise minor offences",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/health/stem-cell-therapy-for-autism-what-the-supreme-court-wants-the-government-to-stop-and-why-explained/article71829772.ece"
+          "url": "https://www.thehindu.com/business/Economy/winter-session-of-parliament-nirmala-sitharaman-introduces-three-gst-amendment-bills-in-lok-sabha/article71840683.ece"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece"
         }
       ],
-      "date": "2026-12-20",
+      "date": "2026-12-23",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Indian Economy and Tax Reforms",
+      "summary": "The Union government introduced three Goods and Services Tax (GST) Amendment Bills in the Lok Sabha. Key provisions include stripping GST officers of arrest powers, raising the monetary threshold for criminal prosecution to ₹5 crore, and eliminating small tax demand notices below ₹10,000.",
+      "whyItMatters": "This directly relates to ease of doing business, rationalisation of tax administration, and reducing tax terrorism. For Mains, it is a key example of statutory tax governance reforms."
+    },
+    {
+      "headline": "Health Ministry expands National Policy for Rare Diseases to cover 68 conditions",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/health/five-more-conditions-brought-under-national-policy-for-rare-diseases/article71845014.ece"
+        }
+      ],
+      "date": "2026-12-23",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
       "topic": "Issues Relating to Development and Management of Social Sector/Health",
-      "summary": "Following intervention from the Supreme Court, the Central Government has restricted the commercial use of stem cell therapy for Autism Spectrum Disorder (ASD), permitting it solely within accredited, ethical clinical trials. The decision aims to curb unproven claims by private clinics and safeguard patients from non-evidence-based treatments.",
-      "whyItMatters": "This order highlights the bioethical standards, medical regulation, and patient protection framework in India. ASPIRANTS should connect this with GS II Health governance and GS III Bio-technology ethics."
+      "summary": "The Centre added five more medical conditions to the National Policy for Rare Diseases (NPRD), bringing the total coverage to 68 disorders. Eligible patients can access financial assistance up to ₹50 lakh across 16 designated Centres of Excellence.",
+      "whyItMatters": "Crucial for GS II questions on healthcare equity, government social welfare policies, and the financial burden of tertiary health conditions on vulnerable populations."
     },
     {
-      "headline": "Government Proposes Raising Foreign Direct Investment Limit in Public Sector Banks to 49%",
+      "headline": "Civil society groups oppose proposed patent act amendments over affordable medicine concerns",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/bank-union-opposes-bill-to-raise-limit-of-fdi-in-psu-banks-threatens-strike/article71835513.ece"
-        },
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/psb-foreign-investment-ceiling-may-rise-to-49/articleshow/136862185.cms"
+          "url": "https://www.thehindu.com/sci-tech/health/patient-groups-flag-threat-to-affordable-medicine-access-in-proposed-patent-reforms/article71845011.ece"
         }
       ],
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "gsPaper": "GS III",
-      "relevance": "Both",
+      "relevance": "Mains",
       "importance": "High",
-      "topic": "Indian Economy and Mobilization of Resources",
-      "summary": "The Union Government is preparing legislative changes to increase the ceiling on Foreign Direct Investment (FDI) in Public Sector Banks (PSBs) from 20% to 49% while maintaining majority public ownership. Bank unions have raised objections, voicing concerns over gradual privatisation and systemic risks.",
-      "whyItMatters": "Foreign investment limits in public sector financial institutions directly relate to capital adequacy, banking reforms, and state control over essential public services."
+      "topic": "Intellectual Property Rights",
+      "summary": "Patient advocacy groups have raised strong objections to NITI Aayog panel recommendations that suggest limiting pre-grant patent opposition mechanisms and extending patent terms. Critics warn these steps could delay generic medicine availability and compromise public health safety.",
+      "whyItMatters": "IPR reforms versus public health access (TRIPS flexibility and Section 3(d) of the Indian Patents Act) is a classic recurring theme in UPSC GS III."
     },
     {
-      "headline": "India-Canada Free Trade Talks Progress with $250 Billion Long-Term Investment Commitment",
+      "headline": "Lok Sabha extends deadline for Joint Committee reviewing Bill on disqualification of jailed leaders",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/how-significant-is-the-india-canada-cepa-explained/article71831615.ece"
+          "url": "https://www.thehindu.com/news/national/lok-sabha-gives-joint-panel-examining-bill-to-remove-jailed-pm-cms-more-time-to-submit-report/article71848272.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/india-gets-250-billion-fdi-commitment-from-canada-piyush-goyal/articleshow/136862182.cms"
+          "url": "https://timesofindia.indiatimes.com/india/lok-sabha-panel-gets-more-time-to-examine-Bill-on-removing-PM-cms-jailed-for-30-days/articleshow/136976123.cms"
         }
       ],
-      "date": "2026-12-20",
-      "gsPaper": "GS II & III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Bilateral Agreements involving India and India's Interests",
-      "summary": "Negotiations surrounding the Comprehensive Economic Partnership Agreement (CEPA) between India and Canada have advanced, including a long-term foreign investment pledge of $250 billion over 15 years. The agreement aims to boost trade in clean energy, critical minerals, technology, and services while shielding domestic agricultural sensitivities.",
-      "whyItMatters": "Demonstrates diplomatic resilience and economic recalibration in trade policy, addressing both market access and supply chain resilience for critical inputs."
-    },
-    {
-      "headline": "NCPCR Finalises Draft Guidelines for Regulating Children's Social Media and Digital Platform Use",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece"
-        }
-      ],
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "Medium",
-      "topic": "Mechanisms, Laws, Institutions and Bodies constituted for Protection of Vulnerable Sections",
-      "summary": "The National Commission for Protection of Child Rights (NCPCR) has finalized draft guidelines aimed at limiting exposure and risks for minors using online social networks, AI platforms, and online gaming. The measures introduce stringent age-verification requirements and parental consent controls for platforms operating in India.",
-      "whyItMatters": "Balancing digital access with child protection is an emerging public policy priority, touching upon statutory powers of child-rights commissions and platform liability."
+      "topic": "Salient Features of the Representation of People's Act",
+      "summary": "The Lok Sabha adopted a motion extending the deadline for the Joint Parliamentary Committee examining a legislative proposal to remove a sitting Prime Minister, Chief Minister, or Minister detained in jail for 30 consecutive days.",
+      "whyItMatters": "Pertains to probity in governance, constitutional morality, executive accountability, and legislative provisions governing disqualifications."
     },
     {
-      "headline": "Monsoon Deficit Triggers Altered Avian Migration Patterns to Kerala Wetlands",
+      "headline": "SEBI lowers SME IPO application threshold to ₹1 lakh and permits single-share trading",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/sebi-announces-key-reforms-for-smes-ipo-application-size-halved-to-rs-1-lakh-single-share-trading-allowed/articleshow/136953502.cms"
+        }
+      ],
+      "date": "2026-12-23",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "Medium",
+      "topic": "Regulatory Bodies and Capital Markets",
+      "summary": "The Securities and Exchange Board of India approved key structural reforms for Small and Medium Enterprise (SME) listings, halving the minimum application size to ₹1 lakh and permitting single-share trading while establishing mandatory post-listing market capitalization limits.",
+      "whyItMatters": "Highlights regulatory interventions by SEBI to enhance liquidity, protect retail investors, and deepen capital markets for smaller enterprises."
+    },
+    {
+      "headline": "Disposal of bank loan write-offs drops to five-year low as recoveries improve",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/why-monsoon-deficit-in-parts-of-northwestern-india-is-driving-more-migratory-birds-to-keralam-this-season/article71834340.ece"
+          "url": "https://www.thehindu.com/business/Economy/bank-loan-write-offs-fell-to-five-year-low-of-136-lakh-crore-in-2025-26-even-as-recoveries-rose/article71844204.ece"
         }
       ],
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "gsPaper": "GS III",
-      "relevance": "Prelims",
+      "relevance": "Both",
       "importance": "Medium",
-      "topic": "Conservation, Environmental Pollution and Degradation",
-      "summary": "A monsoon rainfall deficit in parts of northwestern India, influenced by climate anomalies, has led to shrinking migratory bird habitats in traditional stopovers. Consequently, wetland sites in Kerala are experiencing a higher-than-usual influx of migratory species seeking suitable foraging habitats.",
-      "whyItMatters": "Highlights ecological linkages between climate phenomena (such as El Niño), seasonal rainfall variability, and migratory bird pathways in India."
-    },
-    {
-      "headline": "NITI Aayog Recommends Infrastructure Status for India's Dredging Sector",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/infrastructure-push-for-dredgers-but-who-gains-the-most/article71830206.ece"
-        }
-      ],
-      "date": "2026-12-20",
-      "gsPaper": "GS III",
-      "relevance": "Mains",
-      "importance": "Medium",
-      "topic": "Infrastructure: Ports, Waterways and Transport",
-      "summary": "NITI Aayog has proposed granting official infrastructure status to the dredging industry to facilitate easier access to long-term financing and boost domestic port capacity. The initiative is linked to expanding national waterways and maintaining navigable depths at major maritime ports.",
-      "whyItMatters": "Important for maritime logistics, inland water transport efficiency, and coastal economic corridor development."
+      "topic": "Banking Sector and Non-Performing Assets",
+      "summary": "Data presented to Parliament showed that bank loan write-offs fell to a five-year low of ₹1.36 lakh crore in FY26, driven by higher asset recoveries and healthier balance sheets across Public Sector Banks.",
+      "whyItMatters": "Demonstrates the effectiveness of structural banking reforms, IBC recovery mechanisms, and improved asset quality in the Indian financial sector."
     }
   ],
   "gs1": [
     {
-      "headline": "Arrival of 'Chilla-i-Kalan' Marks 40-Day Period of Extreme Winter in Kashmir",
+      "headline": "Paleontologists discover 66-million-year-old fossil turtle species in Belagavi district",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/40-days-of-harsh-cold-kashmir-prepares-for-chilla-i-kalan-amid-fresh-rain-snow-forecast/article71837632.ece"
+          "url": "https://www.thehindu.com/news/national/karnataka/ancient-turtle-species-discovered-in-gokak-in-belagavi-in-lucky-accident/article71847841.ece"
         }
       ],
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "gsPaper": "GS I",
       "relevance": "Prelims",
       "importance": "Medium",
-      "topic": "Geographical Features and their Location",
-      "summary": "The Kashmir Valley is preparing for 'Chilla-i-Kalan', the traditional 40-day winter period characterized by sub-zero temperatures, heavy snowfall, and freezing of water bodies. It is followed by shorter, milder cold snaps known locally as 'Chilla-i-Khurd' and 'Chilla-i-Bachha'.",
-      "whyItMatters": "Cultural geography and regional meteorological phenomena frequently figure in Prelims identification questions."
+      "topic": "Geology and Evolutionary History",
+      "summary": "Researchers discovered fossilized remains of an ancient turtle species named 'Gokakelys eos' near Gokak in Belagavi, Karnataka. Studies suggest the species inhabited the region during a period of major geological upheaval roughly 66 million years ago around the Cretaceous-Paleogene boundary.",
+      "whyItMatters": "Offers insights into India's continental drift, Deccan trap volcanism impacts, and prehistoric biodiversity."
     }
   ],
   "gs2": [
     {
-      "headline": "Supreme Court Rules Short-Term Cohabitation Does Not Automatically Grant Statutory Maintenance",
+      "headline": "Government confirms Census 2027 will capture 21 benchmark disability categories",
       "sources": [
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/cant-claim-maintenance-after-brief-live-in-says-supreme-court/articleshow/136884975.cms"
+          "url": "https://timesofindia.indiatimes.com/india/census-2027-to-cover-all-21-disabilities-under-9-broad-categories-centre-tells-rajya-sabha/articleshow/136976847.cms"
         }
       ],
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "gsPaper": "GS II",
       "relevance": "Both",
-      "importance": "Medium",
-      "topic": "Judiciary and Social Justice",
-      "summary": "The Supreme Court has clarified that brief live-in relationships without evidence of long-term cohabitation or domestic partnership cannot form the basis for financial maintenance claims under personal and welfare laws. The court emphasized distinguishing casual cohabitation from relationships 'in the nature of marriage'.",
-      "whyItMatters": "Clarifies legal standards regarding domestic relations, social protection, and rights of partners under Indian law."
+      "importance": "High",
+      "topic": "Welfare Schemes for Vulnerable Sections",
+      "summary": "The Union government informed the Rajya Sabha that Census 2027 will record all 21 benchmark disabilities specified under the Rights of Persons with Disabilities (RPwD) Act, 2016, structured under 9 broad functional categories.",
+      "whyItMatters": "Data collection precision is essential for targeted policy intervention and social justice design under GS II."
     },
     {
-      "headline": "India Reciprocates EU Banking Access under Proposed Trade Negotiations",
+      "headline": "Ministry of Electronics and Information Technology summons Meta over platform content takedowns",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece"
+          "url": "https://www.thehindu.com/news/national/government-summons-meta-over-takedowns-blockings-of-posts-on-instagram-facebook/article71844840.ece"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/government-summons-meta-over-takedowns-of-posts-on-facebook-instagram/articleshow/136948343.cms"
         }
       ],
-      "date": "2026-12-20",
-      "gsPaper": "GS II & III",
-      "relevance": "Mains",
-      "importance": "Medium",
-      "topic": "Bilateral, Regional and Global Groupings involving India",
-      "summary": "As part of the ongoing India-EU Free Trade Agreement deliberations, India has agreed to permit European Union banks to set up up to 15 branches over four years. In exchange, Indian digital financial service providers and fintech firms will gain improved entry into European markets.",
-      "whyItMatters": "Reflects trade-offs in services trade negotiations, focusing on banking regulations, financial inclusion, and international market access."
+      "date": "2026-12-23",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Government Policies and Interventions / IT Rules",
+      "summary": "MeitY summoned senior executives from Meta to explain widespread automated post removals and account blockings on Instagram and Facebook, seeking compliance clarity regarding Information Technology Rules and free speech protections.",
+      "whyItMatters": "Highlights digital governance, algorithmic oversight, intermediary accountability, and state surveillance vs user rights."
     }
   ],
   "gs3": [
     {
-      "headline": "RBI Monetary Policy Committee Maintains Tightening Stance Amid Inflationary Concerns",
+      "headline": "India's crude oil import bill surges by 54% despite 6.2% fall in physical volumes",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/future-rate-action-to-be-data-driven-mpc/articleshow/136862184.cms"
+          "url": "https://www.thehindu.com/business/Economy/crude-oil-imports-fall-62-but-import-bill-surges-54/article71846386.ece"
         }
       ],
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Indian Economy and issues relating to Growth, Development and Inflation",
-      "summary": "Minutes from the Reserve Bank of India’s Monetary Policy Committee (MPC) meeting confirm a majority vote to maintain a policy rate hike to control headline inflation. MPC members highlighted that monetary policy decisions will remain strictly data-driven while assessing risks to economic growth.",
-      "whyItMatters": "Central bank interest rate decisions directly affect inflation dynamics, liquidity management, and economic growth policy."
+      "topic": "Energy Security and Macroeconomic Indicators",
+      "summary": "Official statistics reveal a sharp 54% increase in India's total crude oil import expenditure despite a 6.2% drop in physical import volume, underscoring severe terms-of-trade pressure caused by elevated international oil prices and West Asian supply chain disruptions.",
+      "whyItMatters": "Directly impacts the Current Account Deficit (CAD), rupee stability, imported inflation, and overall fiscal management."
     },
     {
-      "headline": "SEBI Mandates Uniform Risk Disclaimers Across All Advertised Financial Products",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/not-just-mutual-funds-regulator-widens-risk-disclaimer/articleshow/136862187.cms"
-        }
-      ],
-      "date": "2026-12-20",
-      "gsPaper": "GS III",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "Regulatory Frameworks and Financial Sector Reforms",
-      "summary": "The Securities and Exchange Board of India (SEBI) has expanded market risk disclosure requirements beyond mutual funds to cover all registered intermediaries, including stockbrokers, investment advisers, and bond platforms. Advertisements across media types will be mandated to display standardized risk warnings.",
-      "whyItMatters": "Enhances investor protection mechanisms and transparency in retail financial services."
-    },
-    {
-      "headline": "Commercial Satellite Constellations Present Cyber-Vulnerabilities for Sovereign Defence",
+      "headline": "Centre approves four major projects under national Coal Gasification Scheme",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece"
+          "url": "https://www.thehindu.com/business/Economy/four-projects-approved-under-37500-crore-coal-gasification-scheme/article71842420.ece"
         }
       ],
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "gsPaper": "GS III",
-      "relevance": "Mains",
+      "relevance": "Both",
       "importance": "Medium",
-      "topic": "Basics of Cyber Security; Awareness in the field of Space",
-      "summary": "The proliferation of mega-constellations of low-Earth orbit satellites managed by private corporations provides enhanced operational resilience but creates dependencies on external infrastructure. Analysts highlight the necessity for nations like India to foster sovereign space infrastructure to safeguard strategic autonomy.",
-      "whyItMatters": "Crucial for analyzing the intersection of space technology, private sector involvement in critical national infrastructure, and national security."
+      "topic": "Infrastructure, Energy and Environment",
+      "summary": "The Ministry of Coal approved four commercial projects under the ₹37,500-crore financial assistance incentive scheme to promote coal gasification, aiming to reduce dependence on imported natural gas and chemical feedstocks.",
+      "whyItMatters": "Coal gasification helps achieve cleaner energy transitions while utilizing indigenous coal reserves, supporting India's dual climate and energy independence goals."
+    },
+    {
+      "headline": "Marine scientists launch national survey as El Niño threatens mass coral bleaching",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/divers-from-kutch-to-andamans-join-survey-of-corals-during-el-nino/article71846240.ece"
+        }
+      ],
+      "date": "2026-12-23",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Conservation, Environmental Pollution and Degradation",
+      "summary": "Divers and marine ecologists have initiated underwater reef assessments stretching from the Gulf of Kutch to the Andaman Islands to monitor thermal stress on coral reefs brought by a record-breaking El Niño event.",
+      "whyItMatters": "Coral bleaching is a critical environmental topic covering biodiversity loss, ocean warming, and coastal ecosystems resilience."
+    },
+    {
+      "headline": "CCMB scientists uncover genetic and physiological mechanisms behind African catfish resilience",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/science/ccmb-unlocks-african-catfishs-survival-secrets/article71844936.ece"
+        }
+      ],
+      "date": "2026-12-23",
+      "gsPaper": "GS III",
+      "relevance": "Prelims",
+      "importance": "Medium",
+      "topic": "Biotechnology and Science Innovations",
+      "summary": "Researchers at the Centre for Cellular and Molecular Biology (CCMB) decoded the genetic mechanisms enabling the invasive African catfish (Clarias gariepinus) to breathe atmospheric air, move across land, and survive extreme hypoxia during droughts.",
+      "whyItMatters": "Invasive alien species and evolutionary adaptations are high-frequency topics in Prelims Science & Environment."
     }
   ],
   "gs4": [],
   "prelimsRadar": [
     {
-      "fact": "Chilla-i-Kalan",
-      "category": "Terminology",
-      "detail": "Refers to the traditional 40-day period of severe winter cold in the Kashmir region, running from late December to late January."
-    },
-    {
-      "fact": "Himalayan Ibex (Capra sibirica)",
+      "fact": "Gokakelys eos",
       "category": "Species",
-      "detail": "A wild goat species native to high-altitude mountain ranges of Central Asia and the Himalayas; protected under Schedule I of India's Wild Life (Protection) Act, 1972."
+      "detail": "An ancient extinct turtle species discovered in Gokak, Belagavi district (Karnataka), dating back approximately 66 million years to the Cretaceous-Paleogene boundary."
     },
     {
-      "fact": "Paramapadha Vaasal",
-      "category": "Terminology",
-      "detail": "The 'Gateway to Salvation' at Sri Ranganathaswamy Temple in Srirangam, opened specifically during the Vaikunta Ekadasi festival."
-    },
-    {
-      "fact": "Plains-wanderer (Pedionomus torquatus)",
+      "fact": "African Catfish (Clarias gariepinus)",
       "category": "Species",
-      "detail": "A small, ground-dwelling bird species endemic to Australia, currently classified as Critically Endangered on the IUCN Red List."
+      "detail": "An invasive freshwater fish capable of air-breathing and overland locomotion during severe hypoxia, whose genomic traits were recently mapped by CCMB."
     },
     {
-      "fact": "Experimental Breeder Reactor-I (EBR-I)",
-      "category": "Terminology",
-      "detail": "Historical nuclear facility located in Idaho, USA, which in 1951 became the first reactor to produce a usable amount of electricity using nuclear power."
-    },
-    {
-      "fact": "Brachistosternus ascotan",
+      "fact": "Himalayan Krait",
       "category": "Species",
-      "detail": "A newly identified species of fluorescent scorpion found inhabiting high-altitude volcanic terrains in the Atacama Desert in Chile."
+      "detail": "A highly venomous snake whose low-altitude elevation presence (154 metres above sea level) was newly documented inside Assam's Dehing Patkai National Park."
+    },
+    {
+      "fact": "Wax Lake Delta",
+      "category": "Places",
+      "detail": "A growing river delta in Louisiana (USA) studied for its natural channel network that deposits sediment internally, keeping islands above rising sea levels."
+    },
+    {
+      "fact": "Supermoon",
+      "category": "Terminology",
+      "detail": "An astronomical event that occurs when a full moon coincides with the moon's closest approach to Earth (perigee) along its elliptical orbit."
+    },
+    {
+      "fact": "RPwD Act 2016 Benchmark Disabilities",
+      "category": "Schemes",
+      "detail": "The Rights of Persons with Disabilities Act mandates recognition of 21 benchmark disabilities, all of which are set to be covered in Census 2027."
     }
   ],
   "quiz": [
     {
-      "question": "Regarding the clinical applications of stem cell therapy in India, consider the following statements:\n1. The Supreme Court of India has restricted the commercial use of stem cell therapy for Autism Spectrum Disorder.\n2. Stem cell treatments for autism are currently permitted only within approved clinical trials.\nWhich of the statements given above is/are correct?",
+      "question": "Regarding the recent proposed amendments to the Goods and Services Tax (GST) laws in Parliament, consider the following statements:\n1. The amendments seek to raise the threshold for criminal prosecution under GST to ₹5 crore.\n2. Arrest powers of GST officers have been entirely retained to curb tax evasion.\n3. Demand notices for minor tax discrepancies below ₹10,000 are proposed to be waived.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statement 1 is correct (prosecution threshold raised to ₹5 crore) and statement 3 is correct (waiving small notices below ₹10,000). Statement 2 is incorrect because the proposed bill removes the arrest powers of GST officers."
+    },
+    {
+      "question": "Consider the following statements regarding the National Policy for Rare Diseases (NPRD):\n1. Financial support under the policy is provided up to ₹50 lakh for eligible patients.\n2. Treatment under the policy can be availed at any registered private nursing home across India.\n\nWhich of the statements given above is/are correct?",
       "options": [
         "1 only",
         "2 only",
         "Both 1 and 2",
         "Neither 1 nor 2"
       ],
-      "correctIndex": 2,
-      "explanation": "Both statements are correct. The Supreme Court mandated that stem cell therapy for autism cannot be marketed as standard clinical practice and must be limited strictly to regulatory-approved clinical trials."
+      "correctIndex": 0,
+      "explanation": "Statement 1 is correct (up to ₹50 lakh financial support). Statement 2 is incorrect because treatment support is restricted to specified notified Centres of Excellence (currently 16)."
     },
     {
-      "question": "With reference to Public Sector Banks (PSBs) in India, what is the current statutory cap on Foreign Direct Investment (FDI)?",
+      "question": "The term 'Gokakelys eos', recently seen in news, refers to:",
       "options": [
-        "15%",
-        "20%",
-        "49%",
-        "74%"
+        "An invasive weed found in Western Ghats",
+        "An ancient fossilized turtle species discovered in Karnataka",
+        "A deep-sea coral reef discovered in the Andaman Sea",
+        "A newly identified exoplanet by ISRO"
       ],
       "correctIndex": 1,
-      "explanation": "The current permissible FDI limit in Public Sector Banks is capped at 20%, though the Union Government has proposed legislation to increase this limit up to 49%."
+      "explanation": "Gokakelys eos is a 66-million-year-old fossil turtle species discovered near Gokak in Belagavi, Karnataka."
     },
     {
-      "question": "The term 'Chilla-i-Kalan', frequently seen in news during winter months, is associated with which region of India?",
+      "question": "How many benchmark disabilities defined under the Rights of Persons with Disabilities Act, 2016, will be covered in Census 2027?",
       "options": [
-        "Lahaul and Spiti",
-        "Kashmir Valley",
-        "Tawang",
-        "Uttarkashi"
-      ],
-      "correctIndex": 1,
-      "explanation": "'Chilla-i-Kalan' denotes the 40-day period of intense winter cold experienced in the Kashmir Valley."
-    },
-    {
-      "question": "Consider the following statements regarding the Himalayan Ibex:\n1. It is native to the high-altitude regions of the Himalayan range.\n2. It is listed as a protected species under Indian wildlife laws.\nWhich of the statements given above is/are correct?",
-      "options": [
-        "1 only",
-        "2 only",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
+        "7",
+        "14",
+        "21",
+        "28"
       ],
       "correctIndex": 2,
-      "explanation": "Both statements are correct. The Himalayan Ibex inhabits high mountain regions and receives strict legal protection against poaching under India's Wildlife Protection Act."
+      "explanation": "Census 2027 will cover all 21 benchmark disabilities categorized under 9 broad heads as mandated by the RPwD Act, 2016."
     }
   ],
-  "schemes": [],
+  "schemes": [
+    {
+      "name": "National Policy for Rare Diseases (NPRD)",
+      "ministry": "Ministry of Health and Family Welfare",
+      "beneficiaries": "Patients suffering from rare diseases listed under Group 1, Group 2, and Group 3 of the policy",
+      "objective": "To provide financial assistance and specialized treatment infrastructure for rare medical conditions through designated Centres of Excellence.",
+      "keyFeatures": [
+        "One-time financial assistance of up to ₹50 lakh for treatment.",
+        "Treatment provided through 16 designated Centres of Excellence across India.",
+        "Coverage expanded to 68 rare medical conditions."
+      ],
+      "funding": "Centrally funded financial assistance directly provided to Centres of Excellence on behalf of patients.",
+      "upscRelevance": "GS II - Issues relating to public health, social protection, and health equity."
+    },
+    {
+      "name": "Financial Assistance Scheme for Coal Gasification Projects",
+      "ministry": "Ministry of Coal",
+      "beneficiaries": "Public Sector Undertakings and Private Sector Energy Enterprises",
+      "objective": "To foster commercial-scale coal gasification projects to produce syngas, chemicals, and clean fuel alternatives.",
+      "keyFeatures": [
+        "Total outlay of ₹37,500 crore.",
+        "Includes competitive bidding windows to allocate capital subsidies to eligible projects."
+      ],
+      "funding": "Central Government scheme providing viability gap support and incentives.",
+      "upscRelevance": "GS III - Clean energy transition, reduction in gas import dependencies, and industrial infrastructure."
+    }
+  ],
   "mainsEnrichment": [
     {
-      "topic": "Bioethics and Medical Governance",
+      "topic": "Tax Governance & Ease of Doing Business",
       "points": [
-        "Judicial interventions restricting unproven stem cell therapies reinforce evidence-based medicine and safeguard vulnerable patients from commercial exploitation.",
-        "Clinical practices involving emerging healthcare technologies require strict oversight by statutory bodies like the ICMR to preserve public trust."
+        "Decriminalising tax compliance by raising the GST prosecution limit to ₹5 crore reduces fear among genuine businesses and lowers burden on judiciary.",
+        "Eliminating low-value tax notices (under ₹10,000) prevents administrative overhead where tax collection costs exceed actual tax revenue recovered."
       ]
     },
     {
-      "topic": "Banking Reforms & Sovereign Control",
+      "topic": "Public Health & Generic Medicines",
       "points": [
-        "Proposals to raise FDI in Public Sector Banks to 49% aim to meet Basel III capital standards while preserving state management control.",
-        "Balancing foreign equity entry with national financial stability remains crucial to prevent excessive exposure to external global shocks."
+        "Civil society arguments stress that maintaining pre-grant opposition under Section 25(1) of Indian Patents Act is essential to prevent 'evergreening' of pharmaceutical patents and protect generic drug access."
       ]
     }
   ],
   "whatToRemember": [
-    "The Supreme Court restricted commercial stem cell therapy for autism, permitting it exclusively within regulatory-approved clinical trials.",
-    "The Central Government plans to table a Bill raising the FDI ceiling in Public Sector Banks from 20% to 49%.",
-    "India and Canada are finalizing a CEPA trade agreement featuring a $250 billion long-term FDI commitment.",
-    "NCPCR issued draft guidelines regulating children's usage of social media platforms, AI services, and online games.",
-    "NITI Aayog has recommended granting official infrastructure status to the dredging sector to strengthen maritime logistics.",
-    "Monsoon deficits in northwestern India have shifted winter bird migration patterns, increasing flocks at Kerala wetland habitats."
+    "GST Amendment Bills proposed raising prosecution thresholds to ₹5 crore and removing arrest powers of GST officers.",
+    "National Policy for Rare Diseases (NPRD) now covers 68 rare conditions with financial aid up to ₹50 lakh.",
+    "Census 2027 will include data collection on all 21 benchmark disabilities defined under RPwD Act 2016.",
+    "India's crude oil import bill rose 54% in FY26 despite a 6.2% drop in total physical import volumes.",
+    "SEBI halved SME IPO minimum application limits to ₹1 lakh and introduced single-share trading to boost market participation.",
+    "CCMB scientists decoded the genome of the resilient African catfish (Clarias gariepinus).",
+    "Gokakelys eos is a newly identified 66-million-year-old fossil turtle species from Belagavi, Karnataka."
   ]
 }
