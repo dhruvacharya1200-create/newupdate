@@ -1,115 +1,115 @@
 {
-  "date": "2026-12-23",
-  "updatedAt": "2026-12-23T10:41:57.500Z",
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-25T10:58:35.246Z",
   "frontPage": [
     {
-      "headline": "Parliament considers Goods and Services Tax amendment bills to reduce compliance burdens and decriminalise minor offences",
+      "headline": "Parliament passes three GST Bills removing arrest powers of tax officers and raising prosecution thresholds",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/winter-session-of-parliament-nirmala-sitharaman-introduces-three-gst-amendment-bills-in-lok-sabha/article71840683.ece"
-        },
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece"
-        }
-      ],
-      "date": "2026-12-23",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Indian Economy and Tax Reforms",
-      "summary": "The Union government introduced three Goods and Services Tax (GST) Amendment Bills in the Lok Sabha. Key provisions include stripping GST officers of arrest powers, raising the monetary threshold for criminal prosecution to ₹5 crore, and eliminating small tax demand notices below ₹10,000.",
-      "whyItMatters": "This directly relates to ease of doing business, rationalisation of tax administration, and reducing tax terrorism. For Mains, it is a key example of statutory tax governance reforms."
-    },
-    {
-      "headline": "Health Ministry expands National Policy for Rare Diseases to cover 68 conditions",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/health/five-more-conditions-brought-under-national-policy-for-rare-diseases/article71845014.ece"
-        }
-      ],
-      "date": "2026-12-23",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Issues Relating to Development and Management of Social Sector/Health",
-      "summary": "The Centre added five more medical conditions to the National Policy for Rare Diseases (NPRD), bringing the total coverage to 68 disorders. Eligible patients can access financial assistance up to ₹50 lakh across 16 designated Centres of Excellence.",
-      "whyItMatters": "Crucial for GS II questions on healthcare equity, government social welfare policies, and the financial burden of tertiary health conditions on vulnerable populations."
-    },
-    {
-      "headline": "Civil society groups oppose proposed patent act amendments over affordable medicine concerns",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/health/patient-groups-flag-threat-to-affordable-medicine-access-in-proposed-patent-reforms/article71845011.ece"
-        }
-      ],
-      "date": "2026-12-23",
-      "gsPaper": "GS III",
-      "relevance": "Mains",
-      "importance": "High",
-      "topic": "Intellectual Property Rights",
-      "summary": "Patient advocacy groups have raised strong objections to NITI Aayog panel recommendations that suggest limiting pre-grant patent opposition mechanisms and extending patent terms. Critics warn these steps could delay generic medicine availability and compromise public health safety.",
-      "whyItMatters": "IPR reforms versus public health access (TRIPS flexibility and Section 3(d) of the Indian Patents Act) is a classic recurring theme in UPSC GS III."
-    },
-    {
-      "headline": "Lok Sabha extends deadline for Joint Committee reviewing Bill on disqualification of jailed leaders",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/lok-sabha-gives-joint-panel-examining-bill-to-remove-jailed-pm-cms-more-time-to-submit-report/article71848272.ece"
+          "url": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/lok-sabha-panel-gets-more-time-to-examine-Bill-on-removing-PM-cms-jailed-for-30-days/articleshow/136976123.cms"
+          "url": "https://timesofindia.indiatimes.com/business/india-business/lok-sabha-clears-gst-bills-officials-to-lose-powers-to-arrest/articleshow/137031558.cms"
         }
       ],
-      "date": "2026-12-23",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "Medium",
-      "topic": "Salient Features of the Representation of People's Act",
-      "summary": "The Lok Sabha adopted a motion extending the deadline for the Joint Parliamentary Committee examining a legislative proposal to remove a sitting Prime Minister, Chief Minister, or Minister detained in jail for 30 consecutive days.",
-      "whyItMatters": "Pertains to probity in governance, constitutional morality, executive accountability, and legislative provisions governing disqualifications."
-    },
-    {
-      "headline": "SEBI lowers SME IPO application threshold to ₹1 lakh and permits single-share trading",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/sebi-announces-key-reforms-for-smes-ipo-application-size-halved-to-rs-1-lakh-single-share-trading-allowed/articleshow/136953502.cms"
-        }
-      ],
-      "date": "2026-12-23",
+      "date": "2026-12-25",
       "gsPaper": "GS III",
       "relevance": "Both",
-      "importance": "Medium",
-      "topic": "Regulatory Bodies and Capital Markets",
-      "summary": "The Securities and Exchange Board of India approved key structural reforms for Small and Medium Enterprise (SME) listings, halving the minimum application size to ₹1 lakh and permitting single-share trading while establishing mandatory post-listing market capitalization limits.",
-      "whyItMatters": "Highlights regulatory interventions by SEBI to enhance liquidity, protect retail investors, and deepen capital markets for smaller enterprises."
+      "importance": "High",
+      "topic": "Taxation Reforms & Ease of Doing Business",
+      "summary": "The Lok Sabha cleared three GST amendment bills aimed at rationalizing tax administration. Key provisions include revoking the powers of GST officials to arrest offenders, increasing the monetary threshold for criminal prosecution to ₹5 crore, and waiving tax demand notices under ₹10,000.",
+      "whyItMatters": "Demonstrates structural tax governance reform to reduce compliance burdens, curb inspector raj, and enhance the ease of doing business in India."
     },
     {
-      "headline": "Disposal of bank loan write-offs drops to five-year low as recoveries improve",
+      "headline": "US reviews offshoring of corporate jobs, creating headwinds for India's Global Capability Centres",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/bank-loan-write-offs-fell-to-five-year-low-of-136-lakh-crore-in-2025-26-even-as-recoveries-rose/article71844204.ece"
+          "url": "https://www.thehindu.com/videos/trumps-new-job-order-is-indias-it-sector-at-risk/article71856183.ece"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/trump-turns-spotlight-on-indias-gcc-engine/articleshow/137031333.cms"
         }
       ],
-      "date": "2026-12-23",
+      "date": "2026-12-25",
       "gsPaper": "GS III",
       "relevance": "Both",
+      "importance": "High",
+      "topic": "Effects of Liberalization & Foreign Trade Policies",
+      "summary": "The US administration has ordered a formal review into the practice of American companies offshoring jobs through Global Capability Centres (GCCs). The move presents a strategic risk to India's $100-billion GCC industry, which serves as a vital component of the national IT and service-export framework.",
+      "whyItMatters": "Connects directly to trade vulnerability, services exports, and protectionist policy shifts in major trading partner economies."
+    },
+    {
+      "headline": "SEBI revokes Additional Disclosure Framework for FPIs to simplify investment procedures",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Economy/sebis-disclosure-rollback-ease-of-investment-at-the-cost-of-market-transparency/article71855539.ece"
+        }
+      ],
+      "date": "2026-12-25",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Capital Market Regulation",
+      "summary": "The Securities and Exchange Board of India (SEBI) has scrapped the Additional Disclosure Framework (ADF) for Foreign Portfolio Investors (FPIs) during its 216th board meeting. While intended to facilitate capital inflow and lower compliance barriers, the decision has reignited discussions on balancing market access with transparency.",
+      "whyItMatters": "Crucial for understanding regulatory balance between market transparency, oversight of beneficial ownership, and foreign capital facilitation."
+    },
+    {
+      "headline": "Sri Lankan Tamil refugees in India ineligible for citizenship, Foreign Secretary confirms to panel",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/no-provision-for-sri-lankan-tamil-refugees-in-tn-to-acquire-indian-citizenship-foreign-secretary-tells-parliamentary-panel/article71856109.ece"
+        }
+      ],
+      "date": "2026-12-25",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Citizenship & Refugee Policy",
+      "summary": "India's Foreign Secretary informed the Parliamentary Standing Committee on External Affairs that Sri Lankan Tamil refugees residing in Tamil Nadu are not eligible for Indian citizenship under current legal frameworks. However, the government clarified that visa penalties are not being imposed on these populations.",
+      "whyItMatters": "Pertains to constitutional provisions regarding citizenship, international refugee norms, human rights, and regional bilateral diplomacy."
+    },
+    {
+      "headline": "Centre notifies 2001 Census figures to facilitate ST assembly reservations in Goa",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/videos/goa-assembly-polls-2027-centre-notifies-133-lakh-st-population-under-new-reservation-law/article71856195.ece"
+        }
+      ],
+      "date": "2026-12-25",
+      "gsPaper": "GS II",
+      "relevance": "Prelims",
       "importance": "Medium",
-      "topic": "Banking Sector and Non-Performing Assets",
-      "summary": "Data presented to Parliament showed that bank loan write-offs fell to a five-year low of ₹1.36 lakh crore in FY26, driven by higher asset recoveries and healthier balance sheets across Public Sector Banks.",
-      "whyItMatters": "Demonstrates the effectiveness of structural banking reforms, IBC recovery mechanisms, and improved asset quality in the Indian financial sector."
+      "topic": "Electoral Reforms & Affirmative Action",
+      "summary": "The Union Government has formally notified the 2001 Census data reflecting Goa's Scheduled Tribe population of 1.33 lakh (9.9% of the state's population). The notification fulfills a statutory requirement under the Readjustment of Representation of Scheduled Tribes in Assembly Constituencies framework ahead of upcoming assembly polls.",
+      "whyItMatters": "Highlights constitutional mechanics of delimitation, seat reservation for Scheduled Tribes, and census notification procedures."
+    },
+    {
+      "headline": "Trapped workers in Meghalaya highlight persistent illegality of rat-hole coal mining",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece"
+        }
+      ],
+      "date": "2026-12-25",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Environmental Governance & Disaster Management",
+      "summary": "An accident in East Jaintia Hills, Meghalaya, trapped multiple laborers in an illegal rat-hole coal mine. The incident underscores ongoing compliance and enforcement challenges following National Green Tribunal bans on unscientific coal extraction methods in the region.",
+      "whyItMatters": "Exposes gaps between judicial prohibitions, local economic realities, labor safety, and ecological conservation in fragile ecosystems."
     }
   ],
   "gs1": [
     {
-      "headline": "Paleontologists discover 66-million-year-old fossil turtle species in Belagavi district",
+      "headline": "Fossil discovery of 66-million-year-old turtle species 'Gokakelys eos' in Karnataka",
       "sources": [
         {
           "name": "The Hindu",
@@ -120,243 +120,171 @@
       "gsPaper": "GS I",
       "relevance": "Prelims",
       "importance": "Medium",
-      "topic": "Geology and Evolutionary History",
-      "summary": "Researchers discovered fossilized remains of an ancient turtle species named 'Gokakelys eos' near Gokak in Belagavi, Karnataka. Studies suggest the species inhabited the region during a period of major geological upheaval roughly 66 million years ago around the Cretaceous-Paleogene boundary.",
-      "whyItMatters": "Offers insights into India's continental drift, Deccan trap volcanism impacts, and prehistoric biodiversity."
+      "topic": "Geology & Paleontology",
+      "summary": "Paleontologists published findings on 'Gokakelys eos', a newly discovered ancient turtle fossil found in Gokak, Belagavi district. The specimen dates back approximately 66 million years to the Cretaceous-Paleogene boundary, a period marked by volcanic activity in the Deccan Traps.",
+      "whyItMatters": "Provides insights into paleoclimatology, continental drift, and evolutionary adaptation during mass extinction events in the Indian subcontinent."
     }
   ],
   "gs2": [
     {
-      "headline": "Government confirms Census 2027 will capture 21 benchmark disability categories",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/census-2027-to-cover-all-21-disabilities-under-9-broad-categories-centre-tells-rajya-sabha/articleshow/136976847.cms"
-        }
-      ],
-      "date": "2026-12-23",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Welfare Schemes for Vulnerable Sections",
-      "summary": "The Union government informed the Rajya Sabha that Census 2027 will record all 21 benchmark disabilities specified under the Rights of Persons with Disabilities (RPwD) Act, 2016, structured under 9 broad functional categories.",
-      "whyItMatters": "Data collection precision is essential for targeted policy intervention and social justice design under GS II."
-    },
-    {
-      "headline": "Ministry of Electronics and Information Technology summons Meta over platform content takedowns",
+      "headline": "Government clarifies visa restrictions preventing foreign nationals from political activity",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/government-summons-meta-over-takedowns-blockings-of-posts-on-instagram-facebook/article71844840.ece"
+          "url": "https://www.thehindu.com/news/national/why-are-foreigners-now-under-tighter-protest-restrictions-in-india-explained/article71856069.ece"
         },
         {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/government-summons-meta-over-takedowns-of-posts-on-facebook-instagram/articleshow/136948343.cms"
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece"
         }
       ],
-      "date": "2026-12-23",
+      "date": "2026-12-25",
       "gsPaper": "GS II",
       "relevance": "Both",
-      "importance": "High",
-      "topic": "Government Policies and Interventions / IT Rules",
-      "summary": "MeitY summoned senior executives from Meta to explain widespread automated post removals and account blockings on Instagram and Facebook, seeking compliance clarity regarding Information Technology Rules and free speech protections.",
-      "whyItMatters": "Highlights digital governance, algorithmic oversight, intermediary accountability, and state surveillance vs user rights."
+      "importance": "Medium",
+      "topic": "Foreigners Act & Fundamental Rights",
+      "summary": "Foreign governments issued advisories reminding citizens and Overseas Citizen of India (OCI) cardholders that participating in political protests inside India constitutes a visa violation. Under Indian immigration laws, foreign nationals and OCI cardholders do not enjoy fundamental political rights under Article 19, and violations risk visa cancellation or deportation.",
+      "whyItMatters": "Explores the legal boundaries of fundamental rights for non-citizens and the application of the Foreigners Act, 1946."
     }
   ],
   "gs3": [
     {
-      "headline": "India's crude oil import bill surges by 54% despite 6.2% fall in physical volumes",
+      "headline": "MeITY releases consultation paper proposing mandatory VPN registration and platform interoperability",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/crude-oil-imports-fall-62-but-import-bill-surges-54/article71846386.ece"
+          "url": "https://www.thehindu.com/sci-tech/technology/it-ministry-publishes-online-safety-consultation-paper-mooting-vpn-registration-whatsapp-interoperability/article71853571.ece"
         }
       ],
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Energy Security and Macroeconomic Indicators",
-      "summary": "Official statistics reveal a sharp 54% increase in India's total crude oil import expenditure despite a 6.2% drop in physical import volume, underscoring severe terms-of-trade pressure caused by elevated international oil prices and West Asian supply chain disruptions.",
-      "whyItMatters": "Directly impacts the Current Account Deficit (CAD), rupee stability, imported inflation, and overall fiscal management."
+      "topic": "Cybersecurity & Digital Governance",
+      "summary": "The Ministry of Electronics and Information Technology (MeitY) released a public consultation paper mooting mandatory registration for Virtual Private Network (VPN) providers and interoperability standards for messaging platforms like WhatsApp. The measures aim to address online financial fraud, cyber abuse, and untraceable digital communications.",
+      "whyItMatters": "Touches upon regulatory frameworks governing digital privacy, internal security challenges, platform accountability, and user safety."
     },
     {
-      "headline": "Centre approves four major projects under national Coal Gasification Scheme",
+      "headline": "PM Surya Ghar Muft Bijli Yojana surpasses 75 lakh household installations",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/four-projects-approved-under-37500-crore-coal-gasification-scheme/article71842420.ece"
+          "url": "https://www.thehindu.com/business/Industry/pm-surya-ghar-covers-75-lakh-households-subsidy-payout-tops-39522-crore/article71849851.ece"
         }
       ],
       "date": "2026-12-23",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "Medium",
-      "topic": "Infrastructure, Energy and Environment",
-      "summary": "The Ministry of Coal approved four commercial projects under the ₹37,500-crore financial assistance incentive scheme to promote coal gasification, aiming to reduce dependence on imported natural gas and chemical feedstocks.",
-      "whyItMatters": "Coal gasification helps achieve cleaner energy transitions while utilizing indigenous coal reserves, supporting India's dual climate and energy independence goals."
-    },
-    {
-      "headline": "Marine scientists launch national survey as El Niño threatens mass coral bleaching",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/divers-from-kutch-to-andamans-join-survey-of-corals-during-el-nino/article71846240.ece"
-        }
-      ],
-      "date": "2026-12-23",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Conservation, Environmental Pollution and Degradation",
-      "summary": "Divers and marine ecologists have initiated underwater reef assessments stretching from the Gulf of Kutch to the Andaman Islands to monitor thermal stress on coral reefs brought by a record-breaking El Niño event.",
-      "whyItMatters": "Coral bleaching is a critical environmental topic covering biodiversity loss, ocean warming, and coastal ecosystems resilience."
-    },
-    {
-      "headline": "CCMB scientists uncover genetic and physiological mechanisms behind African catfish resilience",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/ccmb-unlocks-african-catfishs-survival-secrets/article71844936.ece"
-        }
-      ],
-      "date": "2026-12-23",
-      "gsPaper": "GS III",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "Biotechnology and Science Innovations",
-      "summary": "Researchers at the Centre for Cellular and Molecular Biology (CCMB) decoded the genetic mechanisms enabling the invasive African catfish (Clarias gariepinus) to breathe atmospheric air, move across land, and survive extreme hypoxia during droughts.",
-      "whyItMatters": "Invasive alien species and evolutionary adaptations are high-frequency topics in Prelims Science & Environment."
+      "topic": "Renewable Energy & Infrastructure",
+      "summary": "The Ministry of New and Renewable Energy reported that the PM Surya Ghar: Muft Bijli Yojana has successfully installed rooftop solar systems across 75 lakh households, distributing over ₹39,522 crore in direct subsidies. The operational pace has scaled up to roughly one lakh new installations every five days.",
+      "whyItMatters": "Key achievement in meeting India's renewable energy targets, decentralized power generation, and reducing discom financial burdens."
     }
   ],
   "gs4": [],
   "prelimsRadar": [
     {
+      "fact": "PM Surya Ghar: Muft Bijli Yojana",
+      "category": "Schemes",
+      "detail": "Central scheme providing up to 300 units of free electricity monthly to households via rooftop solar installations, funded via Direct Benefit Transfer."
+    },
+    {
       "fact": "Gokakelys eos",
       "category": "Species",
-      "detail": "An ancient extinct turtle species discovered in Gokak, Belagavi district (Karnataka), dating back approximately 66 million years to the Cretaceous-Paleogene boundary."
+      "detail": "A newly described 66-million-year-old fossil turtle species discovered in Gokak, Belagavi district, Karnataka."
     },
     {
-      "fact": "African Catfish (Clarias gariepinus)",
-      "category": "Species",
-      "detail": "An invasive freshwater fish capable of air-breathing and overland locomotion during severe hypoxia, whose genomic traits were recently mapped by CCMB."
-    },
-    {
-      "fact": "Himalayan Krait",
-      "category": "Species",
-      "detail": "A highly venomous snake whose low-altitude elevation presence (154 metres above sea level) was newly documented inside Assam's Dehing Patkai National Park."
-    },
-    {
-      "fact": "Wax Lake Delta",
+      "fact": "Milne Ice Shelf",
       "category": "Places",
-      "detail": "A growing river delta in Louisiana (USA) studied for its natural channel network that deposits sediment internally, keeping islands above rising sea levels."
+      "detail": "The collapse of Canada's Milne Ice Shelf recently led to the permanent loss of the country's last Arctic freshwater epishelf lake."
     },
     {
-      "fact": "Supermoon",
+      "fact": "Laysan Albatross (Wisdom)",
+      "category": "Species",
+      "detail": "Known as the world's oldest wild bird at 75+ years, returning annually to nest at the Midway Atoll National Wildlife Refuge in the Pacific."
+    },
+    {
+      "fact": "Technology Development Board (TDB)",
+      "category": "Organizations",
+      "detail": "A statutory body under the Department of Science and Technology, Government of India, promoting commercialization of indigenous technologies."
+    },
+    {
+      "fact": "Pazuzu Head",
       "category": "Terminology",
-      "detail": "An astronomical event that occurs when a full moon coincides with the moon's closest approach to Earth (perigee) along its elliptical orbit."
-    },
-    {
-      "fact": "RPwD Act 2016 Benchmark Disabilities",
-      "category": "Schemes",
-      "detail": "The Rights of Persons with Disabilities Act mandates recognition of 21 benchmark disabilities, all of which are set to be covered in Census 2027."
+      "detail": "An ancient Mesopotamian demon figurine head (dated 800–500 BC) recently intercepted under illicit antiquities trafficking regulations at UK customs."
     }
   ],
   "quiz": [
     {
-      "question": "Regarding the recent proposed amendments to the Goods and Services Tax (GST) laws in Parliament, consider the following statements:\n1. The amendments seek to raise the threshold for criminal prosecution under GST to ₹5 crore.\n2. Arrest powers of GST officers have been entirely retained to curb tax evasion.\n3. Demand notices for minor tax discrepancies below ₹10,000 are proposed to be waived.\n\nWhich of the statements given above are correct?",
+      "question": "Regarding the recent amendments to the Goods and Services Tax (GST) law passed by Parliament, consider the following statements:\n1. The monetary threshold for initiating criminal prosecution has been raised to ₹5 crore.\n2. Tax officers retain discretionary powers to arrest individuals suspected of non-bailable tax evasions below ₹1 crore.\n3. Tax demand notices involving amounts below ₹10,000 have been waived.\nWhich of the statements given above is/are correct?",
       "options": [
         "1 and 2 only",
         "1 and 3 only",
-        "2 and 3 only",
+        "3 only",
         "1, 2 and 3"
       ],
       "correctIndex": 1,
-      "explanation": "Statement 1 is correct (prosecution threshold raised to ₹5 crore) and statement 3 is correct (waiving small notices below ₹10,000). Statement 2 is incorrect because the proposed bill removes the arrest powers of GST officers."
+      "explanation": "Statements 1 and 3 are correct. The legislative amendments explicitly remove the arrest powers of GST officers and raise the prosecution threshold to ₹5 crore while dropping minor demands below ₹10,000."
     },
     {
-      "question": "Consider the following statements regarding the National Policy for Rare Diseases (NPRD):\n1. Financial support under the policy is provided up to ₹50 lakh for eligible patients.\n2. Treatment under the policy can be availed at any registered private nursing home across India.\n\nWhich of the statements given above is/are correct?",
+      "question": "Which of the following statements regarding the legal rights of Overseas Citizen of India (OCI) cardholders is correct under Indian law?",
       "options": [
-        "1 only",
-        "2 only",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
-      ],
-      "correctIndex": 0,
-      "explanation": "Statement 1 is correct (up to ₹50 lakh financial support). Statement 2 is incorrect because treatment support is restricted to specified notified Centres of Excellence (currently 16)."
-    },
-    {
-      "question": "The term 'Gokakelys eos', recently seen in news, refers to:",
-      "options": [
-        "An invasive weed found in Western Ghats",
-        "An ancient fossilized turtle species discovered in Karnataka",
-        "A deep-sea coral reef discovered in the Andaman Sea",
-        "A newly identified exoplanet by ISRO"
-      ],
-      "correctIndex": 1,
-      "explanation": "Gokakelys eos is a 66-million-year-old fossil turtle species discovered near Gokak in Belagavi, Karnataka."
-    },
-    {
-      "question": "How many benchmark disabilities defined under the Rights of Persons with Disabilities Act, 2016, will be covered in Census 2027?",
-      "options": [
-        "7",
-        "14",
-        "21",
-        "28"
+        "They enjoy full political rights under Article 19 of the Constitution of India.",
+        "They are legally permitted to participate in domestic political campaigns and protests without prior clearance.",
+        "They do not possess constitutional fundamental freedoms under Article 19 and must abide by visa conditions restricting political activities.",
+        "They are eligible for naturalized Indian citizenship automatically after residing in India for 3 years."
       ],
       "correctIndex": 2,
-      "explanation": "Census 2027 will cover all 21 benchmark disabilities categorized under 9 broad heads as mandated by the RPwD Act, 2016."
+      "explanation": "OCI cardholders are foreign citizens holding foreign passports; they do not enjoy fundamental rights guaranteed exclusively to Indian citizens under Article 19, including freedom of speech and political assembly."
+    },
+    {
+      "question": "The 'Milne Ice Shelf', recently in the news due to severe climate degradation and ecosystem loss, is located in which region?",
+      "options": [
+        "Antarctica Peninsula",
+        "Canadian Arctic",
+        "Svalbard Archipelago",
+        "Greenland Ice Sheet"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Milne Ice Shelf is located in Nunavut, Canada, representing Canada's last major intact ice shelf which recently collapsed."
     }
   ],
   "schemes": [
     {
-      "name": "National Policy for Rare Diseases (NPRD)",
-      "ministry": "Ministry of Health and Family Welfare",
-      "beneficiaries": "Patients suffering from rare diseases listed under Group 1, Group 2, and Group 3 of the policy",
-      "objective": "To provide financial assistance and specialized treatment infrastructure for rare medical conditions through designated Centres of Excellence.",
+      "name": "PM Surya Ghar: Muft Bijli Yojana",
+      "ministry": "Ministry of New and Renewable Energy (MNRE)",
+      "beneficiaries": "Residential households across India",
+      "objective": "To provide free rooftop solar systems to 1 crore households, delivering up to 300 units of free power monthly while reducing grid dependency.",
       "keyFeatures": [
-        "One-time financial assistance of up to ₹50 lakh for treatment.",
-        "Treatment provided through 16 designated Centres of Excellence across India.",
-        "Coverage expanded to 68 rare medical conditions."
+        "Direct Financial Assistance/Subsidy directly credited to bank accounts.",
+        "Integration with state DISCOMs for net-metering facilities.",
+        "Target of installing decentralized solar units rapidly across urban and rural homes."
       ],
-      "funding": "Centrally funded financial assistance directly provided to Centres of Excellence on behalf of patients.",
-      "upscRelevance": "GS II - Issues relating to public health, social protection, and health equity."
-    },
-    {
-      "name": "Financial Assistance Scheme for Coal Gasification Projects",
-      "ministry": "Ministry of Coal",
-      "beneficiaries": "Public Sector Undertakings and Private Sector Energy Enterprises",
-      "objective": "To foster commercial-scale coal gasification projects to produce syngas, chemicals, and clean fuel alternatives.",
-      "keyFeatures": [
-        "Total outlay of ₹37,500 crore.",
-        "Includes competitive bidding windows to allocate capital subsidies to eligible projects."
-      ],
-      "funding": "Central Government scheme providing viability gap support and incentives.",
-      "upscRelevance": "GS III - Clean energy transition, reduction in gas import dependencies, and industrial infrastructure."
+      "funding": "Central Sector Scheme with ₹75,021 crore allocated budget.",
+      "upscRelevance": "Highly relevant for GS III (Energy Security, Sustainable Growth) and GS II (Targeted Subsidy Schemes)."
     }
   ],
   "mainsEnrichment": [
     {
-      "topic": "Tax Governance & Ease of Doing Business",
+      "topic": "Indirect Tax Governance & Ease of Business",
       "points": [
-        "Decriminalising tax compliance by raising the GST prosecution limit to ₹5 crore reduces fear among genuine businesses and lowers burden on judiciary.",
-        "Eliminating low-value tax notices (under ₹10,000) prevents administrative overhead where tax collection costs exceed actual tax revenue recovered."
+        "Removal of arrest powers for GST officers acts as a key structural de-criminalization step, moving from punitive tax administration to trust-based compliance.",
+        "Raising prosecution limits to ₹5 crore reduces judicial litigation burdens in Debt Recovery Tribunals and High Courts."
       ]
     },
     {
-      "topic": "Public Health & Generic Medicines",
+      "topic": "Global Value Chains & Economic Protectionism",
       "points": [
-        "Civil society arguments stress that maintaining pre-grant opposition under Section 25(1) of Indian Patents Act is essential to prevent 'evergreening' of pharmaceutical patents and protect generic drug access."
+        "US scrutiny on Global Capability Centres (GCCs) underlines the vulnerability of service-led growth models to protectionist policies in destination markets."
       ]
     }
   ],
   "whatToRemember": [
-    "GST Amendment Bills proposed raising prosecution thresholds to ₹5 crore and removing arrest powers of GST officers.",
-    "National Policy for Rare Diseases (NPRD) now covers 68 rare conditions with financial aid up to ₹50 lakh.",
-    "Census 2027 will include data collection on all 21 benchmark disabilities defined under RPwD Act 2016.",
-    "India's crude oil import bill rose 54% in FY26 despite a 6.2% drop in total physical import volumes.",
-    "SEBI halved SME IPO minimum application limits to ₹1 lakh and introduced single-share trading to boost market participation.",
-    "CCMB scientists decoded the genome of the resilient African catfish (Clarias gariepinus).",
-    "Gokakelys eos is a newly identified 66-million-year-old fossil turtle species from Belagavi, Karnataka."
+    "Lok Sabha passed three GST Bills removing tax officers' powers of arrest and raising criminal prosecution thresholds to ₹5 crore.",
+    "SEBI scrapped the Additional Disclosure Framework (ADF) for Foreign Portfolio Investors to streamline foreign capital inflow.",
+    "US administration ordered a formal review of job offshoring via Global Capability Centres (GCCs), impacting India's tech sector.",
+    "Union Foreign Secretary confirmed Sri Lankan Tamil refugees in Tamil Nadu lack statutory eligibility for Indian citizenship under current law.",
+    "MeitY issued a consultation paper proposing mandatory registration for VPN service providers and interoperability standards for messaging applications.",
+    "PM Surya Ghar scheme surpassed 75 lakh household solar installations with over ₹39,500 crore disbursed."
   ]
 }
