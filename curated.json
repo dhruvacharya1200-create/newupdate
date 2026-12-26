@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-25",
-  "updatedAt": "2026-12-25T10:58:35.246Z",
+  "date": "2026-12-26",
+  "updatedAt": "2026-12-26T10:30:35.094Z",
   "frontPage": [
     {
-      "headline": "Parliament passes three GST Bills removing arrest powers of tax officers and raising prosecution thresholds",
+      "headline": "Parliament passes three key GST amendment Bills to decriminalise minor tax offences and boost ease of doing business",
       "sources": [
         {
           "name": "The Hindu",
@@ -14,33 +14,29 @@
           "url": "https://timesofindia.indiatimes.com/business/india-business/lok-sabha-clears-gst-bills-officials-to-lose-powers-to-arrest/articleshow/137031558.cms"
         }
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-24",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Taxation Reforms & Ease of Doing Business",
-      "summary": "The Lok Sabha cleared three GST amendment bills aimed at rationalizing tax administration. Key provisions include revoking the powers of GST officials to arrest offenders, increasing the monetary threshold for criminal prosecution to ₹5 crore, and waiving tax demand notices under ₹10,000.",
-      "whyItMatters": "Demonstrates structural tax governance reform to reduce compliance burdens, curb inspector raj, and enhance the ease of doing business in India."
+      "topic": "Indian Economy & Fiscal Policy",
+      "summary": "Parliament has passed three landmark Goods and Services Tax (GST) amendment Bills aimed at lowering compliance costs and easing business operations. Key provisions include revoking tax officers' power to make arrests in routine disputes, raising the monetary threshold for criminal prosecution to ₹5 crore, and waiving tax demand notices below ₹10,000.",
+      "whyItMatters": "This reform significantly decriminalises business-related tax disputes in India, improving the investment climate and aligning tax administration with global best practices of reducing arbitrary coercive measures."
     },
     {
-      "headline": "US reviews offshoring of corporate jobs, creating headwinds for India's Global Capability Centres",
+      "headline": "DRDO develops High-Endurance Autonomous Underwater Vehicle to boost maritime security and seabed mapping",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/videos/trumps-new-job-order-is-indias-it-sector-at-risk/article71856183.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/trump-turns-spotlight-on-indias-gcc-engine/articleshow/137031333.cms"
+          "url": "https://www.thehindu.com/news/national/why-is-drdo-developing-high-endurance-autonomous-underwater-vehicle-explained/article71858640.ece"
         }
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Effects of Liberalization & Foreign Trade Policies",
-      "summary": "The US administration has ordered a formal review into the practice of American companies offshoring jobs through Global Capability Centres (GCCs). The move presents a strategic risk to India's $100-billion GCC industry, which serves as a vital component of the national IT and service-export framework.",
-      "whyItMatters": "Connects directly to trade vulnerability, services exports, and protectionist policy shifts in major trading partner economies."
+      "topic": "Indigenisation of Technology & Defence Systems",
+      "summary": "The Defence Research and Development Organisation (DRDO) is developing an indigenous High-Endurance Autonomous Underwater Vehicle (HE-AUV) designed for long-duration surveillance, hydrographic surveys, and sub-surface reconnaissance. The platform aims to enhance India's Underwater Domain Awareness (UDA) across strategic Indian Ocean sea lanes.",
+      "whyItMatters": "Crucial for GS III (Indigenisation of defence technology and coastal security) amidst rising geopolitical competition and naval activity in the Indian Ocean Region."
     },
     {
       "headline": "SEBI revokes Additional Disclosure Framework for FPIs to simplify investment procedures",
@@ -54,102 +50,48 @@
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Capital Market Regulation",
-      "summary": "The Securities and Exchange Board of India (SEBI) has scrapped the Additional Disclosure Framework (ADF) for Foreign Portfolio Investors (FPIs) during its 216th board meeting. While intended to facilitate capital inflow and lower compliance barriers, the decision has reignited discussions on balancing market access with transparency.",
-      "whyItMatters": "Crucial for understanding regulatory balance between market transparency, oversight of beneficial ownership, and foreign capital facilitation."
+      "topic": "Capital Markets & Regulatory Frameworks",
+      "summary": "The Securities and Exchange Board of India (SEBI) has withdrawn the stringent Additional Disclosure Framework (ADF) previously mandated for Foreign Portfolio Investors (FPIs). While designed to improve ease of investing for offshore entities, market analysts are assessing its implications on market transparency and ownership tracking.",
+      "whyItMatters": "Directly impacts GS III topics on capital market regulations, foreign portfolio investments, and the delicate balance between financial transparency and investor facilitation."
     },
     {
-      "headline": "Sri Lankan Tamil refugees in India ineligible for citizenship, Foreign Secretary confirms to panel",
+      "headline": "India crosses 309 GW in renewable energy capacity, becoming world's third-largest producer",
       "sources": [
         {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/no-provision-for-sri-lankan-tamil-refugees-in-tn-to-acquire-indian-citizenship-foreign-secretary-tells-parliamentary-panel/article71856109.ece"
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/india-becomes-worlds-third-largest-renewable-energy-producer-as-capacity-crosses-309-gw/articleshow/137053416.cms"
         }
       ],
-      "date": "2026-12-25",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Citizenship & Refugee Policy",
-      "summary": "India's Foreign Secretary informed the Parliamentary Standing Committee on External Affairs that Sri Lankan Tamil refugees residing in Tamil Nadu are not eligible for Indian citizenship under current legal frameworks. However, the government clarified that visa penalties are not being imposed on these populations.",
-      "whyItMatters": "Pertains to constitutional provisions regarding citizenship, international refugee norms, human rights, and regional bilateral diplomacy."
-    },
-    {
-      "headline": "Centre notifies 2001 Census figures to facilitate ST assembly reservations in Goa",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/videos/goa-assembly-polls-2027-centre-notifies-133-lakh-st-population-under-new-reservation-law/article71856195.ece"
-        }
-      ],
-      "date": "2026-12-25",
-      "gsPaper": "GS II",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "Electoral Reforms & Affirmative Action",
-      "summary": "The Union Government has formally notified the 2001 Census data reflecting Goa's Scheduled Tribe population of 1.33 lakh (9.9% of the state's population). The notification fulfills a statutory requirement under the Readjustment of Representation of Scheduled Tribes in Assembly Constituencies framework ahead of upcoming assembly polls.",
-      "whyItMatters": "Highlights constitutional mechanics of delimitation, seat reservation for Scheduled Tribes, and census notification procedures."
-    },
-    {
-      "headline": "Trapped workers in Meghalaya highlight persistent illegality of rat-hole coal mining",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece"
-        }
-      ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Environmental Governance & Disaster Management",
-      "summary": "An accident in East Jaintia Hills, Meghalaya, trapped multiple laborers in an illegal rat-hole coal mine. The incident underscores ongoing compliance and enforcement challenges following National Green Tribunal bans on unscientific coal extraction methods in the region.",
-      "whyItMatters": "Exposes gaps between judicial prohibitions, local economic realities, labor safety, and ecological conservation in fragile ecosystems."
-    }
-  ],
-  "gs1": [
+      "topic": "Renewable Energy & Sustainable Development",
+      "summary": "India's installed renewable energy capacity reached 309.70 GW after adding over 51.69 GW of green capacity in the current fiscal year. Total non-fossil fuel capacity now accounts for 55.9% of the nation's total installed power generation capacity, placing India third globally in renewable energy generation.",
+      "whyItMatters": "Reflects India's progress toward achieving its Panchamrit climate targets under the Paris Agreement and transitioning away from fossil fuel dependence."
+    },
     {
-      "headline": "Fossil discovery of 66-million-year-old turtle species 'Gokakelys eos' in Karnataka",
+      "headline": "Meghalaya and Bengal coal mine disasters highlight persistent safety lapses and unregulated mining",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/karnataka/ancient-turtle-species-discovered-in-gokak-in-belagavi-in-lucky-accident/article71847841.ece"
-        }
-      ],
-      "date": "2026-12-23",
-      "gsPaper": "GS I",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "Geology & Paleontology",
-      "summary": "Paleontologists published findings on 'Gokakelys eos', a newly discovered ancient turtle fossil found in Gokak, Belagavi district. The specimen dates back approximately 66 million years to the Cretaceous-Paleogene boundary, a period marked by volcanic activity in the Deccan Traps.",
-      "whyItMatters": "Provides insights into paleoclimatology, continental drift, and evolutionary adaptation during mass extinction events in the Indian subcontinent."
-    }
-  ],
-  "gs2": [
-    {
-      "headline": "Government clarifies visa restrictions preventing foreign nationals from political activity",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/why-are-foreigners-now-under-tighter-protest-restrictions-in-india-explained/article71856069.ece"
+          "url": "https://www.thehindu.com/news/national/tmc-demands-coal-minister-answer-questions-in-parliament-on-asansol-meghalaya-mine-blasts/article71858722.ece"
         },
         {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece"
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/coal-mafia-over-workers-lives-rahul-slams-bjp-over-meghalaya-mine-blast-demands-arrests-of-mine-owners/articleshow/137054514.cms"
         }
       ],
-      "date": "2026-12-25",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "Medium",
-      "topic": "Foreigners Act & Fundamental Rights",
-      "summary": "Foreign governments issued advisories reminding citizens and Overseas Citizen of India (OCI) cardholders that participating in political protests inside India constitutes a visa violation. Under Indian immigration laws, foreign nationals and OCI cardholders do not enjoy fundamental political rights under Article 19, and violations risk visa cancellation or deportation.",
-      "whyItMatters": "Explores the legal boundaries of fundamental rights for non-citizens and the application of the Foreigners Act, 1946."
-    }
-  ],
-  "gs3": [
+      "date": "2026-12-26",
+      "gsPaper": "GS III",
+      "relevance": "Mains",
+      "importance": "High",
+      "topic": "Disaster Management & Industrial Safety",
+      "summary": "Recent fatal explosions in coal mines located in Asansol (West Bengal) and Meghalaya have triggered public outcry and demands for strict regulatory intervention. The incidents spotlight ongoing issues surrounding illegal rat-hole mining and inadequate compliance with occupational safety standards.",
+      "whyItMatters": "Relevant for questions on disaster management, industrial hazard mitigation, environmental law enforcement, and labour safety regulations."
+    },
     {
-      "headline": "MeITY releases consultation paper proposing mandatory VPN registration and platform interoperability",
+      "headline": "MeitY issues consultation paper proposing VPN registration and social media interoperability",
       "sources": [
         {
           "name": "The Hindu",
@@ -157,134 +99,220 @@
         }
       ],
       "date": "2026-12-24",
-      "gsPaper": "GS III",
+      "gsPaper": "GS II & III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Cybersecurity & Digital Governance",
-      "summary": "The Ministry of Electronics and Information Technology (MeitY) released a public consultation paper mooting mandatory registration for Virtual Private Network (VPN) providers and interoperability standards for messaging platforms like WhatsApp. The measures aim to address online financial fraud, cyber abuse, and untraceable digital communications.",
-      "whyItMatters": "Touches upon regulatory frameworks governing digital privacy, internal security challenges, platform accountability, and user safety."
-    },
+      "topic": "Cybersecurity, Internal Security & Right to Privacy",
+      "summary": "The Ministry of Electronics and Information Technology (MeitY) has released a draft consultation paper on online safety. Key proposals include mandatory registration of Virtual Private Network (VPN) service providers and introducing cross-platform interoperability for instant messaging applications like WhatsApp to combat cybercrime and fraud.",
+      "whyItMatters": "Connects to GS II (Data Privacy, Fundamental Rights) and GS III (Cybersecurity frameworks), raising key debates around security vs individual digital privacy."
+    }
+  ],
+  "gs1": [
     {
-      "headline": "PM Surya Ghar Muft Bijli Yojana surpasses 75 lakh household installations",
+      "headline": "Study highlights severe undercounting and misclassification of intersex persons in Census data",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Industry/pm-surya-ghar-covers-75-lakh-households-subsidy-payout-tops-39522-crore/article71849851.ece"
+          "url": "https://www.thehindu.com/sci-tech/health/the-invisible-population-how-india-erases-intersex-persons/article71807379.ece"
         }
       ],
-      "date": "2026-12-23",
+      "date": "2026-12-25",
+      "gsPaper": "GS I",
+      "relevance": "Mains",
+      "importance": "Medium",
+      "topic": "Social Inclusion & Demographics",
+      "summary": "A detailed report points out how national demographic operations systematically omit or misclassify intersex individuals by conflating them with trans gender identities. This undercounting negatively impacts their political representation, resource allocation, and targeted welfare entitlement benefits.",
+      "whyItMatters": "Crucial for GS I (Social Empowerment, Vulnerable Sections) and GS II (Inclusive Policy Making)."
+    }
+  ],
+  "gs2": [
+    {
+      "headline": "Chief Economic Adviser emphasizes need for human oversight and safeguards in AI adoption",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/ai-decisions-vs-human-authority-economic-survey-2026-27-to-focus-on-safety-and-oversight-says-cea/articleshow/137053156.cms"
+        }
+      ],
+      "date": "2026-12-26",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Governance & Technology Regulation",
+      "summary": "Chief Economic Adviser V. Anantha Nageswaran stated that the forthcoming Economic Survey will focus heavily on artificial intelligence governance, advocating for human oversight over automated decision-making. He stressed that framework safeguards must balance technological innovation with human accountability.",
+      "whyItMatters": "Highlights emerging policy approaches to AI ethics and governance, a high-frequency area in Mains papers."
+    },
+    {
+      "headline": "Karnataka drafts 'Ruthu Taare' policy focused on midlife women's health and preventive care",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-drafts-ruthu-taare-policy-to-put-midlife-womens-health-on-public-radar/article71856505.ece"
+        }
+      ],
+      "date": "2026-12-25",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "Medium",
+      "topic": "Issues Relating to Development & Management of Social Sector/Health",
+      "summary": "The Karnataka government has drafted a dedicated health policy titled 'Ruthu Taare' to address midlife health issues in women aged 35 and above. The policy proposes annual preventive health screenings, specialized clinics, health cards, and strict guidelines to curb unnecessary hysterectomies.",
+      "whyItMatters": "Serves as an excellent state-level case study for GS II answers on targeted healthcare interventions and gender-sensitive policy formulation."
+    }
+  ],
+  "gs3": [
+    {
+      "headline": "Inadequate use of Turtle Excluder Devices and illegal trawling threaten Olive Ridley turtles off Andhra coast",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/despite-nest-protection-trawlers-and-unused-teds-endanger-olive-ridleys-off-andhra-pradesh-coast/article71855874.ece"
+        }
+      ],
+      "date": "2026-12-26",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Biodiversity Conservation & Marine Ecology",
+      "summary": "Despite community-led nesting initiatives along the Andhra Pradesh coastline, Olive Ridley sea turtles face severe mortality from mechanised trawlers operating illegally in breeding zones. Conservationists emphasize strict enforcement of mandatory Turtle Excluder Devices (TEDs) and temporary near-shore fishing bans during nesting months.",
+      "whyItMatters": "Directly relevant to GS III (Conservation of endangered species, coastal ecology management, and human-wildlife conflict)."
+    },
+    {
+      "headline": "India's fiscal deficit projected to drop to 4% of GDP by FY28 under ongoing fiscal consolidation",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/indias-debt-ratio-may-drop-to-53-6-by-fy28-but-higher-spending-could-pose-a-challenge/articleshow/137055542.cms"
+        }
+      ],
+      "date": "2026-12-26",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "Medium",
-      "topic": "Renewable Energy & Infrastructure",
-      "summary": "The Ministry of New and Renewable Energy reported that the PM Surya Ghar: Muft Bijli Yojana has successfully installed rooftop solar systems across 75 lakh households, distributing over ₹39,522 crore in direct subsidies. The operational pace has scaled up to roughly one lakh new installations every five days.",
-      "whyItMatters": "Key achievement in meeting India's renewable energy targets, decentralized power generation, and reducing discom financial burdens."
+      "topic": "Fiscal Policy & Government Budgeting",
+      "summary": "According to economic projections, India's general government debt-to-GDP ratio could decline to 53.6% by FY28, with the central fiscal deficit reducing to 4% of GDP. However, upcoming liabilities such as the Eighth Pay Commission implementation and elevated subsidy bills remain potential fiscal headwinds.",
+      "whyItMatters": "Useful for macroeconomics questions regarding public debt sustainability, FRBM compliance, and fiscal management challenges."
+    },
+    {
+      "headline": "Scientists deploy 'AutoDNA' agentic AI platform to automate complex laboratory research",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/education/now-agentic-ai-can-perform-complex-lab-research-and-maybe-cheaper-too/article71692756.ece"
+        }
+      ],
+      "date": "2026-12-26",
+      "gsPaper": "GS III",
+      "relevance": "Prelims",
+      "importance": "Medium",
+      "topic": "Awareness in IT, AI & Biotechnology",
+      "summary": "Researchers have unveiled 'AutoDNA', an autonomous Agentic Artificial Intelligence platform designed to independently design, execute, and analyze intricate biological experiments. The system demonstrates the capability of AI to transition from basic data synthesis to active scientific experimentation.",
+      "whyItMatters": "High relevance for Science & Tech MCQs on artificial intelligence applications in biological research and automation."
     }
   ],
   "gs4": [],
   "prelimsRadar": [
     {
-      "fact": "PM Surya Ghar: Muft Bijli Yojana",
-      "category": "Schemes",
-      "detail": "Central scheme providing up to 300 units of free electricity monthly to households via rooftop solar installations, funded via Direct Benefit Transfer."
+      "fact": "High-Endurance Autonomous Underwater Vehicle (HE-AUV)",
+      "category": "Terminology",
+      "detail": "An indigenous unmanned underwater platform developed by DRDO for long-range seabed mapping, sub-surface reconnaissance, and maritime domain awareness."
     },
     {
-      "fact": "Gokakelys eos",
+      "fact": "Turtle Excluder Device (TED)",
+      "category": "Terminology",
+      "detail": "A specialized grid integrated into trawl nets that allows captured sea turtles to escape unharmed while retaining targeted fish catches."
+    },
+    {
+      "fact": "Interpol Silver Notice",
+      "category": "Organizations",
+      "detail": "A global notice issued by Interpol to identify, locate, and track assets linked to illicit international criminal activities and drug trafficking networks."
+    },
+    {
+      "fact": "Little Andaman (Dugong Creek)",
+      "category": "Places",
+      "detail": "Located in the Andaman and Nicobar archipelago, recently highlighted during major maritime law enforcement operations against synthetic drug smuggling."
+    },
+    {
+      "fact": "Wisdom (Laysan Albatross)",
       "category": "Species",
-      "detail": "A newly described 66-million-year-old fossil turtle species discovered in Gokak, Belagavi district, Karnataka."
+      "detail": "The world's oldest known wild bird, a Laysan Albatross aged at least 75 years, which nests on the remote Pacific Midway Atoll."
     },
     {
       "fact": "Milne Ice Shelf",
       "category": "Places",
-      "detail": "The collapse of Canada's Milne Ice Shelf recently led to the permanent loss of the country's last Arctic freshwater epishelf lake."
-    },
-    {
-      "fact": "Laysan Albatross (Wisdom)",
-      "category": "Species",
-      "detail": "Known as the world's oldest wild bird at 75+ years, returning annually to nest at the Midway Atoll National Wildlife Refuge in the Pacific."
-    },
-    {
-      "fact": "Technology Development Board (TDB)",
-      "category": "Organizations",
-      "detail": "A statutory body under the Department of Science and Technology, Government of India, promoting commercialization of indigenous technologies."
-    },
-    {
-      "fact": "Pazuzu Head",
-      "category": "Terminology",
-      "detail": "An ancient Mesopotamian demon figurine head (dated 800–500 BC) recently intercepted under illicit antiquities trafficking regulations at UK customs."
+      "detail": "Canada's last intact Arctic ice shelf whose collapse permanently drained a unique multi-thousand-year-old epishelf lake ecosystem."
     }
   ],
   "quiz": [
     {
-      "question": "Regarding the recent amendments to the Goods and Services Tax (GST) law passed by Parliament, consider the following statements:\n1. The monetary threshold for initiating criminal prosecution has been raised to ₹5 crore.\n2. Tax officers retain discretionary powers to arrest individuals suspected of non-bailable tax evasions below ₹1 crore.\n3. Tax demand notices involving amounts below ₹10,000 have been waived.\nWhich of the statements given above is/are correct?",
+      "question": "Which of the following provisions were included in the recently passed GST amendment Bills in Parliament?",
       "options": [
-        "1 and 2 only",
-        "1 and 3 only",
-        "3 only",
-        "1, 2 and 3"
+        "A) Power of arrest extended to ground-level inspectors for all default cases.",
+        "B) Complete removal of tax officers' arrest powers and elevation of prosecution threshold to ₹5 crore.",
+        "C) Elimination of all corporate tax exemptions across manufacturing sectors.",
+        "D) Mandatory imprisonment for delay in filing returns beyond 30 days."
       ],
       "correctIndex": 1,
-      "explanation": "Statements 1 and 3 are correct. The legislative amendments explicitly remove the arrest powers of GST officers and raise the prosecution threshold to ₹5 crore while dropping minor demands below ₹10,000."
+      "explanation": "The GST amendments decriminalised minor procedural errors by stripping arrest powers for routine disputes and raising the threshold for criminal prosecution to ₹5 crore."
     },
     {
-      "question": "Which of the following statements regarding the legal rights of Overseas Citizen of India (OCI) cardholders is correct under Indian law?",
+      "question": "What primary ecological benefit does the mandatory installation of Turtle Excluder Devices (TEDs) on mechanised trawlers provide?",
       "options": [
-        "They enjoy full political rights under Article 19 of the Constitution of India.",
-        "They are legally permitted to participate in domestic political campaigns and protests without prior clearance.",
-        "They do not possess constitutional fundamental freedoms under Article 19 and must abide by visa conditions restricting political activities.",
-        "They are eligible for naturalized Indian citizenship automatically after residing in India for 3 years."
-      ],
-      "correctIndex": 2,
-      "explanation": "OCI cardholders are foreign citizens holding foreign passports; they do not enjoy fundamental rights guaranteed exclusively to Indian citizens under Article 19, including freedom of speech and political assembly."
-    },
-    {
-      "question": "The 'Milne Ice Shelf', recently in the news due to severe climate degradation and ecosystem loss, is located in which region?",
-      "options": [
-        "Antarctica Peninsula",
-        "Canadian Arctic",
-        "Svalbard Archipelago",
-        "Greenland Ice Sheet"
+        "A) Preventing plastic pollution from entangling pelagic fish.",
+        "B) Allowing endangered sea turtles like Olive Ridleys to escape from fishing nets.",
+        "C) Monitoring deep-sea coral reef degradation using acoustic sensors.",
+        "D) Increasing commercial fish yield by sifting out ocean debris."
       ],
       "correctIndex": 1,
-      "explanation": "The Milne Ice Shelf is located in Nunavut, Canada, representing Canada's last major intact ice shelf which recently collapsed."
+      "explanation": "Turtle Excluder Devices (TEDs) are specialized escape hatches fitted into trawl nets to prevent accidental drowning of sea turtles during commercial fishing."
+    },
+    {
+      "question": "The 'AutoDNA' platform recently reported in scientific literature refers to:",
+      "options": [
+        "A) A DNA-based computational chip developed for quantum encryption.",
+        "B) An Agentic AI framework designed to perform and execute complex biological laboratory experiments.",
+        "C) A national database for tracking endangered wildlife genetics in India.",
+        "D) A gene-editing tool used exclusively for climate-resilient crop breeding."
+      ],
+      "correctIndex": 1,
+      "explanation": "AutoDNA is an Agentic Artificial Intelligence system capable of autonomously conducting biological laboratory protocols and experiment analysis."
     }
   ],
   "schemes": [
     {
-      "name": "PM Surya Ghar: Muft Bijli Yojana",
-      "ministry": "Ministry of New and Renewable Energy (MNRE)",
-      "beneficiaries": "Residential households across India",
-      "objective": "To provide free rooftop solar systems to 1 crore households, delivering up to 300 units of free power monthly while reducing grid dependency.",
+      "name": "Ruthu Taare Policy (Draft)",
+      "ministry": "Department of Health and Family Welfare, Government of Karnataka",
+      "beneficiaries": "Women aged 35 years and above",
+      "objective": "To address midlife women's health needs through dedicated diagnostic services, preventive screenings, and regulations against unnecessary medical procedures.",
       "keyFeatures": [
-        "Direct Financial Assistance/Subsidy directly credited to bank accounts.",
-        "Integration with state DISCOMs for net-metering facilities.",
-        "Target of installing decentralized solar units rapidly across urban and rural homes."
+        "Issuance of specialized midlife health cards for eligible women.",
+        "Establishment of dedicated health clinics for hormonal and reproductive health management.",
+        "Protocols and clinical audits to curb unnecessary and avoidable hysterectomies."
       ],
-      "funding": "Central Sector Scheme with ₹75,021 crore allocated budget.",
-      "upscRelevance": "Highly relevant for GS III (Energy Security, Sustainable Growth) and GS II (Targeted Subsidy Schemes)."
+      "funding": "State Government funded implementation",
+      "upscRelevance": "Useful as a state-specific initiative for GS II health governance and social justice issues."
     }
   ],
   "mainsEnrichment": [
     {
-      "topic": "Indirect Tax Governance & Ease of Business",
+      "topic": "Ease of Doing Business & Tax Reforms",
       "points": [
-        "Removal of arrest powers for GST officers acts as a key structural de-criminalization step, moving from punitive tax administration to trust-based compliance.",
-        "Raising prosecution limits to ₹5 crore reduces judicial litigation burdens in Debt Recovery Tribunals and High Courts."
+        "Decriminalisation of tax laws: Raising the GST criminal prosecution threshold to ₹5 crore reduces administrative harassment and operational risks for businesses.",
+        "Waiving minor notices: Scrapping demand notices under ₹10,000 prevents minor procedural backlogs from clogging tax tribunals and judicial courts."
       ]
     },
     {
-      "topic": "Global Value Chains & Economic Protectionism",
+      "topic": "Clean Energy Transition",
       "points": [
-        "US scrutiny on Global Capability Centres (GCCs) underlines the vulnerability of service-led growth models to protectionist policies in destination markets."
+        "Non-fossil milestone: India's non-fossil installed capacity reaching 55.9% (318.48 GW) demonstrates rapid progress toward achieving its 500 GW target by 2030."
       ]
     }
   ],
   "whatToRemember": [
-    "Lok Sabha passed three GST Bills removing tax officers' powers of arrest and raising criminal prosecution thresholds to ₹5 crore.",
-    "SEBI scrapped the Additional Disclosure Framework (ADF) for Foreign Portfolio Investors to streamline foreign capital inflow.",
-    "US administration ordered a formal review of job offshoring via Global Capability Centres (GCCs), impacting India's tech sector.",
-    "Union Foreign Secretary confirmed Sri Lankan Tamil refugees in Tamil Nadu lack statutory eligibility for Indian citizenship under current law.",
-    "MeitY issued a consultation paper proposing mandatory registration for VPN service providers and interoperability standards for messaging applications.",
-    "PM Surya Ghar scheme surpassed 75 lakh household solar installations with over ₹39,500 crore disbursed."
+    "Parliament passed GST amendments removing tax officers' arrest powers and raising the prosecution threshold to ₹5 crore.",
+    "DRDO is developing an indigenous High-Endurance Autonomous Underwater Vehicle (HE-AUV) to strengthen sub-surface surveillance in the Indian Ocean.",
+    "SEBI scrapped the Additional Disclosure Framework for Foreign Portfolio Investors to ease capital inflows.",
+    "India became the world's 3rd largest renewable energy producer with non-fossil sources comprising over 55.9% of total capacity.",
+    "MeitY mooted a policy proposing mandatory VPN registration and social media interoperability in its online safety paper.",
+    "Enforcement of Turtle Excluder Devices (TEDs) remains critical for protecting Olive Ridley turtles off the Andhra Pradesh coast."
   ]
 }
