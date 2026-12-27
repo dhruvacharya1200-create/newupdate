@@ -1,61 +1,25 @@
 {
-  "date": "2026-12-26",
-  "updatedAt": "2026-12-26T10:30:35.094Z",
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-27T10:38:57.489Z",
   "frontPage": [
     {
-      "headline": "Parliament passes three key GST amendment Bills to decriminalise minor tax offences and boost ease of doing business",
+      "headline": "Infrastructure Development at Great Nicobar Island Triggers Displacement Concerns Among Indigenous Nicobarese",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/lok-sabha-clears-gst-bills-officials-to-lose-powers-to-arrest/articleshow/137031558.cms"
+          "url": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/being-asked-to-give-up-ancestral-village-in-exchange-for-returning-to-others-nicobar-islanders/article71859665.ece"
         }
       ],
-      "date": "2026-12-24",
-      "gsPaper": "GS III",
+      "date": "2026-12-27",
+      "gsPaper": "GS I & III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Indian Economy & Fiscal Policy",
-      "summary": "Parliament has passed three landmark Goods and Services Tax (GST) amendment Bills aimed at lowering compliance costs and easing business operations. Key provisions include revoking tax officers' power to make arrests in routine disputes, raising the monetary threshold for criminal prosecution to ₹5 crore, and waiving tax demand notices below ₹10,000.",
-      "whyItMatters": "This reform significantly decriminalises business-related tax disputes in India, improving the investment climate and aligning tax administration with global best practices of reducing arbitrary coercive measures."
+      "topic": "Tribal Rights & Environmental Impact Assessment",
+      "summary": "Indigenous Nicobarese residents of Chingenh village along the southern coast of Great Nicobar Island report pressure to vacate their ancestral land. The area falls directly within the footprint planned for the Union government's mega International Container Transshipment Port (ICTP) project.",
+      "whyItMatters": "Highlights the socio-ecological friction between mega national infrastructure projects, environmental sustainability, and the constitutional protections guaranteed to Particularly Vulnerable Tribal Groups (PVTGs) and Scheduled Tribes under the Fifth/Sixth Schedule frameworks."
     },
     {
-      "headline": "DRDO develops High-Endurance Autonomous Underwater Vehicle to boost maritime security and seabed mapping",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/why-is-drdo-developing-high-endurance-autonomous-underwater-vehicle-explained/article71858640.ece"
-        }
-      ],
-      "date": "2026-12-26",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Indigenisation of Technology & Defence Systems",
-      "summary": "The Defence Research and Development Organisation (DRDO) is developing an indigenous High-Endurance Autonomous Underwater Vehicle (HE-AUV) designed for long-duration surveillance, hydrographic surveys, and sub-surface reconnaissance. The platform aims to enhance India's Underwater Domain Awareness (UDA) across strategic Indian Ocean sea lanes.",
-      "whyItMatters": "Crucial for GS III (Indigenisation of defence technology and coastal security) amidst rising geopolitical competition and naval activity in the Indian Ocean Region."
-    },
-    {
-      "headline": "SEBI revokes Additional Disclosure Framework for FPIs to simplify investment procedures",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/sebis-disclosure-rollback-ease-of-investment-at-the-cost-of-market-transparency/article71855539.ece"
-        }
-      ],
-      "date": "2026-12-25",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Capital Markets & Regulatory Frameworks",
-      "summary": "The Securities and Exchange Board of India (SEBI) has withdrawn the stringent Additional Disclosure Framework (ADF) previously mandated for Foreign Portfolio Investors (FPIs). While designed to improve ease of investing for offshore entities, market analysts are assessing its implications on market transparency and ownership tracking.",
-      "whyItMatters": "Directly impacts GS III topics on capital market regulations, foreign portfolio investments, and the delicate balance between financial transparency and investor facilitation."
-    },
-    {
-      "headline": "India crosses 309 GW in renewable energy capacity, becoming world's third-largest producer",
+      "headline": "India Achieves 309 GW Renewable Energy Capacity, Becoming Third-Largest Global Producer",
       "sources": [
         {
           "name": "Times of India",
@@ -66,68 +30,12 @@
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Renewable Energy & Sustainable Development",
-      "summary": "India's installed renewable energy capacity reached 309.70 GW after adding over 51.69 GW of green capacity in the current fiscal year. Total non-fossil fuel capacity now accounts for 55.9% of the nation's total installed power generation capacity, placing India third globally in renewable energy generation.",
-      "whyItMatters": "Reflects India's progress toward achieving its Panchamrit climate targets under the Paris Agreement and transitioning away from fossil fuel dependence."
+      "topic": "Renewable Energy & Energy Transition",
+      "summary": "India's total installed renewable energy capacity crossed 309 GW, positioning the country as the third-largest producer of renewable power globally. Total non-fossil fuel power generation capacity now accounts for nearly 55.9% of the nation's total electricity basket.",
+      "whyItMatters": "Demonstrates India's progress toward achieving its COP26 Panchamrit targets, including reaching 500 GW of non-fossil energy capacity by 2030 and reducing the carbon intensity of the economy."
     },
     {
-      "headline": "Meghalaya and Bengal coal mine disasters highlight persistent safety lapses and unregulated mining",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tmc-demands-coal-minister-answer-questions-in-parliament-on-asansol-meghalaya-mine-blasts/article71858722.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/coal-mafia-over-workers-lives-rahul-slams-bjp-over-meghalaya-mine-blast-demands-arrests-of-mine-owners/articleshow/137054514.cms"
-        }
-      ],
-      "date": "2026-12-26",
-      "gsPaper": "GS III",
-      "relevance": "Mains",
-      "importance": "High",
-      "topic": "Disaster Management & Industrial Safety",
-      "summary": "Recent fatal explosions in coal mines located in Asansol (West Bengal) and Meghalaya have triggered public outcry and demands for strict regulatory intervention. The incidents spotlight ongoing issues surrounding illegal rat-hole mining and inadequate compliance with occupational safety standards.",
-      "whyItMatters": "Relevant for questions on disaster management, industrial hazard mitigation, environmental law enforcement, and labour safety regulations."
-    },
-    {
-      "headline": "MeitY issues consultation paper proposing VPN registration and social media interoperability",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/technology/it-ministry-publishes-online-safety-consultation-paper-mooting-vpn-registration-whatsapp-interoperability/article71853571.ece"
-        }
-      ],
-      "date": "2026-12-24",
-      "gsPaper": "GS II & III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Cybersecurity, Internal Security & Right to Privacy",
-      "summary": "The Ministry of Electronics and Information Technology (MeitY) has released a draft consultation paper on online safety. Key proposals include mandatory registration of Virtual Private Network (VPN) service providers and introducing cross-platform interoperability for instant messaging applications like WhatsApp to combat cybercrime and fraud.",
-      "whyItMatters": "Connects to GS II (Data Privacy, Fundamental Rights) and GS III (Cybersecurity frameworks), raising key debates around security vs individual digital privacy."
-    }
-  ],
-  "gs1": [
-    {
-      "headline": "Study highlights severe undercounting and misclassification of intersex persons in Census data",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/health/the-invisible-population-how-india-erases-intersex-persons/article71807379.ece"
-        }
-      ],
-      "date": "2026-12-25",
-      "gsPaper": "GS I",
-      "relevance": "Mains",
-      "importance": "Medium",
-      "topic": "Social Inclusion & Demographics",
-      "summary": "A detailed report points out how national demographic operations systematically omit or misclassify intersex individuals by conflating them with trans gender identities. This undercounting negatively impacts their political representation, resource allocation, and targeted welfare entitlement benefits.",
-      "whyItMatters": "Crucial for GS I (Social Empowerment, Vulnerable Sections) and GS II (Inclusive Policy Making)."
-    }
-  ],
-  "gs2": [
-    {
-      "headline": "Chief Economic Adviser emphasizes need for human oversight and safeguards in AI adoption",
+      "headline": "Economic Survey 2026-27 to Outline Governance Framework for AI Safety and Human Oversight",
       "sources": [
         {
           "name": "Times of India",
@@ -135,33 +43,47 @@
         }
       ],
       "date": "2026-12-26",
-      "gsPaper": "GS II",
+      "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Governance & Technology Regulation",
-      "summary": "Chief Economic Adviser V. Anantha Nageswaran stated that the forthcoming Economic Survey will focus heavily on artificial intelligence governance, advocating for human oversight over automated decision-making. He stressed that framework safeguards must balance technological innovation with human accountability.",
-      "whyItMatters": "Highlights emerging policy approaches to AI ethics and governance, a high-frequency area in Mains papers."
+      "topic": "Artificial Intelligence & Public Policy",
+      "summary": "The Chief Economic Adviser announced that the upcoming Economic Survey 2026-27 will place special emphasis on Artificial Intelligence regulation, safety standards, and human oversight. The strategy advocates for comprehensive safeguards balancing automated decision-making with human accountability.",
+      "whyItMatters": "Crucial for GS III technology governance topics; establishes the state's policy stance on regulating emerging technology without stifling economic innovation."
     },
     {
-      "headline": "Karnataka drafts 'Ruthu Taare' policy focused on midlife women's health and preventive care",
+      "headline": "Proposed Railways (Amendment) Bill to Bring Train-Wrecking Offences Under NIA Act",
       "sources": [
         {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-drafts-ruthu-taare-policy-to-put-midlife-womens-health-on-public-radar/article71856505.ece"
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/train-wrecking-offences-to-be-brought-under-nia-act-through-proposed-railways-bill/articleshow/137062802.cms"
         }
       ],
-      "date": "2026-12-25",
-      "gsPaper": "GS II",
+      "date": "2026-12-26",
+      "gsPaper": "GS II & III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Internal Security & Infrastructure Safety",
+      "summary": "The upcoming Railways (Amendment) Bill, 2026 proposes to bring acts of train sabotage and severe railway disruption under the schedule of the National Investigation Agency (NIA) Act. The legislation also establishes regulatory frameworks for next-generation transit systems like Maglev and Hyperloop.",
+      "whyItMatters": "Directly impacts internal security architecture and infrastructure vulnerability, enabling central investigative bodies to handle severe infrastructure sabotage."
+    },
+    {
+      "headline": "Free Trade Agreement Outreach Initiative Launched to Help Indian Exporters Capitalise on Concessions",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/fta-push-government-plans-nationwide-outreach-to-help-exporters-unlock-trade-deal-benefits/articleshow/137077299.cms"
+        }
+      ],
+      "date": "2026-12-27",
+      "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "Medium",
-      "topic": "Issues Relating to Development & Management of Social Sector/Health",
-      "summary": "The Karnataka government has drafted a dedicated health policy titled 'Ruthu Taare' to address midlife health issues in women aged 35 and above. The policy proposes annual preventive health screenings, specialized clinics, health cards, and strict guidelines to curb unnecessary hysterectomies.",
-      "whyItMatters": "Serves as an excellent state-level case study for GS II answers on targeted healthcare interventions and gender-sensitive policy formulation."
-    }
-  ],
-  "gs3": [
+      "topic": "Foreign Trade & Export Promotion",
+      "summary": "The Ministry of Commerce and Industry will launch a nationwide outreach campaign to educate Indian exporters and MSMEs on utilizing duty concessions under newly signed Free Trade Agreements (FTAs). Ground-level workshops will connect domestic industrial clusters with overseas market opportunities.",
+      "whyItMatters": "Addresses the historically low utilization rate of FTAs by Indian businesses, a key structural bottleneck in expanding India's merchandise export footprint."
+    },
     {
-      "headline": "Inadequate use of Turtle Excluder Devices and illegal trawling threaten Olive Ridley turtles off Andhra coast",
+      "headline": "Illegal Trawling and Unused Turtle Excluder Devices Endanger Olive Ridley Migration off Andhra Coast",
       "sources": [
         {
           "name": "The Hindu",
@@ -170,30 +92,68 @@
       ],
       "date": "2026-12-26",
       "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
+      "relevance": "Prelims",
+      "importance": "Medium",
       "topic": "Biodiversity Conservation & Marine Ecology",
-      "summary": "Despite community-led nesting initiatives along the Andhra Pradesh coastline, Olive Ridley sea turtles face severe mortality from mechanised trawlers operating illegally in breeding zones. Conservationists emphasize strict enforcement of mandatory Turtle Excluder Devices (TEDs) and temporary near-shore fishing bans during nesting months.",
-      "whyItMatters": "Directly relevant to GS III (Conservation of endangered species, coastal ecology management, and human-wildlife conflict)."
-    },
+      "summary": "Non-compliance with mandatory Turtle Excluder Devices (TEDs) by mechanized fishing trawlers threatens Olive Ridley sea turtles migrating along the Andhra Pradesh coast. Conservationists are advocating for a seasonal fishing ban within 20 km of critical breeding zones, modeled on Odisha's protection framework.",
+      "whyItMatters": "Frequent Prelims focus area covering marine species, wildlife protection measures, coastal zone management, and human-wildlife conflict mitigation."
+    }
+  ],
+  "gs1": [
     {
-      "headline": "India's fiscal deficit projected to drop to 4% of GDP by FY28 under ongoing fiscal consolidation",
+      "headline": "Gendered Impact of Heat Stress Exacerbates Socio-Economic Vulnerability of Women in India",
       "sources": [
         {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/indias-debt-ratio-may-drop-to-53-6-by-fy28-but-higher-spending-could-pose-a-challenge/articleshow/137055542.cms"
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/health/extreme-heat-and-womens-health/article71830325.ece"
         }
       ],
-      "date": "2026-12-26",
-      "gsPaper": "GS III",
-      "relevance": "Both",
+      "date": "2026-12-27",
+      "gsPaper": "GS I",
+      "relevance": "Mains",
       "importance": "Medium",
-      "topic": "Fiscal Policy & Government Budgeting",
-      "summary": "According to economic projections, India's general government debt-to-GDP ratio could decline to 53.6% by FY28, with the central fiscal deficit reducing to 4% of GDP. However, upcoming liabilities such as the Eighth Pay Commission implementation and elevated subsidy bills remain potential fiscal headwinds.",
-      "whyItMatters": "Useful for macroeconomics questions regarding public debt sustainability, FRBM compliance, and fiscal management challenges."
+      "topic": "Women Empowerment & Climate Vulnerability",
+      "summary": "Studies indicate that rising extreme temperatures disproportionately affect rural and informal women workers in India due to gendered labor roles, biological factors, and lack of healthcare access. The psychological and physiological toll on women remains underrepresented in public health policy.",
+      "whyItMatters": "Useful for GS I Social Issues (Women's issues, societal impact of climate change) and GS III Climate Change Adaptation strategies."
+    }
+  ],
+  "gs2": [
+    {
+      "headline": "Supreme Court Review Sought Over Reservation Withdrawal for Converted Christians",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/thirumavalavan-urges-tn-govt-to-obtain-supreme-court-stay-on-verdict-withdrawing-reservation-for-converted-christians/article71861633.ece"
+        }
+      ],
+      "date": "2026-12-27",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Constitutional Provisions & Affirmative Action",
+      "summary": "Demands have been raised for state intervention to stay a judicial verdict that revokes affirmative action benefits for Scheduled Caste converts to Christianity. The issue touches upon Fundamental Rights under Articles 14, 15, and 16 of the Constitution.",
+      "whyItMatters": "Revisits the long-standing debate on religious criteria in Scheduled Caste status, Presidential Orders under Article 341, and constitutional equality principles."
     },
     {
-      "headline": "Scientists deploy 'AutoDNA' agentic AI platform to automate complex laboratory research",
+      "headline": "Absence of Centralized Data on Inter-State Transport of Captive Elephants Raises Regulation Concerns",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/union-government-does-not-maintain-data-on-inter-state-transfer-of-captive-elephants-minister-tells-rajya-sabha/article71861663.ece"
+        }
+      ],
+      "date": "2026-12-27",
+      "gsPaper": "GS II",
+      "relevance": "Prelims",
+      "importance": "Medium",
+      "topic": "Government Policies & Wildlife Governance",
+      "summary": "The Union Environment Ministry informed Parliament that the Central government does not maintain a consolidated database on the inter-state transfer of captive elephants. Such movements are governed locally under the Wildlife (Protection) Act, 1972, and the Captive Elephant (Transfer or Transport) Rules, 2024.",
+      "whyItMatters": "Highlights regulatory gaps in wildlife governance and statutory rules oversight for animal welfare in India."
+    }
+  ],
+  "gs3": [
+    {
+      "headline": "Agentic AI Demonstrates Capacity to Automate Complex Chemical and Biological Experiments",
       "sources": [
         {
           "name": "The Hindu",
@@ -202,117 +162,162 @@
       ],
       "date": "2026-12-26",
       "gsPaper": "GS III",
-      "relevance": "Prelims",
+      "relevance": "Both",
       "importance": "Medium",
-      "topic": "Awareness in IT, AI & Biotechnology",
-      "summary": "Researchers have unveiled 'AutoDNA', an autonomous Agentic Artificial Intelligence platform designed to independently design, execute, and analyze intricate biological experiments. The system demonstrates the capability of AI to transition from basic data synthesis to active scientific experimentation.",
-      "whyItMatters": "High relevance for Science & Tech MCQs on artificial intelligence applications in biological research and automation."
+      "topic": "Science & Technology - Artificial Intelligence",
+      "summary": "Researchers have demonstrated 'AutoDNA', an autonomous Agentic AI system capable of executing complex laboratory experiments independently. Agentic AI moves beyond generative text to planning, tool-use, and automated execution in scientific research.",
+      "whyItMatters": "Illustrates the technological evolution from Generative AI to Agentic AI and its disruptive potential in R&D, pharmaceuticals, and scientific discoveries."
+    },
+    {
+      "headline": "Indian Pharmaceutical Alliance Opposes Data Exclusivity Provisions in Trade Agreements",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/health/ipa-opposes-data-exclusivity-warns-of-delays-in-affordable-generic-medicines/article71859042.ece"
+        }
+      ],
+      "date": "2026-12-26",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Intellectual Property Rights & Public Health",
+      "summary": "The Indian Pharmaceutical Alliance (IPA) has reiterated strong opposition to incorporating data exclusivity clauses in ongoing Free Trade Agreement negotiations. Industry experts warn that data exclusivity would extend monopoly periods for foreign drugmakers and delay access to affordable generic medicines.",
+      "whyItMatters": "Core IPR and public health topic involving TRIPS flexibility, Section 3(d) of the Indian Patents Act, and protection of India's role as the 'Pharmacy of the Global South'."
+    },
+    {
+      "headline": "Unregistered Coal Mining Operations Expose Gaps in Mine Safety Enforcement in Megahalaya",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-cm-directs-officials-to-identify-those-behind-coal-mine-blast-police-form-sit/article71861527.ece"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/meghalaya-coal-mine-blast-3-more-interconnected-rat-hole-mines-found/articleshow/137078868.cms"
+        }
+      ],
+      "date": "2026-12-27",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "Medium",
+      "topic": "Disaster Management & Environmental Law",
+      "summary": "An investigation into a fatal coal mine explosion in Meghalaya uncovered multiple interconnected illegal rat-hole mining caverns. Despite National Green Tribunal bans on unscientific rat-hole mining in the region, enforcement challenges persist due to difficult terrain and local governance complexities.",
+      "whyItMatters": "Examines NGT ban enforcement, environmental degradation, disaster management preparedness in illegal mining belts, and local safety regulations."
     }
   ],
   "gs4": [],
   "prelimsRadar": [
     {
-      "fact": "High-Endurance Autonomous Underwater Vehicle (HE-AUV)",
-      "category": "Terminology",
-      "detail": "An indigenous unmanned underwater platform developed by DRDO for long-range seabed mapping, sub-surface reconnaissance, and maritime domain awareness."
+      "fact": "Captive Elephant (Transfer or Transport) Rules, 2024",
+      "category": "Schemes",
+      "detail": "Framed under the Wildlife (Protection) Act, 1972, regulating conditions under which captive elephants can be transferred across state borders."
     },
     {
       "fact": "Turtle Excluder Device (TED)",
       "category": "Terminology",
-      "detail": "A specialized grid integrated into trawl nets that allows captured sea turtles to escape unharmed while retaining targeted fish catches."
+      "detail": "A specialized grid fitted to a commercial trawl net that allows large marine animals such as sea turtles to escape while retaining fish."
     },
     {
-      "fact": "Interpol Silver Notice",
+      "fact": "Kyasanur Forest Disease (KFD)",
+      "category": "Terminology",
+      "detail": "A tick-borne viral hemorrhagic fever endemic to the Western Ghats region of Karnataka, commonly known as Monkey Fever."
+    },
+    {
+      "fact": "Bremer Canyon",
+      "category": "Places",
+      "detail": "A marine hotspot off the southwestern coast of Western Australia known for deep-water ecological aggregations of killer whales and giant squids."
+    },
+    {
+      "fact": "Agentic AI",
+      "category": "Terminology",
+      "detail": "AI systems designed to pursue complex multi-step goals autonomously with minimal human intervention, utilizing digital tools and planning capabilities."
+    },
+    {
+      "fact": "Technology Development Board (TDB)",
       "category": "Organizations",
-      "detail": "A global notice issued by Interpol to identify, locate, and track assets linked to illicit international criminal activities and drug trafficking networks."
-    },
-    {
-      "fact": "Little Andaman (Dugong Creek)",
-      "category": "Places",
-      "detail": "Located in the Andaman and Nicobar archipelago, recently highlighted during major maritime law enforcement operations against synthetic drug smuggling."
-    },
-    {
-      "fact": "Wisdom (Laysan Albatross)",
-      "category": "Species",
-      "detail": "The world's oldest known wild bird, a Laysan Albatross aged at least 75 years, which nests on the remote Pacific Midway Atoll."
-    },
-    {
-      "fact": "Milne Ice Shelf",
-      "category": "Places",
-      "detail": "Canada's last intact Arctic ice shelf whose collapse permanently drained a unique multi-thousand-year-old epishelf lake ecosystem."
+      "detail": "A statutory body under the Department of Science and Technology (DST) that provides financial assistance to industrial concerns attempting commercial application of indigenous technology."
     }
   ],
   "quiz": [
     {
-      "question": "Which of the following provisions were included in the recently passed GST amendment Bills in Parliament?",
+      "question": "Regarding the regulation of captive elephants in India, consider the following statements:\n1. The inter-state transport of captive elephants is regulated under the Wildlife (Protection) Act, 1972.\n2. The Ministry of Environment, Forest and Climate Change maintains a real-time centralized digital registry for all inter-state captive elephant transfers.\nWhich of the statements given above is/are correct?",
       "options": [
-        "A) Power of arrest extended to ground-level inspectors for all default cases.",
-        "B) Complete removal of tax officers' arrest powers and elevation of prosecution threshold to ₹5 crore.",
-        "C) Elimination of all corporate tax exemptions across manufacturing sectors.",
-        "D) Mandatory imprisonment for delay in filing returns beyond 30 days."
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
       ],
-      "correctIndex": 1,
-      "explanation": "The GST amendments decriminalised minor procedural errors by stripping arrest powers for routine disputes and raising the threshold for criminal prosecution to ₹5 crore."
+      "correctIndex": 0,
+      "explanation": "Statement 1 is correct (regulated under the Wildlife Protection Act and 2024 Rules). Statement 2 is incorrect because the Union government explicitly clarified in Parliament that it does not maintain centralized data on inter-state captive elephant transfers."
     },
     {
-      "question": "What primary ecological benefit does the mandatory installation of Turtle Excluder Devices (TEDs) on mechanised trawlers provide?",
+      "question": "Which of the following best describes the function of a Turtle Excluder Device (TED)?",
       "options": [
-        "A) Preventing plastic pollution from entangling pelagic fish.",
-        "B) Allowing endangered sea turtles like Olive Ridleys to escape from fishing nets.",
-        "C) Monitoring deep-sea coral reef degradation using acoustic sensors.",
-        "D) Increasing commercial fish yield by sifting out ocean debris."
+        "A acoustic warning system placed on coastal lighthouses to deter sea turtles from polluted shores",
+        "A specialized hatch in commercial fishing nets allowing trapped sea turtles to escape safely",
+        "A satellite tracking device attached to female sea turtles during nesting seasons",
+        "A chemical barrier applied near river mouths to prevent invasive marine predators"
       ],
       "correctIndex": 1,
-      "explanation": "Turtle Excluder Devices (TEDs) are specialized escape hatches fitted into trawl nets to prevent accidental drowning of sea turtles during commercial fishing."
+      "explanation": "A Turtle Excluder Device (TED) is a specialized grid integrated into trawl nets that permits large marine creatures like turtles to escape without allowing the caught fish to escape."
     },
     {
-      "question": "The 'AutoDNA' platform recently reported in scientific literature refers to:",
+      "question": "Consider the following statements regarding Kyasanur Forest Disease (KFD):\n1. It is caused by a bacterium transmitted through contaminated water bodies.\n2. It is endemic to parts of the Western Ghats region in India.\nWhich of the statements given above is/are correct?",
       "options": [
-        "A) A DNA-based computational chip developed for quantum encryption.",
-        "B) An Agentic AI framework designed to perform and execute complex biological laboratory experiments.",
-        "C) A national database for tracking endangered wildlife genetics in India.",
-        "D) A gene-editing tool used exclusively for climate-resilient crop breeding."
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
       ],
       "correctIndex": 1,
-      "explanation": "AutoDNA is an Agentic Artificial Intelligence system capable of autonomously conducting biological laboratory protocols and experiment analysis."
+      "explanation": "Statement 1 is incorrect as KFD is caused by a virus (Kyasanur Forest Disease Virus) transmitted primarily by hard ticks. Statement 2 is correct as it is endemic to regions in the Western Ghats (notably Karnataka)."
+    },
+    {
+      "question": "With reference to Intellectual Property Rights in pharmaceuticals, what is 'Data Exclusivity'?",
+      "options": [
+        "A period during which clinical trial data submitted by an innovator company cannot be relied upon by generic companies to obtain regulatory approval",
+        "The mandatory sharing of drug formulation blueprints with open-source medical repositories",
+        "A patent extension granted exclusively for rare disease formulations",
+        "The complete exemption of generic drug makers from clinical trial requirements"
+      ],
+      "correctIndex": 0,
+      "explanation": "Data exclusivity provides a period of protection to clinical trial data submitted by an originator, preventing regulatory authorities from relying on that data to approve generic equivalents during that timeframe."
     }
   ],
   "schemes": [
     {
-      "name": "Ruthu Taare Policy (Draft)",
-      "ministry": "Department of Health and Family Welfare, Government of Karnataka",
-      "beneficiaries": "Women aged 35 years and above",
-      "objective": "To address midlife women's health needs through dedicated diagnostic services, preventive screenings, and regulations against unnecessary medical procedures.",
+      "name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+      "ministry": "Ministry of Health and Family Welfare",
+      "beneficiaries": "Bottom 40% vulnerable families of Indian population based on SECC data",
+      "objective": "Provide health coverage up to ₹5 lakh per family per year for secondary and tertiary care hospitalization.",
       "keyFeatures": [
-        "Issuance of specialized midlife health cards for eligible women.",
-        "Establishment of dedicated health clinics for hormonal and reproductive health management.",
-        "Protocols and clinical audits to curb unnecessary and avoidable hysterectomies."
+        "Cashless and paperless treatment at empanelled public and private hospitals",
+        "Covers pre-hospitalization and post-hospitalization expenses",
+        "No restriction on family size, age, or gender"
       ],
-      "funding": "State Government funded implementation",
-      "upscRelevance": "Useful as a state-specific initiative for GS II health governance and social justice issues."
+      "funding": "Centrally Sponsored Scheme with funding shared 60:40 between Centre and States (90:10 for NE/Himalayan States)",
+      "upscRelevance": "Demonstrates public health delivery infrastructure; recently highlighted for supporting over 69,000 childhood cancer treatment admissions across the country."
     }
   ],
   "mainsEnrichment": [
     {
-      "topic": "Ease of Doing Business & Tax Reforms",
+      "topic": "Intellectual Property & Healthcare Access",
       "points": [
-        "Decriminalisation of tax laws: Raising the GST criminal prosecution threshold to ₹5 crore reduces administrative harassment and operational risks for businesses.",
-        "Waiving minor notices: Scrapping demand notices under ₹10,000 prevents minor procedural backlogs from clogging tax tribunals and judicial courts."
+        "Indian Pharmaceutical Alliance (IPA) stance: Incorporating Data Exclusivity in trade deals extends drug monopolies beyond the standard 20-year patent period, delaying generic entry and reducing affordable medicine access in developing nations."
       ]
     },
     {
-      "topic": "Clean Energy Transition",
+      "topic": "Energy Transition & Clean Tech",
       "points": [
-        "Non-fossil milestone: India's non-fossil installed capacity reaching 55.9% (318.48 GW) demonstrates rapid progress toward achieving its 500 GW target by 2030."
+        "India's Non-Fossil Generation Capacity achieved 55.9% of total installed power capacity (crossing 309 GW in renewables alone), demonstrating rapid structural transition ahead of the 2030 COP target deadlines."
       ]
     }
   ],
   "whatToRemember": [
-    "Parliament passed GST amendments removing tax officers' arrest powers and raising the prosecution threshold to ₹5 crore.",
-    "DRDO is developing an indigenous High-Endurance Autonomous Underwater Vehicle (HE-AUV) to strengthen sub-surface surveillance in the Indian Ocean.",
-    "SEBI scrapped the Additional Disclosure Framework for Foreign Portfolio Investors to ease capital inflows.",
-    "India became the world's 3rd largest renewable energy producer with non-fossil sources comprising over 55.9% of total capacity.",
-    "MeitY mooted a policy proposing mandatory VPN registration and social media interoperability in its online safety paper.",
-    "Enforcement of Turtle Excluder Devices (TEDs) remains critical for protecting Olive Ridley turtles off the Andhra Pradesh coast."
+    "India reached 309.7 GW in total renewable energy capacity, ranking third globally with non-fossil sources making up 55.9% of power capacity.",
+    "The upcoming Economic Survey 2026-27 will focus heavily on AI safety oversight and balancing automated decision-making with human authority.",
+    "Proposed amendments to the Railways Bill seek to include train sabotage under the National Investigation Agency (NIA) Act schedule.",
+    "Great Nicobar ICTP project faces local friction due to the displacement of indigenous Nicobarese communities from ancestral lands like Chingenh village.",
+    "Indian pharma sector opposes Data Exclusivity clauses in FTAs, citing risks to generic drug availability and TRIPS flexibilities."
   ]
 }
