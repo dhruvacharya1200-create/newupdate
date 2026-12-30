@@ -1,330 +1,288 @@
 {
-  "date": "2026-12-28",
-  "updatedAt": "2026-12-28T12:11:14.617Z",
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-30T11:08:12.959Z",
   "frontPage": [
     {
-      "headline": "India-Bangladesh Ties Tested as Former PM Sheikh Hasina’s Attempted Return Fails at Border",
+      "headline": "Parliament Passes Key GST Amendment Bills Limiting Officer Powers and Easing MSME Compliance",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece"
+          "url": "https://www.thehindu.com/opinion/editorial/coming-of-age-on-the-three-gst-amendment-bills/article71869041.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/hasina-tests-dhakas-resolve-with-return-bid-india-sees-little-merit-in-extradition-request/articleshow/137106862.cms"
+          "url": "https://timesofindia.indiatimes.com/india/from-railway-safety-to-changes-in-gst-laws-key-bills-passed-during-parliament-winter-session-2026/articleshow/137166638.cms"
         }
       ],
-      "date": "2026-12-28",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "India and its Neighborhood- Relations",
-      "summary": "Former Bangladesh Prime Minister Sheikh Hasina attempted to re-enter Bangladesh via the Petrapole border in West Bengal but was denied entry by Bangladeshi authorities. India reiterated that Hasina entered the country legally and indicated limited merit in Dhaka's extradition requests while issuing an advisory for Indian citizens in Bangladesh.",
-      "whyItMatters": "This development impacts bilateral stability, border security management, and diplomatic relations with India's immediate eastern neighbour under the interim administration."
-    },
-    {
-      "headline": "Parliamentary Debate Focuses on Tribal Rights, Land Acquisition, and Forest Conservation",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece"
-        },
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece"
-        }
-      ],
-      "date": "2026-12-28",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Government Policies and Welfare Schemes for Vulnerable Sections",
-      "summary": "Lok Sabha debates highlighted issues surrounding tribal land rights, forest clearances, and reservation policies, with specific focus on development projects in Chhattisgarh's Hasdeo Arand and the Great Nicobar infrastructure project. Opposition members raised concerns regarding indigenous rights under the Forest Rights Act.",
-      "whyItMatters": "Highlights the tension between infrastructure development and rights of indigenous populations under Scheduled Tribes governance and environmental laws."
-    },
-    {
-      "headline": "Fatal Meghalaya Coal Mine Explosion Highlights Continued Illegal Rat-Hole Mining Challenges",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/meghalaya/reports-from-assam-put-the-death-toll-at-18-as-rescue-workers-continue-search-operation-for-the-third-successive-day-pressure-groups-and-activists-demand-independent-probe/article71864518.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/meghalaya-coal-mine-blast-3-arrested-in-illegal-rat-hole-mining-case/articleshow/137096813.cms"
-        }
-      ],
-      "date": "2026-12-28",
+      "date": "2026-12-30",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Disaster Management & Industrial Safety",
-      "summary": "A fatal blast at an illegal coal mine in Meghalaya led to multiple casualties and arrests. Activists and local groups have demanded independent probes into the persistence of unscientific rat-hole mining despite National Green Tribunal (NGT) bans.",
-      "whyItMatters": "Underscores enforcement gaps in environmental regulations, labor safety standards, and illegal resource extraction in the Northeast."
+      "topic": "Indian Economy and Taxation",
+      "summary": "Parliament passed three crucial GST Amendment Bills aimed at improving the tax framework. The legislation removes arrest powers of GST officers, halts tax notices for amounts below ₹10,000, curbs intrusive inspection of interstate goods, and simplifies paperwork for MSMEs.",
+      "whyItMatters": "Connects directly to Tax Reforms, Ease of Doing Business, and Fiscal Federalism. Helps eliminate 'tax terrorism' and reduces litigation burdens on small businesses."
     },
     {
-      "headline": "Railways (Amendment) Bill Introduced with Stricter Penalties and Framework for High-Speed Corridors",
+      "headline": "Centre Constitutes High-Level Panel to Review National Mineral Policy",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/opposition-seeks-parliamentary-panel-scrutiny-of-railways-amendment-bill-over-privatisation-concerns/article71864725.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/railways-amendment-bill-proposes-rs-2000-fine-for-taking-blankets-and-linen-rs-3000-for-damaging-seats-and-stone-pelting-offenders-who-fail-to-pay-could-face-jail-bill-also-proposes-enabling-a-separate-regulatory-framework-for-bullet-trains-high-speed-corridors/articleshow/137095936.cms"
+          "url": "https://www.thehindu.com/business/Economy/centre-sets-up-panel-to-review-national-mineral-policy/article71872364.ece"
         }
       ],
-      "date": "2026-12-28",
+      "date": "2026-12-30",
       "gsPaper": "GS III",
       "relevance": "Both",
-      "importance": "Medium",
-      "topic": "Infrastructure: Railways & Regulatory Frameworks",
-      "summary": "The Railways (Amendment) Bill introduced in Parliament proposes enhanced penalties for property damage and theft on trains while establishing a separate regulatory architecture for operationalising bullet trains and high-speed rail corridors.",
-      "whyItMatters": "Directly impacts transport infrastructure governance, public asset protection, and legal frameworks for high-speed rail development."
+      "importance": "High",
+      "topic": "Mineral Resources and Sustainable Mining",
+      "summary": "The Union Government has set up an expert committee to review and revise the National Mineral Policy. The updated policy aims to promote sustainable mining practices, enhance regulatory transparency, strengthen enforcement, and foster balanced socio-economic development.",
+      "whyItMatters": "Crucial for GS III topics on Industry and Resource Distribution. Mining sector reforms are essential for domestic supply chain security, critical minerals access, and environmental sustainability."
     },
     {
-      "headline": "United States Conducts Direct Military Strikes on Targets in Cuba Citing Security Concerns",
+      "headline": "Union Government Enacts Regulation for Dedicated Local Body Election Commission in Four UTs",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece"
+          "url": "https://www.thehindu.com/news/national/four-uts-to-have-separate-election-commission-for-local-body-polls/article71871712.ece"
+        }
+      ],
+      "date": "2026-12-30",
+      "gsPaper": "GS II",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Local Governance and Constitutional Bodies",
+      "summary": "The President has notified the Election Commission for Union Territories Regulation, 2026. Under this framework, a single Election Commissioner appointed by the President will oversee local body elections across four Union Territories.",
+      "whyItMatters": "Relevant for Constitutional and Democratic Decentralisation topics. Strengthens local self-governance institutions in UTs as mandated under Articles 243K and 243ZA principles."
+    },
+    {
+      "headline": "Parliamentary Panel Highlights India's Unpreparedness for Full Crypto Regulation Amid Rising Cyber Frauds",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Economy/india-is-not-prepared-for-comprehensive-regulation-of-cryptos-finds-parliamentary-standing-committee/article71868849.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/world/us/we-are-locked-and-loaded-trump-announces-us-strike-on-cuba-military-facility-naval-shipyard-destroyed/articleshow/137101301.cms"
+          "url": "https://timesofindia.indiatimes.com/india/delhi-police-uncovers-rs-8000-crore-crypto-trail-arrests-23-in-pan-india-cyber-fraud-crackdown/articleshow/137161533.cms"
         }
       ],
-      "date": "2026-12-28",
+      "date": "2026-12-30",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Cybersecurity & Financial Regulation",
+      "summary": "The Parliamentary Standing Committee on Finance concluded that India is currently ill-equipped to enforce comprehensive cryptocurrency regulation, recommending a review of crypto taxation and enhanced investor protections. Concurrently, law enforcement uncovered an ₹8,000 crore fraudulent crypto transaction network across India.",
+      "whyItMatters": "Directly links to Cyber Security, Money Laundering, and Financial Market Regulation under GS III. Highlights structural hurdles in regulating decentralized digital assets."
+    },
+    {
+      "headline": "Pavan Kapoor Assumes Charge as India's New Foreign Secretary",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/who-is-pavan-kapoor-indias-new-foreign-secretary-takes-charge-succeeds-vikram-misri/articleshow/137162927.cms"
+        }
+      ],
+      "date": "2026-12-30",
       "gsPaper": "GS II",
       "relevance": "Prelims",
-      "importance": "High",
-      "topic": "Effect of Policies and Politics of Developed Countries on India's Interests",
-      "summary": "The United States carried out military strikes targeting a naval shipyard and reported drone development facilities in Havana, Cuba. Cuba condemned the action as a violation of international law and sovereign territory, while the US FAA restricted flights over Cuban airspace.",
-      "whyItMatters": "Signals growing geopolitics-driven instability in the Caribbean region and escalating unilateral security interventions."
-    },
-    {
-      "headline": "Tobacco Board (Amendment) Bill Introduced to Reform Regulatory Framework for Farmers",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tobacco-board-amendment-bill-introduced-in-lok-sabha-to-ease-regulatory-burden-on-farmers/article71864468.ece"
-        }
-      ],
-      "date": "2026-12-28",
-      "gsPaper": "GS II & III",
-      "relevance": "Both",
       "importance": "Medium",
-      "topic": "Government Policies & Agriculture Governance",
-      "summary": "The Tobacco Board (Amendment) Bill was introduced in the Lok Sabha to simplify compliance, strengthen board governance, and decriminalize minor technical offences by replacing criminal prosecution with civil penalties.",
-      "whyItMatters": "Aligns with the government's broader initiative towards ease of doing business and decriminalizing minor technical compliance breaches in agricultural bodies."
+      "topic": "India's Foreign Policy Leadership",
+      "summary": "Senior diplomat Pavan Kapoor has officially taken charge as the Foreign Secretary of India, taking over the office from Vikram Misri.",
+      "whyItMatters": "Important for institutional leadership context in Indian foreign policy execution and diplomatic engagements."
     }
   ],
   "gs1": [
     {
-      "headline": "Fossils Discovered in Jammu Reveal Pocket-Sized Prehistoric Hippo Relative",
+      "headline": "Super El Niño and Winter Dynamics to Aggravate North India Air Pollution",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/jammu-teeth-fossils-point-to-a-pocket-sized-relative-of-hippos/article71861487.ece"
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-super-el-nino-will-also-affect-north-indias-air-quality-in-2027/article71868964.ece"
         }
       ],
-      "date": "2026-12-27",
-      "gsPaper": "GS I",
-      "relevance": "Prelims",
+      "date": "2026-12-30",
+      "gsPaper": "GS I & III",
+      "relevance": "Both",
       "importance": "Medium",
-      "topic": "Paleontology & Geological History",
-      "summary": "Researchers identified teeth fossils discovered in Rajouri, Jammu & Kashmir, belonging to a small prehistoric relative of hippopotamuses. The newly discovered species has been named *Lilliputia gujjarorum* in honor of the local Gujjar community.",
-      "whyItMatters": "Provides insights into the palaeo-environment and biodiversity of the Indian subcontinent during historical evolutionary eras."
+      "topic": "Climatology and Environmental Pollution",
+      "summary": "Analysis of historical IMD meteorological data indicates that the 'Super El Niño' phenomenon will lead to drier, colder, and less windy conditions in early 2027. Reduced rainfall lowers the atmospheric washout of pollutants, trapping particulate matter over the Indo-Gangetic plains.",
+      "whyItMatters": "Demonstrates the direct linkage between macro-climatic phenomena (El Niño) and localized environmental crises (air quality hazards)."
     }
   ],
   "gs2": [
     {
-      "headline": "Tamil Nadu Declares Drought Following Severe Deficit in Northeast Monsoon",
+      "headline": "NFHS-6 Confirms India's Total Fertility Rate at 2.0; Government Focuses on Maternal Health",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece"
+          "url": "https://www.thehindu.com/news/national/indias-tfr-20-as-per-nfhs-6-no-panel-set-up-on-declining-fertility-nadda/article71868311.ece"
         }
       ],
-      "date": "2026-12-28",
+      "date": "2026-12-30",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Disaster Management & Federal Relief Governance",
-      "summary": "The Tamil Nadu government officially declared drought conditions across parts of the state due to a major deficit during the Northeast monsoon season. The declaration facilitates official relief assistance, crop damage assessment, and financial relief for affected farmers.",
-      "whyItMatters": "Demonstrates the administrative process of state-level drought declarations and climate vulnerability in peninsular India dependent on seasonal monsoons."
-    },
-    {
-      "headline": "Madhya Pradesh High Court Rules Divorced Daughters Eligible for Family Pension Subject to Dependency",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/divorced-daughter-seeks-fathers-family-pension-after-both-parents-die-but-authorities-reject-her-claim-madhya-pradesh-high-court-rules-in-her-favour-saying-pension-rules-cannot-irrationally-exclude-divorced-daughters-from-definition-of-family-but-she-has-to-prove-dependency/articleshow/137100720.cms"
-        }
-      ],
-      "date": "2026-12-28",
-      "gsPaper": "GS II",
-      "relevance": "Mains",
-      "importance": "Medium",
-      "topic": "Judiciary & Social Justice",
-      "summary": "The Madhya Pradesh High Court held that pension rules cannot arbitrarily exclude divorced daughters from the definition of family for government pension entitlement, provided they fulfill established dependency criteria.",
-      "whyItMatters": "Serves as a judicial precedent promoting social security rights and non-discrimination against divorced women under public employment benefit rules."
+      "topic": "Population and Associated Issues / Health",
+      "summary": "The Health Ministry stated in Parliament that according to NFHS-6, India's Total Fertility Rate (TFR) stands at 2.0, below the replacement level of 2.1. The government highlighted that full immunisation coverage has reached 98% and medical seats have increased substantially.",
+      "whyItMatters": "Demographic transition is a core GS I/II topic. A TFR below replacement rate has significant long-term implications for social security, labor supply, and healthcare delivery."
     }
   ],
   "gs3": [
     {
-      "headline": "Jal Shakti Ministry Highlights Telangana's Adilabad Model for Reducing Chemical Fertilizer Usage",
+      "headline": "RBI Data Highlights Sharp Rise in Payment Frauds and Household Deposit Share",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/telangana/jal-shakti-ministry-identifies-adilabads-264-fall-in-fertilizer-sales-as-a-replicable-model/article71864508.ece"
+          "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece"
         }
       ],
-      "date": "2026-12-28",
+      "date": "2026-12-30",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Sustainable Agriculture & Soil Conservation",
-      "summary": "The Union Ministry of Jal Shakti has identified Adilabad district's 26.4% reduction in chemical fertilizer sales as a national replicable model. The decline was achieved via a 'sell right, apply right, grow right' strategy preventing fertilizer diversion and encouraging balanced application.",
-      "whyItMatters": "Offers a practical case study for sustainable farming practices, reduction of agricultural input subsidies, and groundwater protection."
+      "topic": "Banking Sector and Cyber Security in Finance",
+      "summary": "RBI figures show digital payment fraud rose 30% to ₹5,022 crore in 2026 across 35.2 lakh incidents. Concurrently, households contribute 58.3% of total bank deposits, while credit growth continues to outshine deposit growth, forcing banks to turn to certificates of deposit.",
+      "whyItMatters": "Underlines system risks in digital payments architecture and structural liquidity challenges in the Indian banking system."
     },
     {
-      "headline": "Multiple Cooperative and Commercial Banks Targeted in Recent Wave of Cyber Security Incidents",
+      "headline": "Mechanism of Drought Declaration in India: Criteria and Administrative Units",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/saraswat-9th-bank-hit-by-cyber-incident-in-2-months/articleshow/137093989.cms"
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/drought-declaration-2026-tamil-nadu-gujarat-karnataka-explained/article71868234.ece"
         }
       ],
-      "date": "2026-12-28",
+      "date": "2026-12-30",
       "gsPaper": "GS III",
       "relevance": "Both",
-      "importance": "High",
-      "topic": "Cybersecurity & Financial Infrastructure",
-      "summary": "Axis Bank and Saraswat Co-operative Bank reported cyber security incidents, leading to temporary suspensions of certain digital services. This marks a surge in cybersecurity threats targeted at India's banking sector over recent months.",
-      "whyItMatters": "Highlights critical vulnerabilities in national financial infrastructure and the necessity of robust cybersecurity protocols mandated by RBI and CERT-In."
-    },
-    {
-      "headline": "Prime Minister Directs States to Build District-Level Strategies to Maximize FTA Benefits",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/pm-modi-asks-states-to-frame-district-level-strategies-to-tap-fta-opportunities/articleshow/137085639.cms"
-        }
-      ],
-      "date": "2026-12-27",
-      "gsPaper": "GS III",
-      "relevance": "Mains",
       "importance": "Medium",
-      "topic": "Effects of Liberalization on the Economy & Trade Policy",
-      "summary": "At the Chief Secretaries’ Conference, the Prime Minister urged state governments to establish district-specific export strategies to leverage recent Free Trade Agreements (FTAs) and boost national export capability toward targets.",
-      "whyItMatters": "Connects international trade frameworks with grassroots manufacturing and district-level economic governance (Districts as Export Hubs)."
+      "topic": "Disaster Management and Agriculture",
+      "summary": "Drought declarations in India are assessed at the smallest administrative units (taluks, mandals, or districts) using parameters like rainfall deficit, soil moisture indices, reservoir levels, and crop damage under the Manual for Drought Management.",
+      "whyItMatters": "Essential for understanding Disaster Management frameworks, state relief funding mechanisms, and rural employment interventions during agrarian distress."
     }
   ],
   "gs4": [],
   "prelimsRadar": [
     {
-      "fact": "Lilliputia gujjarorum",
+      "fact": "Rare Violet Coral Fungus (Clavulinopsis zollingeri)",
+      "category": "Species",
+      "detail": "Discovered in Karbi Anglong, Assam during a community natural resource survey; known for its striking violet-purple branched structures."
+    },
+    {
+      "fact": "Quadrantid Meteor Shower",
       "category": "Terminology",
-      "detail": "A newly discovered fossil species of a small relative of hippopotamuses identified from teeth fossils in the Rajouri district of Jammu & Kashmir."
+      "detail": "An annual early-January meteor shower known for its short peak window (around 6 hours) and high intensity of bright fireballs."
     },
     {
-      "fact": "Petrapole",
-      "category": "Places",
-      "detail": "The largest land port along the India-Bangladesh border located in North 24 Parganas district, West Bengal."
+      "fact": "Pavan Kapoor",
+      "category": "Personalities",
+      "detail": "Appointed as the Foreign Secretary of India, taking over the position from Vikram Misri."
     },
     {
-      "fact": "Barekuri Cluster",
-      "category": "Places",
-      "detail": "A cluster of 25 villages in Tinsukia district, Assam, noted for community-led conservation coexistence with the endangered Western Hoolock Gibbon."
+      "fact": "Drought Declaration Unit",
+      "category": "Organizations",
+      "detail": "The primary administrative unit for formal drought notification in India is at the Taluk/Mandal/District level based on Union Agriculture Ministry guidelines."
     },
     {
-      "fact": "National Water Awards",
-      "category": "Reports/Indices",
-      "detail": "Organized by the Ministry of Jal Shakti to recognize exemplary work in water resource management. Annamayya district and Nellore Municipal Corporation won top honors in the South Zone."
-    },
-    {
-      "fact": "Adyar and Cooum Rivers",
-      "category": "Places",
-      "detail": "Two major rivers passing through Chennai, Tamil Nadu, highlighted by the Central Pollution Control Board (CPCB) among polluted river stretches."
+      "fact": "Norucholic Acid in Organ Preservation",
+      "category": "Terminology",
+      "detail": "An experimental chemical compound tested during warm machine perfusion to recondition and improve rejected donor livers prior to transplantation."
     }
   ],
   "quiz": [
     {
-      "question": "Consider the following statements regarding the Western Hoolock Gibbon in India:\n1. It is the only ape species found in India.\n2. It is listed as Endangered on the IUCN Red List.\n3. The Barekuri region in Assam is known for community co-existence with this species.\n\nWhich of the statements given above are correct?",
+      "question": "Regarding the statutory process of declaring drought in India, consider the following statements:\n1. Drought is declared at the State level as a single uniform unit.\n2. The Union Ministry of Environment, Forest and Climate Change is the nodal authority for drought declaration.\nWhich of the statements given above is/are correct?",
       "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
       ],
       "correctIndex": 3,
-      "explanation": "All three statements are correct. The Hoolock Gibbon is the sole ape native to India, classified as Endangered, and community conservation practices are prominent in Tinsukia's Barekuri cluster in Assam."
+      "explanation": "Drought is assessed and declared at the sub-state level (taluk, mandal, or district) by State Governments. The Ministry of Agriculture and Farmers Welfare (not Environment Ministry) acts as the nodal central authority."
     },
     {
-      "question": "The Tobacco Board in India functions under the administrative control of which Union Ministry?",
+      "question": "Which of the following recent tax reform steps was passed under the latest GST Amendment Bills?",
       "options": [
-        "A. Ministry of Agriculture and Farmers Welfare",
-        "B. Ministry of Commerce and Industry",
-        "C. Ministry of Health and Family Welfare",
-        "D. Ministry of Consumer Affairs, Food and Public Distribution"
+        "Elimination of GST on all luxury goods",
+        "Removal of arrest powers of GST officers and setting minimum thresholds for tax notices",
+        "Transfer of all GST collection powers exclusively to the Union Government",
+        "Mandatory 28% tax on all agricultural products"
       ],
       "correctIndex": 1,
-      "explanation": "The Tobacco Board is a statutory body established under the Tobacco Board Act, 1975, and functions under the Ministry of Commerce and Industry."
+      "explanation": "The passed GST Amendment Bills stripped arrest powers from tax officers, stopped tax notices below ₹10,000, and eased compliance for MSMEs."
     },
     {
-      "question": "Which of the following district administrative models was recently recognized by the Jal Shakti Ministry for achieving a significant reduction in chemical fertilizer consumption?",
+      "question": "The 'Clavulinopsis zollingeri', recently seen in the news in Assam's Karbi Anglong region, is a species of:",
       "options": [
-        "A. Annamayya Model (Andhra Pradesh)",
-        "B. Adilabad Model (Telangana)",
-        "C. Wayanad Model (Kerala)",
-        "D. Chitradurga Model (Karnataka)"
+        "Medicinal plant",
+        "Violet coral fungus",
+        "Freshwater fish",
+        "Migratory bird"
       ],
       "correctIndex": 1,
-      "explanation": "Adilabad district in Telangana was highlighted as a replicable model after registering a 26.4% fall in fertilizer sales through controlled application and monitoring."
+      "explanation": "Clavulinopsis zollingeri, commonly known as the violet coral fungus, was recorded during a survey in Karbi Anglong, Assam."
+    },
+    {
+      "question": "According to the National Family Health Survey (NFHS-6), what is India's Total Fertility Rate (TFR)?",
+      "options": [
+        "2.4",
+        "2.1",
+        "2.0",
+        "1.6"
+      ],
+      "correctIndex": 2,
+      "explanation": "NFHS-6 placed India's national Total Fertility Rate (TFR) at 2.0, which is below the replacement level of 2.1."
     }
   ],
   "schemes": [
     {
-      "name": "Pradhan Mantri Rashtriya Bal Puraskar",
-      "ministry": "Ministry of Women and Child Development",
-      "beneficiaries": "Children residing in India below 18 years of age with exceptional achievements.",
-      "objective": "To recognize children with exceptional abilities and outstanding accomplishments in fields like Innovation, Scholastic achievements, Sports, Art & Culture, Social Service, and Bravery.",
+      "name": "National Mineral Policy Framework",
+      "ministry": "Ministry of Mines",
+      "beneficiaries": "Mining industry, state governments, local mining-affected communities",
+      "objective": "To establish a transparent, sustainable, and socio-economically balanced regulation for the exploration and exploitation of mineral resources.",
       "keyFeatures": [
-        "Award carries a medal, certificate, and cash prize.",
-        "Conferred annually by the President of India."
+        "Review panel constituted to modernize regulatory provisions.",
+        "Focus on environmental conservation and curbing illegal mining.",
+        "Strengthening technology adoption and mineral supply chain security."
       ],
-      "funding": "Central Sector Scheme",
-      "upscRelevance": "Important social scheme acknowledging child achievements and talent encouragement."
+      "funding": "Not specified in source coverage",
+      "upscRelevance": "High relevance for GS III (Industrial growth, Sustainable mining, Resource distribution)."
     }
   ],
   "mainsEnrichment": [
     {
-      "topic": "Sustainable Agriculture & Fertilizer Efficiency",
+      "topic": "Taxation and Business Governance Reforms",
       "points": [
-        "Adilabad Model (Telangana): Implemented a three-pronged strategy ('Sell right, apply right, grow right') leading to a 26.4% drop in chemical fertilizer sales while preventing diversion."
+        "GST Amendment Bills establish a non-adversarial tax regime by barring tax notices for minor amounts (<₹10,000) and stripping officers of arrest powers.",
+        "Promotes Ease of Doing Business by limiting arbitrary check-post inspections for interstate transit goods."
       ]
     },
     {
-      "topic": "Judicial Precedents on Gender and Social Security",
+      "topic": "Demographic Dynamics in India",
       "points": [
-        "Madhya Pradesh High Court ruling: Exclusion of divorced daughters from family pension eligibility definitions was held unreasonable, reinforcing gender-neutral social security access under financial dependency."
+        "Data Point: India's Total Fertility Rate (TFR) has declined to 2.0 (NFHS-6), falling below replacement level (2.1), signalling an upcoming stabilization and eventual shift in demographic dividend.",
+        "Key Indicator: Full child immunisation coverage in India reached 98%."
+      ]
+    },
+    {
+      "topic": "Cyber Security and Financial Vulnerabilities",
+      "points": [
+        "Data Point: RBI report indicates a 30% surge in payment system frauds amounting to ₹5,022 crore across 35.2 lakh transactions in 2026.",
+        "Structural finding: Parliamentary Standing Committee on Finance observed that India lacks the institutional readiness for end-to-end crypto regulation, creating regulatory arbitrage."
       ]
     }
   ],
   "whatToRemember": [
-    "Meghalaya rat-hole coal mine blast highlights persistent compliance challenges regarding illegal mining despite judicial bans.",
-    "Tamil Nadu declared state-wide drought measures after severe Northeast monsoon deficits affected seasonal sowing.",
-    "Jal Shakti Ministry commended Telangana's Adilabad district for reducing chemical fertilizer sales by 26.4% via strict usage monitoring.",
-    "The Tobacco Board (Amendment) Bill introduced in Lok Sabha aims to decriminalize minor offences and replace them with civil penalties.",
-    "Axis Bank and Saraswat Bank reported cyber security incidents, underscoring growing threats to Indian banking infrastructure."
+    "Parliament passed three GST Amendment Bills removing officer arrest powers and prohibiting notices under ₹10,000.",
+    "The Union Government set up an expert panel to revise the National Mineral Policy for sustainable extraction.",
+    "India's Total Fertility Rate stands at 2.0 as per NFHS-6, below replacement level.",
+    "President notified new rules creating a single Election Commissioner for local body elections in four Union Territories.",
+    "Pavan Kapoor took over as Foreign Secretary of India succeeding Vikram Misri.",
+    "RBI reported payment frauds worth ₹5,022 crore in 2026, marking a 30% year-on-year increase."
   ]
 }
