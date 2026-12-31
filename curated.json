@@ -1,288 +1,269 @@
 {
-  "date": "2026-12-30",
-  "updatedAt": "2026-12-30T11:08:12.959Z",
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T11:27:24.197Z",
   "frontPage": [
     {
-      "headline": "Parliament Passes Key GST Amendment Bills Limiting Officer Powers and Easing MSME Compliance",
+      "headline": "Government Constitutes New Delimitation Commission Headed by Retired Supreme Court Justice S.C. Sharma",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/opinion/editorial/coming-of-age-on-the-three-gst-amendment-bills/article71869041.ece"
+          "url": "https://www.thehindu.com/news/national/justice-satish-chandra-sharma-a-short-walk-from-the-supreme-court-to-the-delimitation-commission/article71875689.ece"
         },
         {
           "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/from-railway-safety-to-changes-in-gst-laws-key-bills-passed-during-parliament-winter-session-2026/articleshow/137166638.cms"
+          "url": "https://timesofindia.indiatimes.com/india/retired-sc-judge-sc-sharma-head-of-delimitation-panel-cec-is-member/articleshow/137185786.cms"
         }
       ],
-      "date": "2026-12-30",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Indian Economy and Taxation",
-      "summary": "Parliament passed three crucial GST Amendment Bills aimed at improving the tax framework. The legislation removes arrest powers of GST officers, halts tax notices for amounts below ₹10,000, curbs intrusive inspection of interstate goods, and simplifies paperwork for MSMEs.",
-      "whyItMatters": "Connects directly to Tax Reforms, Ease of Doing Business, and Fiscal Federalism. Helps eliminate 'tax terrorism' and reduces litigation burdens on small businesses."
-    },
-    {
-      "headline": "Centre Constitutes High-Level Panel to Review National Mineral Policy",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/centre-sets-up-panel-to-review-national-mineral-policy/article71872364.ece"
-        }
-      ],
-      "date": "2026-12-30",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Mineral Resources and Sustainable Mining",
-      "summary": "The Union Government has set up an expert committee to review and revise the National Mineral Policy. The updated policy aims to promote sustainable mining practices, enhance regulatory transparency, strengthen enforcement, and foster balanced socio-economic development.",
-      "whyItMatters": "Crucial for GS III topics on Industry and Resource Distribution. Mining sector reforms are essential for domestic supply chain security, critical minerals access, and environmental sustainability."
-    },
-    {
-      "headline": "Union Government Enacts Regulation for Dedicated Local Body Election Commission in Four UTs",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/four-uts-to-have-separate-election-commission-for-local-body-polls/article71871712.ece"
-        }
-      ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "gsPaper": "GS II",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Local Governance and Constitutional Bodies",
-      "summary": "The President has notified the Election Commission for Union Territories Regulation, 2026. Under this framework, a single Election Commissioner appointed by the President will oversee local body elections across four Union Territories.",
-      "whyItMatters": "Relevant for Constitutional and Democratic Decentralisation topics. Strengthens local self-governance institutions in UTs as mandated under Articles 243K and 243ZA principles."
+      "topic": "Elections & Constitutional Bodies",
+      "summary": "The Union Government has set up a new Delimitation Commission, appointing retired Supreme Court Justice Satish Chandra Sharma as chairperson and Chief Election Commissioner Gyanesh Kumar as an ex-officio member. The move has reignited debates regarding parliamentary seat reallocation and electoral boundary adjustments.",
+      "whyItMatters": "Delimitation directly affects federal balance and proportional representation in Parliament under Articles 82 and 170, making it a critical topic for constitutional governance and federal polity questions."
     },
     {
-      "headline": "Parliamentary Panel Highlights India's Unpreparedness for Full Crypto Regulation Amid Rising Cyber Frauds",
+      "headline": "Commerce Ministry Clarifies No Penalties in Proposed U.S. Trade Deal for Unmet Import Targets",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/india-is-not-prepared-for-comprehensive-regulation-of-cryptos-finds-parliamentary-standing-committee/article71868849.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/delhi-police-uncovers-rs-8000-crore-crypto-trail-arrests-23-in-pan-india-cyber-fraud-crackdown/articleshow/137161533.cms"
+          "url": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece"
         }
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "gsPaper": "GS III",
-      "relevance": "Both",
+      "relevance": "Mains",
       "importance": "High",
-      "topic": "Cybersecurity & Financial Regulation",
-      "summary": "The Parliamentary Standing Committee on Finance concluded that India is currently ill-equipped to enforce comprehensive cryptocurrency regulation, recommending a review of crypto taxation and enhanced investor protections. Concurrently, law enforcement uncovered an ₹8,000 crore fraudulent crypto transaction network across India.",
-      "whyItMatters": "Directly links to Cyber Security, Money Laundering, and Financial Market Regulation under GS III. Highlights structural hurdles in regulating decentralized digital assets."
+      "topic": "Bilateral Trade & External Sector",
+      "summary": "The Union Commerce Ministry clarified that India will not face penalty provisions or trade concession suspensions if it fails to hit aspirational purchasing targets under its framework with the United States. Concurrently, experts noted that expanded U.S. Section 232 tariffs on refined copper will have minimal impact on Indian exports.",
+      "whyItMatters": "Understanding bilateral trade mechanisms and non-binding target clauses provides valuable context for international trade negotiations and external debt/export strategy topics in GS III."
     },
     {
-      "headline": "Pavan Kapoor Assumes Charge as India's New Foreign Secretary",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/who-is-pavan-kapoor-indias-new-foreign-secretary-takes-charge-succeeds-vikram-misri/articleshow/137162927.cms"
-        }
-      ],
-      "date": "2026-12-30",
-      "gsPaper": "GS II",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "India's Foreign Policy Leadership",
-      "summary": "Senior diplomat Pavan Kapoor has officially taken charge as the Foreign Secretary of India, taking over the office from Vikram Misri.",
-      "whyItMatters": "Important for institutional leadership context in Indian foreign policy execution and diplomatic engagements."
-    }
-  ],
-  "gs1": [
-    {
-      "headline": "Super El Niño and Winter Dynamics to Aggravate North India Air Pollution",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-super-el-nino-will-also-affect-north-indias-air-quality-in-2027/article71868964.ece"
-        }
-      ],
-      "date": "2026-12-30",
-      "gsPaper": "GS I & III",
-      "relevance": "Both",
-      "importance": "Medium",
-      "topic": "Climatology and Environmental Pollution",
-      "summary": "Analysis of historical IMD meteorological data indicates that the 'Super El Niño' phenomenon will lead to drier, colder, and less windy conditions in early 2027. Reduced rainfall lowers the atmospheric washout of pollutants, trapping particulate matter over the Indo-Gangetic plains.",
-      "whyItMatters": "Demonstrates the direct linkage between macro-climatic phenomena (El Niño) and localized environmental crises (air quality hazards)."
-    }
-  ],
-  "gs2": [
-    {
-      "headline": "NFHS-6 Confirms India's Total Fertility Rate at 2.0; Government Focuses on Maternal Health",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/indias-tfr-20-as-per-nfhs-6-no-panel-set-up-on-declining-fertility-nadda/article71868311.ece"
-        }
-      ],
-      "date": "2026-12-30",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Population and Associated Issues / Health",
-      "summary": "The Health Ministry stated in Parliament that according to NFHS-6, India's Total Fertility Rate (TFR) stands at 2.0, below the replacement level of 2.1. The government highlighted that full immunisation coverage has reached 98% and medical seats have increased substantially.",
-      "whyItMatters": "Demographic transition is a core GS I/II topic. A TFR below replacement rate has significant long-term implications for social security, labor supply, and healthcare delivery."
-    }
-  ],
-  "gs3": [
-    {
-      "headline": "RBI Data Highlights Sharp Rise in Payment Frauds and Household Deposit Share",
+      "headline": "RBI Report Highlights 30% Spike in Payment Frauds and Flags Cyber Vulnerabilities in Public Sector Banks",
       "sources": [
         {
           "name": "The Hindu",
           "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece"
         },
         {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece"
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/gaps-in-public-sector-banks-cyber-resilience-rbi/articleshow/137184806.cms"
         }
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Banking Sector and Cyber Security in Finance",
-      "summary": "RBI figures show digital payment fraud rose 30% to ₹5,022 crore in 2026 across 35.2 lakh incidents. Concurrently, households contribute 58.3% of total bank deposits, while credit growth continues to outshine deposit growth, forcing banks to turn to certificates of deposit.",
-      "whyItMatters": "Underlines system risks in digital payments architecture and structural liquidity challenges in the Indian banking system."
+      "topic": "Banking Sector & Cyber Security",
+      "summary": "Data released by the Reserve Bank of India reveals that digital payment frauds reached ₹5,022 crore in 2026. In response, the central bank directed commercial banks to simulate multi-vector cyberattacks and flagged gaps in the operational cyber resilience of Public Sector Banks.",
+      "whyItMatters": "Combines financial sector stability with internal cyber security challenges, directly aligning with syllabus topics on digital payments infrastructure and cyber threats."
     },
     {
-      "headline": "Mechanism of Drought Declaration in India: Criteria and Administrative Units",
+      "headline": "Union Government Establishes Panel to Review National Mineral Policy",
       "sources": [
         {
           "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/drought-declaration-2026-tamil-nadu-gujarat-karnataka-explained/article71868234.ece"
+          "url": "https://www.thehindu.com/business/Economy/centre-sets-up-panel-to-review-national-mineral-policy/article71872364.ece"
         }
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
+      "gsPaper": "GS III",
+      "relevance": "Mains",
+      "importance": "Medium",
+      "topic": "Mineral Resources & Industrial Policy",
+      "summary": "The Central government has constituted a committee to review the National Mineral Policy to modernize regulatory mechanisms, curb illegal mining, and promote sustainable mining practices across mineral-rich states.",
+      "whyItMatters": "Crucial for answering questions on sustainable resource extraction, critical minerals strategy, and state-centre roles in environmental and industrial governance."
+    },
+    {
+      "headline": "Experts Call for Redesigning National Clean Air Programme to Focus on PM2.5 and Public Health Outcomes",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/health/india-needs-a-clean-air-programme-that-puts-public-health-first-says-new-report/article71875782.ece"
+        }
+      ],
+      "date": "2026-12-31",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Environmental Pollution & Public Health",
+      "summary": "A new evaluation of India's air quality governance recommends pivoting the National Clean Air Programme (NCAP) from macro PM10 target reductions to fine particulate matter (PM2.5) exposure metrics tied directly to health burdens.",
+      "whyItMatters": "Offers specific policy critiques and constructive alternatives useful for Mains answers regarding urban air pollution and public health interventions."
+    }
+  ],
+  "gs1": [
+    {
+      "headline": "Shift in Winter Weather Patterns and Climate Dynamics Observed in Kashmir Valley",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/is-kashmir-under-the-throes-of-new-factors-governing-the-shift-in-climate-patterns/article71872347.ece"
+        }
+      ],
+      "date": "2026-12-31",
+      "gsPaper": "GS I",
+      "relevance": "Prelims",
+      "importance": "Medium",
+      "topic": "Geographical Features & Climate Patterns",
+      "summary": "Recent meteorological tracking in Kashmir indicates altered winter precipitation trends, characterized by extended dry spells followed by sudden intense localized snowfall and sharp temperature drops, signaling shifts in Western Disturbances and regional climate drivers.",
+      "whyItMatters": "Connects directly to GS I physical geography topics concerning atmospheric circulation, Western Disturbances, and micro-climate changes in the Himalayan region."
+    }
+  ],
+  "gs2": [
+    {
+      "headline": "Evaluating Gerrymandering Vulnerabilities in Multi-Party Electoral Systems",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/guarding-against-gerrymandering-explained/article71872675.ece"
+        }
+      ],
+      "date": "2026-12-31",
+      "gsPaper": "GS II",
+      "relevance": "Mains",
+      "importance": "High",
+      "topic": "Electoral Reforms & Governance",
+      "summary": "Analysis of boundary realignment mechanisms stresses that multi-party systems require rigorous public participation and independent statistical oversight to prevent gerrymandering during nationwide delimitation exercises.",
+      "whyItMatters": "Provides conceptual clarity on electoral fairness, democratic integrity, and institutional checks needed during delimitation."
+    }
+  ],
+  "gs3": [
+    {
+      "headline": "India's Rupee-Denominated Import Settlements Quadruple Driven by Energy and Commodity Trade",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/indias-rupee-payments-for-imports-jump-nearly-4-times-to-rs-3-29-lakh-crore-in-april-october-how-russian-oil-uae-gold-trade-and-bangladeshs-use-of-rupees-are-driving-local-currency-settlements/articleshow/137164504.cms"
+        }
+      ],
+      "date": "2026-12-31",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Indian Economy & Currency Internationalisation",
+      "summary": "Import settlements carried out in Indian Rupees surged nearly fourfold during the April–October period, reaching ₹3.29 lakh crore. The increase is primarily attributed to energy imports from Russia, trade with the UAE, and expanded bilateral settlement frameworks in South Asia.",
+      "whyItMatters": "Demonstrates progress in de-dollarisation and the internationalisation of the Indian Rupee, key themes under monetary policy and international trade."
+    },
+    {
+      "headline": "Lessons from the Shelving of the India-based Neutrino Observatory Project",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/science/the-idea-behind-the-proposed-observatory-was-to-study-the-properties-of-the-neutrino-using-cosmic-ray-produced-atmospheric-neutrinos-develop-skilled-human-resources-for-experimental-programmes-in-part/article71875680.ece"
+        }
+      ],
+      "date": "2026-12-31",
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "Medium",
-      "topic": "Disaster Management and Agriculture",
-      "summary": "Drought declarations in India are assessed at the smallest administrative units (taluks, mandals, or districts) using parameters like rainfall deficit, soil moisture indices, reservoir levels, and crop damage under the Manual for Drought Management.",
-      "whyItMatters": "Essential for understanding Disaster Management frameworks, state relief funding mechanisms, and rural employment interventions during agrarian distress."
+      "topic": "Science & Technology Development",
+      "summary": "An analytical review of the now-shelved India-based Neutrino Observatory (INO) highlights the loss of indigenous scientific capacity in particle physics detector technology, illustrating the impact of prolonged environmental litigation and communication gaps on mega-science projects.",
+      "whyItMatters": "Serves as an essential case study on the friction between big science infrastructure, local environmental concerns, and public science communication."
     }
   ],
   "gs4": [],
   "prelimsRadar": [
     {
-      "fact": "Rare Violet Coral Fungus (Clavulinopsis zollingeri)",
+      "fact": "Clavulinopsis zollingeri recorded in Karbi Anglong",
       "category": "Species",
-      "detail": "Discovered in Karbi Anglong, Assam during a community natural resource survey; known for its striking violet-purple branched structures."
+      "detail": "Also known as the violet coral fungus, this rare saprotrophic species was recently documented in the Karbi Anglong region of Assam during a biodiversity survey."
     },
     {
       "fact": "Quadrantid Meteor Shower",
       "category": "Terminology",
-      "detail": "An annual early-January meteor shower known for its short peak window (around 6 hours) and high intensity of bright fireballs."
+      "detail": "An annual early-January meteor shower known for a sharp, short-duration peak lasting only a few hours, originated from asteroid 2003 EH1."
     },
     {
-      "fact": "Pavan Kapoor",
-      "category": "Personalities",
-      "detail": "Appointed as the Foreign Secretary of India, taking over the position from Vikram Misri."
-    },
-    {
-      "fact": "Drought Declaration Unit",
-      "category": "Organizations",
-      "detail": "The primary administrative unit for formal drought notification in India is at the Taluk/Mandal/District level based on Union Agriculture Ministry guidelines."
-    },
-    {
-      "fact": "Norucholic Acid in Organ Preservation",
+      "fact": "Section 232 of US Trade Expansion Act of 1962",
       "category": "Terminology",
-      "detail": "An experimental chemical compound tested during warm machine perfusion to recondition and improve rejected donor livers prior to transplantation."
+      "detail": "Empowers the US President to adjust imports through tariffs or quotas if foreign goods are determined to threaten national security."
+    },
+    {
+      "fact": "Gurez Valley",
+      "category": "Places",
+      "detail": "A high-altitude valley situated near the Line of Control in Bandipora district, Jammu & Kashmir, situated along the Kishanganga River."
+    },
+    {
+      "fact": "Lac Dye identified in Medieval Manuscripts",
+      "category": "Terminology",
+      "detail": "Chemical analysis of a 14th-century Icelandic manuscript confirmed the presence of laccaic acid derived from Indian lac insects (Kerria lacca), demonstrating historic trans-Eurasian trade links."
+    },
+    {
+      "fact": "Golden Jubilee of Indian Civil Accounts Service (ICAS)",
+      "category": "Organizations",
+      "detail": "ICAS operates under the Department of Expenditure, Union Ministry of Finance, headed by the Controller General of Accounts (CGA) to manage government accounting and auditing."
     }
   ],
   "quiz": [
     {
-      "question": "Regarding the statutory process of declaring drought in India, consider the following statements:\n1. Drought is declared at the State level as a single uniform unit.\n2. The Union Ministry of Environment, Forest and Climate Change is the nodal authority for drought declaration.\nWhich of the statements given above is/are correct?",
+      "question": "Regarding the Delimitation Commission in India, consider the following statements:\n1. It is a statutory body constituted under the Delimitation Commission Act.\n2. Orders issued by the Delimitation Commission cannot be called into question in any court of law.\n3. The Chairperson of the Commission must be a serving or retired judge of the Supreme Court.\nWhich of the statements given above are correct?",
       "options": [
-        "1 only",
-        "2 only",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
       ],
       "correctIndex": 3,
-      "explanation": "Drought is assessed and declared at the sub-state level (taluk, mandal, or district) by State Governments. The Ministry of Agriculture and Farmers Welfare (not Environment Ministry) acts as the nodal central authority."
+      "explanation": "All three statements are correct. The Delimitation Commission is set up under an Act of Parliament, its orders have the force of law and cannot be challenged in court (Article 82/170), and it is headed by a serving or retired SC judge."
     },
     {
-      "question": "Which of the following recent tax reform steps was passed under the latest GST Amendment Bills?",
+      "question": "The 'Section 232' provisions frequently mentioned in global trade discourse belong to the trade laws of which country?",
       "options": [
-        "Elimination of GST on all luxury goods",
-        "Removal of arrest powers of GST officers and setting minimum thresholds for tax notices",
-        "Transfer of all GST collection powers exclusively to the Union Government",
-        "Mandatory 28% tax on all agricultural products"
+        "European Union",
+        "United States of America",
+        "China",
+        "Japan"
       ],
       "correctIndex": 1,
-      "explanation": "The passed GST Amendment Bills stripped arrest powers from tax officers, stopped tax notices below ₹10,000, and eased compliance for MSMEs."
+      "explanation": "Section 232 of the U.S. Trade Expansion Act of 1962 allows the administration to impose trade restrictions based on national security investigations."
     },
     {
-      "question": "The 'Clavulinopsis zollingeri', recently seen in the news in Assam's Karbi Anglong region, is a species of:",
+      "question": "Which of the following best describes 'Clavulinopsis zollingeri', recently reported in the news?",
       "options": [
-        "Medicinal plant",
-        "Violet coral fungus",
-        "Freshwater fish",
-        "Migratory bird"
+        "A newly discovered deep-sea coral in the Indian Ocean",
+        "A rare violet-colored coral fungus found in North-East India",
+        "An invasive weed species affecting Western Ghats forests",
+        "A bioluminescent bacteria species used in bioremediation"
       ],
       "correctIndex": 1,
-      "explanation": "Clavulinopsis zollingeri, commonly known as the violet coral fungus, was recorded during a survey in Karbi Anglong, Assam."
-    },
-    {
-      "question": "According to the National Family Health Survey (NFHS-6), what is India's Total Fertility Rate (TFR)?",
-      "options": [
-        "2.4",
-        "2.1",
-        "2.0",
-        "1.6"
-      ],
-      "correctIndex": 2,
-      "explanation": "NFHS-6 placed India's national Total Fertility Rate (TFR) at 2.0, which is below the replacement level of 2.1."
+      "explanation": "Clavulinopsis zollingeri is a rare species of violet coral fungus documented in the forests of Karbi Anglong, Assam."
     }
   ],
   "schemes": [
     {
-      "name": "National Mineral Policy Framework",
-      "ministry": "Ministry of Mines",
-      "beneficiaries": "Mining industry, state governments, local mining-affected communities",
-      "objective": "To establish a transparent, sustainable, and socio-economically balanced regulation for the exploration and exploitation of mineral resources.",
+      "name": "National Clean Air Programme (NCAP)",
+      "ministry": "Ministry of Environment, Forest and Climate Change",
+      "beneficiaries": "Urban populations across non-attainment cities in India",
+      "objective": "Targeted reduction of particulate matter concentrations (PM10 and PM2.5) across identified cities to improve overall urban air quality.",
       "keyFeatures": [
-        "Review panel constituted to modernize regulatory provisions.",
-        "Focus on environmental conservation and curbing illegal mining.",
-        "Strengthening technology adoption and mineral supply chain security."
+        "Focuses on non-attainment cities exceeding National Ambient Air Quality Standards.",
+        "Promotes city-specific clean air action plans involving transport, dust control, and industrial emissions."
       ],
-      "funding": "Not specified in source coverage",
-      "upscRelevance": "High relevance for GS III (Industrial growth, Sustainable mining, Resource distribution)."
+      "funding": "Centrally sponsored strategy with funds disbursed to urban local bodies.",
+      "upscRelevance": "Important for GS III questions on environmental degradation, air quality management, and municipal administrative reforms."
     }
   ],
   "mainsEnrichment": [
     {
-      "topic": "Taxation and Business Governance Reforms",
+      "topic": "Digital Economy & Banking Resilience",
       "points": [
-        "GST Amendment Bills establish a non-adversarial tax regime by barring tax notices for minor amounts (<₹10,000) and stripping officers of arrest powers.",
-        "Promotes Ease of Doing Business by limiting arbitrary check-post inspections for interstate transit goods."
+        "Payment fraud in India reached ₹5,022 crore across 35.2 lakh reported incidents in 2026, underlining the need for AI-driven real-time fraud mitigation mechanisms.",
+        "RBI has mandated multi-scenario cyber attack simulation exercises for all commercial banks to identify systemic vulnerabilities."
       ]
     },
     {
-      "topic": "Demographic Dynamics in India",
+      "topic": "External Sector & Trade Settlement",
       "points": [
-        "Data Point: India's Total Fertility Rate (TFR) has declined to 2.0 (NFHS-6), falling below replacement level (2.1), signalling an upcoming stabilization and eventual shift in demographic dividend.",
-        "Key Indicator: Full child immunisation coverage in India reached 98%."
-      ]
-    },
-    {
-      "topic": "Cyber Security and Financial Vulnerabilities",
-      "points": [
-        "Data Point: RBI report indicates a 30% surge in payment system frauds amounting to ₹5,022 crore across 35.2 lakh transactions in 2026.",
-        "Structural finding: Parliamentary Standing Committee on Finance observed that India lacks the institutional readiness for end-to-end crypto regulation, creating regulatory arbitrage."
+        "Rupee-denominated import settlements surged to ₹3.29 lakh crore in the first 7 months of FY27, reflecting accelerated local currency trade with Russia, UAE, and South Asian partners."
       ]
     }
   ],
   "whatToRemember": [
-    "Parliament passed three GST Amendment Bills removing officer arrest powers and prohibiting notices under ₹10,000.",
-    "The Union Government set up an expert panel to revise the National Mineral Policy for sustainable extraction.",
-    "India's Total Fertility Rate stands at 2.0 as per NFHS-6, below replacement level.",
-    "President notified new rules creating a single Election Commissioner for local body elections in four Union Territories.",
-    "Pavan Kapoor took over as Foreign Secretary of India succeeding Vikram Misri.",
-    "RBI reported payment frauds worth ₹5,022 crore in 2026, marking a 30% year-on-year increase."
+    "Retired SC Justice Satish Chandra Sharma appointed head of the new Delimitation Commission.",
+    "No penalty clause attached to aspirational purchase goals under proposed US-India trade framework.",
+    "RBI report reveals digital payment frauds crossed ₹5,022 crore in 2026; mandates cyber attack simulations for banks.",
+    "Government sets up expert panel to review and modernize the National Mineral Policy.",
+    "New environmental report recommends shifting National Clean Air Programme focus specifically to PM2.5 and public health outcomes.",
+    "India's Rupee import payments quadrupled to ₹3.29 lakh crore due to energy and gold trade settlements."
   ]
 }
