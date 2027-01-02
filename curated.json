@@ -1,9 +1,171 @@
 {
-  "date": "2027-01-01",
-  "updatedAt": "2027-01-01T11:41:37.128Z",
+  "date": "2027-01-02",
+  "updatedAt": "2027-01-02T10:45:04.588Z",
   "frontPage": [
     {
-      "headline": "India Records 2026 as Warmest Year Since 1901 Amid Rising Climate Anomalies",
+      "headline": "Devastating Avalanches in Kashmir Highlight Gaps in High-Altitude Disaster Preparedness and Early Warnings",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-relief-from-cold-conditions-as-night-temperatures-improves-across-kashmir/article71883028.ece"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/standing-shoulder-to-shoulder-army-steps-up-rescue-efforts-in-avalanche-hit-gurez-valley-as-toll-reaches-72/articleshow/137240842.cms"
+        }
+      ],
+      "date": "2027-01-02",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Disaster Management",
+      "summary": "Severe avalanche events across Jammu & Kashmir and Ladakh, particularly in Bandipora's Gurez Valley, resulted in significant loss of life following extreme snowfall. Operational rescue efforts faced severe hurdles due to total communication blackouts in remote mountain pockets.",
+      "whyItMatters": "Examines vulnerability in Himalayan ecology, gaps in last-mile early warning systems (EWS), and emergency response protocols under the National Disaster Management Framework."
+    },
+    {
+      "headline": "Geographical Indications Amendment Bill Comes Under Focus Amid Ongoing India-EU Free Trade Agreement Talks",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece"
+        }
+      ],
+      "date": "2027-01-02",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Intellectual Property Rights",
+      "summary": "Proposed amendments to the Geographical Indications of Goods (Registration and Protection) Act of 1999 aim to streamline domestic GI registration and facilitate cross-border recognition. Aligning India's GI framework with international standards is vital for resolving key sticking points in the bilateral trade negotiations with the European Union.",
+      "whyItMatters": "Crucial for GS III Intellectual Property Rights (IPR) and GS II International Trade Agreements, highlighting how domestic legislation impacts international economic diplomacy."
+    },
+    {
+      "headline": "Implementation of Mandatory SIM-Binding Rules Commences to Curb Digital Fraud on Messaging Platforms",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/technology/how-sim-binding-will-change-the-way-india-messages/article71813230.ece"
+        }
+      ],
+      "date": "2027-01-01",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Cybersecurity",
+      "summary": "New regulatory directions require OTT messaging services like WhatsApp and Telegram to bind user accounts continuously to active SIM cards. The policy aims to prevent cybercriminals from operating accounts remotely using discarded or fraudulent SIM cards.",
+      "whyItMatters": "Directly links to internal security, cyber-crime mitigation, and regulatory oversight of digital service providers under Indian telecommunication norms."
+    },
+    {
+      "headline": "Escalating West Asia Strife Triggers Energy Supply Concerns and Security Preparedness in India",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/us-israel-attack-iran-trump-khamenei-january-2-key-updates/article71882829.ece"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/india-stands-ready-to-contribute-to-restoring-peace-pm-modi-urges-restraint-as-middle-east-conflict-flares-up-again-to-hold-security-meeting/articleshow/137241569.cms"
+        }
+      ],
+      "date": "2027-01-02",
+      "gsPaper": "GS II & III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "International Relations & Energy Security",
+      "summary": "Fresh military strikes targeting Iran's nuclear and strategic infrastructure have thrown West Asian air routes into disarray and heightened volatility in global crude oil and LNG markets. India has issued safety advisories for its diaspora while monitoring potential disruptions to maritime supply lines via the Strait of Hormuz.",
+      "whyItMatters": "Impacts India's foreign policy balance in the Middle East, diaspora welfare, import-dependent energy security, and macro-economic stability (inflation and current account deficit)."
+    },
+    {
+      "headline": "Reserve Bank of India Rolls Out Upgraded Banknotes and New Governance Directives for Consumer Protection",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/Economy/rbi-to-issue-10-and-20-denomination-notes-with-enhanced-security-features/article71879918.ece"
+        },
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-launches-4-digital-initiatives-to-simplify-banking-what-changes-for-banks-and-customers/articleshow/137237753.cms"
+        }
+      ],
+      "date": "2027-01-01",
+      "gsPaper": "GS III",
+      "relevance": "Prelims",
+      "importance": "Medium",
+      "topic": "Indian Economy & Banking",
+      "summary": "The central bank introduced updated ₹10, ₹20, and varnished ₹100 banknotes featuring advanced security elements like multi-coloured UV fibers and extended physical durability. Concurrently, new consumer liability rules and consolidated digital reporting platforms were launched to streamline banking operations.",
+      "whyItMatters": "Relevant for monetary system management, currency security measures, and regulatory steps to safeguard digital financial transactions."
+    },
+    {
+      "headline": "Expiration of Duty Refund Schemes RoDTEP and RoSCTL Raises Competitiveness Concerns for MSME Exporters",
+      "sources": [
+        {
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/small-exporters-hit-as-govt-scraps-duty-refund/articleshow/137234092.cms"
+        }
+      ],
+      "date": "2027-01-02",
+      "gsPaper": "GS III",
+      "relevance": "Mains",
+      "importance": "High",
+      "topic": "Indian Economy & Exports",
+      "summary": "Small exporters and MSMEs face cost pressures following the end of the Remission of Duties and Taxes on Exported Products (RoDTEP) and Rebate of State and Central Taxes and Levies (RoSCTL) schemes. MSMEs accounted for nearly 97% of beneficiaries under these tax neutralization programs.",
+      "whyItMatters": "Highlights key trade policy challenges, tax neutralization mechanisms compliant with WTO norms, and financial sustainability of Indian small-scale manufacturers."
+    }
+  ],
+  "gs1": [
+    {
+      "headline": "Tamil Nadu Archaeology Department Plans Phase XI Excavations at Keeladi and Underwater Exploration at Poompuhar",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-archaeology-dept-seeks-asi-nod-for-excavations-at-keeladi-seven-other-sites-this-year/article71883140.ece"
+        }
+      ],
+      "date": "2027-01-02",
+      "gsPaper": "GS I",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Art & Culture",
+      "summary": "Permission has been sought from the Archaeological Survey of India (ASI) to launch fresh excavation seasons across eight historic locations in Tamil Nadu. Special focus includes sub-surface explorations at Keeladi to establish urban Sangam era chronologies and marine archaeological surveys off the Poompuhar coast.",
+      "whyItMatters": "Enriches understanding of Sangam age urbanism, maritime trade networks, and material culture in ancient Peninsular India."
+    }
+  ],
+  "gs2": [
+    {
+      "headline": "Ex-Foreign Secretary Vikram Misri Appointed as Additional National Security Advisor",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/vikram-misri-appointed-additional-national-security-advisor-for-two-years/article71883151.ece"
+        }
+      ],
+      "date": "2027-01-02",
+      "gsPaper": "GS II",
+      "relevance": "Prelims",
+      "importance": "Medium",
+      "topic": "Institutional Governance & Executive",
+      "summary": "Former Foreign Secretary Vikram Misri has been appointed as Additional National Security Advisor in the National Security Council Secretariat (NSCS) for a two-year tenure.",
+      "whyItMatters": "Demonstrates institutional structuring in national security decision-making architecture and strategic policy formulation."
+    }
+  ],
+  "gs3": [
+    {
+      "headline": "Wetland Restoration in Assam's Nameri National Park Supports Conservation of Endangered White-Winged Wood Duck",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/assam/nameri-wetland-restoration-raises-hopes-for-assams-white-winged-wood-duck/article71880169.ece"
+        }
+      ],
+      "date": "2027-01-01",
+      "gsPaper": "GS III",
+      "relevance": "Both",
+      "importance": "High",
+      "topic": "Environment & Biodiversity",
+      "summary": "Habitat rejuvenation efforts and the creation of artificial waterbodies like Nilamani Beel within Nameri National Park have yielded success, with sightings of the endangered white-winged wood duck. The species relies heavily on undisturbed forest pools and dense tropical canopy cover.",
+      "whyItMatters": "Important example of targeted habitat restoration for endangered avian species in Northeast India’s biodiversity hotspots."
+    },
+    {
+      "headline": "India Records Warmest Year Since 1901 in 2026, Citing Global Warming and Monsoon Deficits",
       "sources": [
         {
           "name": "Times of India",
@@ -14,308 +176,108 @@
       "gsPaper": "GS III",
       "relevance": "Both",
       "importance": "High",
-      "topic": "Environmental Pollution & Climate Change",
-      "summary": "According to the India Meteorological Department (IMD), 2026 registered as the warmest year in India since systematic weather record-keeping began in 1901, with average annual temperatures sitting 0.67°C above normal. The year also saw significant rainfall deficits, with overall annual precipitation reaching only 86% of the long-period average.",
-      "whyItMatters": "Highlights accelerating regional climate change trends, altered precipitation patterns, and the urgent necessity for climate adaptation strategies across agriculture, water management, and urban planning."
-    },
-    {
-      "headline": "Telecommunication Department Advances 'SIM-Binding' Rules to Combat Digital Fraud",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/technology/how-sim-binding-will-change-the-way-india-messages/article71813230.ece"
-        },
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/technology/why-is-the-government-seeking-citizens-inputs-on-online-safety-explained/article71879375.ece"
-        }
-      ],
-      "date": "2027-01-01",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Cyber Security & Digital Governance",
-      "summary": "The Indian government is implementing mandatory SIM-binding protocols for instant messaging platforms to prevent cybercriminals from registering app accounts using temporary numbers and operating them remotely. Simultaneously, public consultations have been launched to deliberate on a dedicated statutory framework for managing evolving online safety risks.",
-      "whyItMatters": "Directly impacts digital privacy, user safety, and cyber threat mitigation, framing the regulatory balance between cybersecurity enforcement and end-user convenience."
-    },
-    {
-      "headline": "India and Pakistan Exchange Lists of Civilian Prisoners and Fishermen Under 2008 Agreement",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/india-asks-pakistan-to-expedite-release-of-indian-prisoners-in-its-custody/article71879777.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/india-urges-pakistan-to-release-196-civilian-prisoners-fishermen-who-completed-sentences/articleshow/137221021.cms"
-        }
-      ],
-      "date": "2027-01-01",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "Medium",
-      "topic": "India & Its Neighbourhood",
-      "summary": "Pursuant to the 2008 Bilateral Agreement on Consular Access, India and Pakistan exchanged lists of civilian prisoners and fishermen currently in each other's custody on January 1. India called upon Pakistan to expedite the repatriation of 196 Indian civilian prisoners and fishermen who have completed their sentences.",
-      "whyItMatters": "Demonstrates routine bilateral diplomatic mechanisms that function despite broader strategic standoffs, crucial for humanitarian aspects of foreign policy."
-    },
-    {
-      "headline": "Reserve Bank of India Revamps Security Features for Low-Denomination Banknotes",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/rbi-to-issue-10-and-20-denomination-notes-with-enhanced-security-features/article71879918.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-to-issue-new-rs-10-rs-20-notes-with-enhanced-security-features-3-changes-to-know/articleshow/137220166.cms"
-        }
-      ],
-      "date": "2027-01-01",
-      "gsPaper": "GS III",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "Indian Economy & Currency Management",
-      "summary": "The Reserve Bank of India announced the issuance of newly manufactured ₹10 and ₹20 denomination banknotes featuring upgraded security elements, including tri-coloured ultraviolet fibers, sharper watermarks, and increased paper thickness for extended physical lifespan.",
-      "whyItMatters": "Relevant for currency operational management, anti-counterfeiting measures, and central bank regulations governing physical tender."
-    },
-    {
-      "headline": "Report Advocates Shifting National Clean Air Programme Focus to PM2.5 Exposure Reduction",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/health/india-needs-a-clean-air-programme-that-puts-public-health-first-says-new-report/article71875782.ece"
-        }
-      ],
-      "date": "2026-12-31",
-      "gsPaper": "GS III",
-      "relevance": "Mains",
-      "importance": "High",
-      "topic": "Environmental Pollution & Public Health",
-      "summary": "A new policy assessment suggests that the next iteration of India's National Clean Air Programme (NCAP) must pivot from tracking coarse PM10 reductions toward targeting fine particulate matter (PM2.5) exposure. Fine particulate pollution is currently associated with over two million premature deaths annually across the country.",
-      "whyItMatters": "Crucial for Mains discussions on environmental governance reform, air quality index metrics, and aligning public health outcomes with environmental regulation."
-    },
-    {
-      "headline": "Delimitation Commission Governance and Transparency Standards Come Under Scrutiny",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/opinion/editorial/a-test-of-transparency-on-the-delimitation-commission/article71876716.ece"
-        }
-      ],
-      "date": "2027-01-01",
-      "gsPaper": "GS II",
-      "relevance": "Mains",
-      "importance": "High",
-      "topic": "Electoral Reforms & Constitutional Bodies",
-      "summary": "Analysis highlights the imperative for public participation, clear methodologies, and institutional openness in future redistricting exercises conducted by the Delimitation Commission. Ensuring procedural fairness is vital to addressing political concerns regarding representation across diverse subnational regions.",
-      "whyItMatters": "Essential topic under Indian Constitution, federal balance, electoral boundary redrawing, and institutional accountability."
-    }
-  ],
-  "gs1": [
-    {
-      "headline": "Severe Avalanche Cycles in Kashmir Linked to Extreme Winter Micro-Climate Shifts",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/why-kashmir-is-reeling-against-a-succession-of-avalanches-explained/article71877583.ece"
-        }
-      ],
-      "date": "2026-12-31",
-      "gsPaper": "GS I",
-      "relevance": "Both",
-      "importance": "Medium",
-      "topic": "Physical Geography & Disaster Vulnerability",
-      "summary": "Unusual early winter snowfall and sharp temperature shifts in the upper reaches of Jammu & Kashmir have destabilized snowpack layers, triggering widespread avalanches in Gurez and surrounding regions. Researchers point to altered Western Disturbance patterns as a prime driver of these intense snowfall events.",
-      "whyItMatters": "Helps explain Western Disturbances, Himalayan geomorphology, and winter hazard mitigation in high-altitude zones."
-    }
-  ],
-  "gs2": [
-    {
-      "headline": "Assam Prepares to Implement Uniform Civil Code Following Presidential Assent",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/assam/will-implement-ucc-in-assam-in-2027-as-president-gives-nod-to-legislation-himanta/article71879466.ece"
-        }
-      ],
-      "date": "2027-01-01",
-      "gsPaper": "GS II",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Indian Constitution & Directive Principles",
-      "summary": "Assam is set to become the third Indian state to enact a state-level Uniform Civil Code (UCC) after receiving Presidential assent under Article 201 for its legislative bill. The law aims to standardize marriage, divorce, adoption, and inheritance laws across communities.",
-      "whyItMatters": "Connects directly to Article 44 (DPSP), federalism, state legislative powers regarding personal law (Concurrent List), and civil rights."
-    },
-    {
-      "headline": "Inter-State Border Disputes in the North-East Remain Key Governance Challenge",
-      "sources": [
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/india/reality-and-point-of-pain-himanta-on-assams-unresolved-border-disputes-with-sister-states/articleshow/137221329.cms"
-        }
-      ],
-      "date": "2027-01-01",
-      "gsPaper": "GS II",
-      "relevance": "Mains",
-      "importance": "Medium",
-      "topic": "Inter-State Relations & Federal Structure",
-      "summary": "Unresolved border demarcations between Assam and neighbouring North-Eastern states continue to present security and administrative friction. State leaders emphasized the need for boundary commissions and mutual consensus to resolve lingering colonial-era border discrepancies.",
-      "whyItMatters": "Useful for answering Mains questions on inter-state river/border disputes, administrative integration, and federal dispute resolution mechanisms."
-    }
-  ],
-  "gs3": [
-    {
-      "headline": "ISRO Opens XPoSat Science Data Access to Indian Scientific Community",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece"
-        }
-      ],
-      "date": "2027-01-01",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "High",
-      "topic": "Space Technology & Astronomy",
-      "summary": "The Indian Space Research Organisation (ISRO) has invited research proposals from domestic academic and scientific institutions to analyze data gathered by the X-ray Polarimeter Satellite (XPoSat). Sixty percent of the mission's total observation time is reserved for Indian researchers.",
-      "whyItMatters": "Important for science & technology updates related to astronomical payloads (POLIX and XSPECT) studying black holes and neutron stars."
-    },
-    {
-      "headline": "United States Extends Section 232 Tariffs to Refined Copper Imports",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece"
-        },
-        {
-          "name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/international-business/us-to-impose-15-tariff-on-refined-copper-imports-from-2027-raise-it-to-30-in-2028-what-it-means-for-india/articleshow/137207823.cms"
-        }
-      ],
-      "date": "2026-12-31",
-      "gsPaper": "GS III",
-      "relevance": "Both",
-      "importance": "Medium",
-      "topic": "Global Trade & Tariffs",
-      "summary": "The US administration extended national security-based Section 232 import tariffs to include refined copper, setting rates at 15% for 2027 and 30% by 2028. Analysts note minimal direct impact on India, as refined copper comprises less than 0.5% of total Indian copper shipments to the US.",
-      "whyItMatters": "Illustrates global trade protectionism under US domestic laws (Section 232) and its downstream impact on global metal supply chains."
-    },
-    {
-      "headline": "Centralized Comprehensive Database Developed for Tick-Borne Pathogens in India",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/health/database-created-to-address-gaps-in-tick-borne-disease-surveillance-in-india/article71862927.ece"
-        }
-      ],
-      "date": "2027-01-01",
-      "gsPaper": "GS III",
-      "relevance": "Prelims",
-      "importance": "Medium",
-      "topic": "Public Health & Disease Surveillance",
-      "summary": "Researchers from IMSc Chennai and ICMR-NIVCR have launched a public open-access database detailing 72 tick species and 53 associated pathogens across India. The repository maps geographic spread, host relationships, and vector chemical resistance to strengthen vector-borne surveillance.",
-      "whyItMatters": "Direct application in biotechnology, vector-borne disease containment, and epidemiology frameworks in India."
+      "topic": "Climate Change & Meteorology",
+      "summary": "Data released by the India Meteorological Department (IMD) confirms 2026 was the warmest year recorded since official record-keeping began in 1901, with mean temperatures standing 0.67°C above long-term averages alongside precipitation shortfalls.",
+      "whyItMatters": "Provides empirical evidence of climate variability impacting regional hydrology, agricultural cycles, and extreme heat management policy."
     }
   ],
   "gs4": [],
   "prelimsRadar": [
     {
-      "fact": "Cyananthus hookeri and Sonerila roxburghii",
+      "fact": "White-winged Wood Duck (Asarcornis scutulata)",
       "category": "Species",
-      "detail": "Newly documented plant species in India—Cyananthus hookeri identified from Tawang (Arunachal Pradesh) and Sonerila roxburghii discovered in Idukki (Kerala)."
+      "detail": "The official State Bird of Assam, categorized as Endangered on the IUCN Red List, inhabits dense tropical evergreen forests and undisturbed freshwater wetlands."
     },
     {
-      "fact": "XPoSat Payloads (POLIX and XSPECT)",
-      "category": "Terminology",
-      "detail": "POLIX (Polarimeter Instrument in X-rays) measures polarimetry parameters, while XSPECT provides spectroscopic information on cosmic X-ray sources."
-    },
-    {
-      "fact": "Section 232 of the US Trade Expansion Act",
-      "category": "Terminology",
-      "detail": "A US trade provision allowing the President to adjust imports through tariffs or quotas if they pose a threat to national security."
-    },
-    {
-      "fact": "Scrub Typhus",
-      "category": "Terminology",
-      "detail": "A vector-borne disease caused by the bacterium Orientia tsutsugamushi, transmitted to humans through the bites of infected larval mites (chiggers)."
-    },
-    {
-      "fact": "Gurez Sector",
+      "fact": "Keeladi and Poompuhar",
       "category": "Places",
-      "detail": "A high-altitude valley located near the Line of Control in Bandipora district, Jammu & Kashmir, highly prone to winter avalanches."
+      "detail": "Key archaeological sites in Tamil Nadu; Keeladi reflects an ancient Sangam-era urban civilization along the Vaigai river basin, while Poompuhar was an ancient Chola port city on the Bay of Bengal."
+    },
+    {
+      "fact": "Strait of Hormuz",
+      "category": "Places",
+      "detail": "A strategic maritime chokepoint connecting the Persian Gulf with the Gulf of Oman and the Arabian Sea, through which roughly one-fifth of global petroleum supplies pass."
+    },
+    {
+      "fact": "Mother of All Bombs (GBU-43/B MOAB)",
+      "category": "Terminology",
+      "detail": "A 21,000-pound GPS-guided, large-yield conventional thermobaric bomb, considered the most powerful non-nuclear weapon in the US military arsenal."
+    },
+    {
+      "fact": "UDGAM 2.0 Portal",
+      "category": "Schemes",
+      "detail": "Unclaimed Deposits - Gateway to Access Information portal upgraded by the RBI to help the public search and claim dormant accounts across multiple banks."
     }
   ],
   "quiz": [
     {
-      "question": "With reference to the National Clean Air Programme (NCAP) in India, consider the following statements:\n1. It currently sets targets for ambient air quality improvement primarily focused on PM10 and PM2.5 levels.\n2. Recent expert evaluations advocate prioritizing human exposure to PM2.5 over coarse PM10 due to severe long-term mortality risks.\nWhich of the statements given above is/are correct?",
+      "question": "With reference to Geographical Indications (GI) in India, consider the following statements:\n1. GI registration in India is governed by the Geographical Indications of Goods (Registration and Protection) Act, 1999.\n2. A registered GI in India is valid perpetually without requiring renewal.\nWhich of the statements given above is/are correct?",
       "options": [
         "1 only",
         "2 only",
         "Both 1 and 2",
         "Neither 1 nor 2"
-      ],
-      "correctIndex": 2,
-      "explanation": "NCAP targets overall particulate matter reduction, but public health reports strongly argue for prioritizing fine PM2.5 monitoring due to its deep lung penetration and higher mortality link."
-    },
-    {
-      "question": "Which of the following payloads belong to India's XPoSat (X-ray Polarimeter Satellite) mission?\n1. POLIX\n2. XSPECT\n3. VELC\nSelect the correct answer using the code given below:",
-      "options": [
-        "1 and 2 only",
-        "2 and 3 only",
-        "1 and 3 only",
-        "1, 2 and 3"
       ],
       "correctIndex": 0,
-      "explanation": "XPoSat carries POLIX and XSPECT. VELC (Visible Emission Line Coronagraph) is onboard the Aditya-L1 solar mission."
+      "explanation": "Statement 1 is correct (governed by the 1999 Act). Statement 2 is incorrect because a GI registration in India is valid for 10 years and must be renewed periodically."
     },
     {
-      "question": "Consider the following statements regarding the Uniform Civil Code (UCC) in India:\n1. Article 44 of the Directive Principles of State Policy mandates the state to secure a UCC for citizens throughout India.\n2. Matters of marriage, succession, and adoption fall under the Concurrent List of the Seventh Schedule.\nWhich of the statements given above is/are correct?",
+      "question": "Consider the following statements regarding the White-winged Wood Duck:\n1. It is the official state bird of Assam.\n2. It is listed as 'Critically Endangered' under the IUCN Red List.\nWhich of the statements given above is/are correct?",
       "options": [
         "1 only",
         "2 only",
         "Both 1 and 2",
         "Neither 1 nor 2"
       ],
-      "correctIndex": 2,
-      "explanation": "Article 44 sets UCC as a DPSP. Personal laws (marriage, adoption, succession) are under Entry 5 of the Concurrent List, allowing both Parliament and State Assemblies to legislate."
+      "correctIndex": 0,
+      "explanation": "Statement 1 is correct. Statement 2 is incorrect because its IUCN status is 'Endangered', not Critically Endangered."
+    },
+    {
+      "question": "Which of the following best describes the objective of 'SIM-binding' regulations recently mandated for digital applications?",
+      "options": [
+        "Linking physical SIM cards to satellite communication systems",
+        "Ensuring mobile messaging applications operate only when actively validated by the designated physical SIM inside the device",
+        "Mandating eSIM adoption across all commercial smartphones",
+        "Converting public Wi-Fi hotspots into encrypted cellular networks"
+      ],
+      "correctIndex": 1,
+      "explanation": "SIM-binding ensures messaging services continuously verify that the registered account matches the operational SIM present in the device, restricting remote cyber frauds."
     }
   ],
   "schemes": [
     {
-      "name": "National Clean Air Programme (NCAP)",
-      "ministry": "Ministry of Environment, Forest and Climate Change",
-      "beneficiaries": "Urban populations across non-attainment cities in India",
-      "objective": "Achieve 20% to 40% reduction in particulate matter concentrations by targeting key sources of air pollution.",
+      "name": "Remission of Duties and Taxes on Exported Products (RoDTEP)",
+      "ministry": "Ministry of Commerce and Industry",
+      "beneficiaries": "Exporters, with a dominant share of micro, small, and medium enterprises (MSMEs)",
+      "objective": "To rebate non-refundable duties, taxes, and levies incurred on input goods used during export production, ensuring WTO compliance and enhancing export competitiveness.",
       "keyFeatures": [
-        "City-specific clean air action plans",
-        "Strengthening air quality monitoring network across states",
-        "Focus on industrial emissions, vehicular pollution, and road dust"
+        "Covers Central, State, and local duties not refunded under other mechanisms",
+        "Direct credit transferred into exporter's ledger via electronic scrips"
       ],
-      "funding": "Centrally sponsored scheme with allocation to non-attainment cities based on performance targets",
-      "upscRelevance": "GS III Environment & Public Health"
+      "funding": "Budgetary allocation under Central Government trade support programs",
+      "upscRelevance": "High relevance for GS III trade policy, export promotion, and MSME sector challenges."
     }
   ],
   "mainsEnrichment": [
     {
-      "topic": "Climate Change & Public Health",
+      "topic": "Disaster Management & Early Warning Systems",
       "points": [
-        "IMD confirmed 2026 as India's hottest year since 1901, with average annual temperatures 0.67°C above baseline.",
-        "Over 2 million premature deaths in India annually are linked directly to fine particulate matter (PM2.5) exposure."
+        "Gaps in high-altitude communications can turn localized natural hazards into severe disasters, emphasizing the need for satellite-backed resilient communication nodes in Himalayan valleys.",
+        "National Crisis Management Guidelines underscore that while primary operational responsibility lies with State governments, inter-agency coordination with the Indian Army and BRO is essential for rapid avalanche rescue."
       ]
     },
     {
-      "topic": "Digital Governance & Cybersecurity",
+      "topic": "Macroeconomic Stability & Export Support",
       "points": [
-        "Digital payment fraud cases reported to the central bank recorded a 40.6% volume surge in 2026, underlining the imperative for mandatory SIM-binding protocols."
+        "MSMEs constitute over 90% of beneficiaries under tax-neutralization schemes like RoDTEP, demonstrating how policy shifts in duty refunds directly impact small-firm profit margins and external trade resilience."
       ]
     }
   ],
   "whatToRemember": [
-    "India registered 2026 as its warmest year since 1901 with a 0.67°C thermal anomaly above historical averages.",
-    "DoT is pushing SIM-binding rules for OTT messaging applications to curb identity spoofing and cyber fraud.",
-    "India and Pakistan completed their bi-annual exchange of civilian prisoner and fishermen lists under the 2008 Consular Access Agreement.",
-    "Assam received Presidential assent for its state-level Uniform Civil Code, becoming the third state after Uttarakhand and Goa to institute personal law standardization.",
-    "ISRO opened 60% of observation time on XPoSat payloads (POLIX and XSPECT) to domestic researchers.",
-    "Expert reports urge NCAP to pivot focus from PM10 to PM2.5 exposure to directly tackle high pollution-linked mortality rates."
+    "Proposed amendments to the GI Act, 1999 are critical to resolving IPR protection issues in ongoing India-EU FTA negotiations.",
+    "Mandatory SIM-binding for OTT messaging platforms has been introduced to prevent remote account operation by cybercriminals.",
+    "2026 was officially recorded as India's warmest year since 1901 by the IMD, underscoring systemic climate warming trends.",
+    "The endangered White-winged wood duck, Assam's state bird, showed population recovery signs following wetland restoration in Nameri National Park.",
+    "Escalation in West Asian conflict exposes India's vulnerability to maritime trade chokepoints like the Strait of Hormuz."
   ]
 }
